@@ -4,7 +4,8 @@ const SUFFIX = '.genericdrug.world';
 export async function onRequest(context) {
   const url = new URL(context.request.url);
   const host = url.hostname;
-  if (!host.endsWith(SUFFIX)) return context.next();
+
+  if (url.pathname !== '/' || !host.endsWith(SUFFIX)) return context.next();
 
   const slug = host.slice(0, -SUFFIX.length);
   if (!slug || slug.indexOf('.') !== -1 || slug === 'www') return context.next();
