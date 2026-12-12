@@ -68,6 +68,8 @@ export default {
     const url = new URL(request.url);
     const host = url.hostname;
 
+    if (url.searchParams.has('__probe')) return new Response('worker-ok');
+
     if (url.pathname === '/api/ask') {
       if (request.method !== 'POST') return jsonResponse({ answer: 'Use POST for this endpoint.' }, 405);
       return answerQuestion(request, env);
