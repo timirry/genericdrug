@@ -689,6 +689,7 @@ Copy-Item -LiteralPath (Join-Path $assetsDir 'app.js') -Destination (Join-Path $
 Copy-Item -LiteralPath (Join-Path $assetsDir 'chat.js') -Destination (Join-Path $distDir 'chat.js') -Force
 Copy-Item -LiteralPath (Join-Path $assetsDir 'logo.png') -Destination (Join-Path $distDir 'logo.png') -Force
 Copy-Item -LiteralPath (Join-Path $assetsDir 'worker.js') -Destination (Join-Path $distDir '_worker.js') -Force
+Write-Text (Join-Path $distDir '_routes.json') '{"version":1,"include":["/*"],"exclude":[]}'
 $publicDrugs = $drugs | Select-Object name, slug, category, form, strengths, intro, use, reviewed
 $publicJson = $publicDrugs | ConvertTo-Json -Depth 6
 Write-Text (Join-Path $distDir 'data\drugs.json') $publicJson
