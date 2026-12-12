@@ -683,7 +683,6 @@ $xml += '</urlset>' + "`n"
 Write-Text (Join-Path $distDir 'sitemap.xml') $xml
 Write-Text (Join-Path $distDir 'robots.txt') ('User-agent: *' + "`n" + 'Allow: /' + "`n" + 'Sitemap: ' + $siteUrl + '/sitemap.xml' + "`n")
 Write-Text (Join-Path $distDir 'CNAME') ($siteUrl.Replace('https://', '') + "`n")
-Write-Text (Join-Path $distDir '_routes.json') '{"version":1,"include":["/","/zh/","/es/","/fr/","/api/*"],"exclude":[]}'
 
 Copy-Item -LiteralPath (Join-Path $assetsDir 'styles.css') -Destination (Join-Path $distDir 'styles.css') -Force
 Copy-Item -LiteralPath (Join-Path $assetsDir 'app.js') -Destination (Join-Path $distDir 'app.js') -Force
