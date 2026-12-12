@@ -672,12 +672,7 @@ foreach ($lang in $langs) {
 # ---------------------------------------------------------------------------
 # Redirects, sitemap, robots, assets
 # ---------------------------------------------------------------------------
-$redirects = ''
-foreach ($drug in $drugs) {
-  $target = 'https://' + $drug.slug + '.' + $siteHost + '/'
-  $redirects += '/drugs/' + $drug.slug + '/ ' + $target + ' 301' + "`n"
-  $redirects += '/drugs/' + $drug.slug + ' ' + $target + ' 301' + "`n"
-}
+$redirects = '# Drug subdomain routing is handled by Pages Functions.' + "`n"
 Write-Text (Join-Path $distDir '_redirects') $redirects
 
 $xml = '<?xml version="1.0" encoding="UTF-8"?>' + "`n" + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "`n"
