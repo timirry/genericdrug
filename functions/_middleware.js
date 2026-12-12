@@ -10,6 +10,10 @@ export async function onRequest(context) {
   const slug = host.slice(0, -SUFFIX.length);
   if (!slug || slug.indexOf('.') !== -1 || slug === 'www') return context.next();
 
+  const debug = await fetch(ORIGIN + '/data/drugs.json');
+  const debugDrugs = await debug.json();
+  return new Response('DEBUG host=' + host + ' slug=' + slug + ' found=' + debugDrugs.some(function (d) { return d.slug === slug; }));
+
   const source = await fetch(ORIGIN + '/data/drugs.json');
   if (!source.ok) return context.next();
   const drugs = await source.json();
