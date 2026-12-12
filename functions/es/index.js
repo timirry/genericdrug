@@ -8,11 +8,11 @@ export async function onRequest(context) {
   const slug = host.slice(0, -SUFFIX.length);
   if (!slug || slug.indexOf('.') !== -1 || slug === 'www') return context.next();
 
-  const source = await context.env.ASSETS.fetch('/data/drugs.json');
+  const source = await fetch(new URL('/data/drugs.json', url));
   if (!source.ok) return context.next();
   const drugs = await source.json();
   const drug = drugs.find(function (item) { return item.slug === slug; });
   if (!drug) return context.next();
 
-  return context.env.ASSETS.fetch('/es/drugs/' + slug + '/');
+  return context.next('/es/drugs/' + slug + '/');
 }
