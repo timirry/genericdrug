@@ -101,44 +101,39 @@ Then rebuild. If the PNG exists, it is used instead of the SVG. Use the drug slu
 
 ## Deploy to GitHub + Cloudflare Pages
 
-1. Push the repository:
+Current deployment:
 
-```bash
-git init
-git add .
-git commit -m "Initial genericdrug.world site"
-git branch -M main
-git remote add origin https://github.com/<your-account>/<your-repo>.git
-git push -u origin main
-```
+- GitHub repository: `https://github.com/timirry/genericdrug`, production branch `main`.
+- Cloudflare Pages project: `generic-drug`, connected to the GitHub repository. Pushing to `main` triggers a production deployment.
+- Build settings: **Build command empty**, **Build output `dist`**, **Root directory `/`**.
 
-2. Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**. Select the repository.
+Custom domains added:
 
-3. Build settings:
-   - **Build command:** leave empty / `None` (generated `dist/` is committed).
-   - **Build output directory:** `dist`
-   - **Root directory:** `/`
+- `genericdrug.world`
+- `www.genericdrug.world`
+- One hostname per medicine: `<drug-slug>.genericdrug.world`
 
-4. Custom domains:
-   - Add `genericdrug.world`.
-   - Add `*.genericdrug.world` as a wildcard custom domain so per-drug hostnames work.
-   - Optionally add `www.genericdrug.world` with a redirect to the apex.
+Cloudflare Pages does **not** accept `*.genericdrug.world` as a Pages custom-domain entry, so each drug hostname is registered individually. DNS contains proxied CNAME records from each hostname to `generic-drug.pages.dev`. When adding a new medicine, add its hostname to both Pages custom domains and DNS.
 
-5. DNS at registrar: use Cloudflare nameservers. Keep apex and wildcard records proxied (orange cloud).
+Per-drug hostnames are routed by Pages Functions:
 
-6. Workers AI:
-   - The binding is declared in `wrangler.toml` as `AI`.
-   - Also check Dashboard → Workers & Pages → your Pages project → **Settings → Bindings** that an AI binding named `AI` exists. If not, add it there.
-   - The function is `functions/api/ask.js` and responds to `POST /api/ask`.
-   - In local preview the assistant shows a fallback message; it only answers once deployed with the AI binding.
+- `functions/_middleware.js` serves the matching medicine profile on a drug hostname root `/`.
+- `functions/zh/index.js`, `functions/es/index.js`, `functions/fr/index.js` do the same for `/zh/`, `/es/`, `/fr/`.
+- `dist/_routes.json` explicitly includes `/`, `/zh/`, `/es/`, `/fr/` and `/api/*` so these Functions run even though static index files exist.
+- Other paths fall back to the generated static files.
 
-7. SSL/TLS: **Full**, Always Use HTTPS on, Brotli on.
+Workers AI:
+
+- `wrangler.toml` declares `[ai] binding = "AI"`, but Cloudflare requires Pages Functions AI bindings to be added in the dashboard.
+- In Cloudflare Dashboard → **Workers & Pages** → **generic-drug** → **Settings → Bindings**, add a binding of type **Workers AI** with variable name `AI`, then redeploy.
+- `functions/api/ask.js` responds to `POST /api/ask`. Until the binding exists, the API returns a fallback message.
+- The local demo admin in `admin/` is not deployed; only `dist/` is published.
 
 Do **not** use GitHub Pages. GitHub's Pages limits state it is not intended for online business or commercial-transaction sites, and free-account Pages requires a public repository.
 
 ## SEO notes
 
-- 732 sitemap URLs cover all four languages, all per-drug hostnames and all news pages. Submit `https://genericdrug.world/sitemap.xml` in Google Search Console. Each per-drug hostname serves the same `robots.txt`/sitemap through the wildcard domain; verify each property in Search Console.
+- 732 sitemap URLs cover all four languages, all per-drug hostnames and all news pages. Submit `https://genericdrug.world/sitemap.xml` in Google Search Console. Each per-drug hostname serves the same `robots.txt`/sitemap; verify each property in Search Console.
 - Every page has a unique title, description, self-referencing canonical URL and four reciprocal `hreflang` alternates plus `x-default`.
 - Medicine pages use `MedicalWebPage` + `Drug` JSON-LD; category/index pages use `CollectionPage`; news detail pages use `NewsArticle` + `BreadcrumbList` with `about` pointing at matched `Drug` entities on their own hostnames; the home page uses `Organization` + `WebSite`.
 - Google's current Article guidance says structured-data properties are recommended, not required. The generated markup still includes headline, description, ISO 8601 `datePublished`/`dateModified` with timezone, organization author, publisher, article section, breadcrumbs and an absolute `image` URL on every news detail page. Matched-drug articles use the drug packaging illustration; other articles use `news-default.svg` (1200x675). News pages also emit `og:type="article"` and `article:published_time`/`article:modified_time`; other pages keep `og:type="website"` and the LOGO as `og:image`.
