@@ -49,7 +49,7 @@ Each medicine has its own hostname, for example:
 - `https://sotorasib.genericdrug.world/`
 - `https://sotorasib.genericdrug.world/zh/`
 
-The old paths such as `/drugs/sotorasib/` are 301-redirected to the English drug hostname via the generated `dist/_redirects` file.
+The generated `dist/_redirects` file no longer contains per-drug 301 rules. Paths such as `/drugs/sotorasib/` serve the profile directly; each profile's canonical URL still points to its own hostname. Drug hostname routing is handled by Pages Functions.
 
 ## Newsroom
 
