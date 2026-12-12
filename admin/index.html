@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WGDA 内容后台</title>
+<style>
+:root{--navy:#0b2438;--teal:#0f766e;--soft:#eef3f6;--line:#d7e2e8;--ink:#12263a;--muted:#5d7484;--danger:#b42318;--surface:#fff}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;color:var(--ink);background:var(--soft)}
+header{height:64px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
+header .brand{font-weight:750;font-size:17px;letter-spacing:.02em}
+header a{color:#9fd8d1;text-decoration:none;font-size:13px}
+header a:hover{color:#fff}
+.wrap{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 64px)}
+aside{background:#fff;border-right:1px solid var(--line);padding:22px 16px}
+aside .tab{display:block;width:100%;text-align:left;border:0;background:transparent;padding:11px 12px;border-radius:8px;font:600 14px inherit;color:var(--ink);cursor:pointer;margin-bottom:6px}
+aside .tab.active{background:#dff1ef;color:#0d5f59}
+aside .tab span{float:right;color:var(--muted);font-weight:500}
+aside .sep{height:1px;background:var(--line);margin:18px 0}
+aside .action{display:block;width:100%;border:1px solid var(--line);background:#fff;border-radius:8px;padding:10px 12px;margin-bottom:8px;cursor:pointer;font:600 13px inherit;color:var(--ink)}
+aside .action.primary{background:var(--teal);border-color:var(--teal);color:#fff}
+aside .action:hover{filter:brightness(.97)}
+aside .hint{font-size:12px;color:var(--muted);margin-top:18px;line-height:1.6}
+aside code{background:var(--soft);padding:1px 5px;border-radius:4px}
+main{padding:24px 28px;overflow:hidden}
+.toolbar{display:flex;gap:12px;align-items:center;margin-bottom:18px}
+.toolbar input{flex:1;max-width:420px;border:1px solid var(--line);border-radius:8px;padding:10px 13px;font:inherit;background:#fff}
+.toolbar button{border:1px solid var(--teal);background:var(--teal);color:#fff;border-radius:8px;padding:10px 16px;font:600 13px inherit;cursor:pointer}
+.table-wrap{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:auto;max-height:calc(100vh - 190px)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{position:sticky;top:0;background:#f7fafb;font-weight:700;color:var(--muted);z-index:1}
+td .slug{font-family:ui-monospace,Consolas,monospace;color:var(--muted);font-size:12px}
+td .summary{color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+td .row-actions{white-space:nowrap}
+td button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:5px 9px;margin-right:5px;cursor:pointer;font:600 12px inherit}
+td button.del{color:var(--danger);border-color:#f3c9c4}
+.modal{position:fixed;inset:0;background:rgba(11,36,56,.55);display:grid;place-items:center;z-index:20;padding:20px}
+.modal.hidden{display:none}
+.modal-card{background:#fff;border-radius:12px;width:min(720px,100%);max-height:90vh;overflow:auto;padding:24px}
+.modal-card h2{margin:0 0 18px;font-size:19px}
+.field{margin-bottom:14px}
+.field label{display:block;font-weight:650;font-size:13px;margin-bottom:5px}
+.field input,.field textarea{width:100%;border:1px solid var(--line);border-radius:7px;padding:9px 11px;font:inherit}
+.field textarea{min-height:88px;resize:vertical}
+.field small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+.modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:22px}
+.modal-actions button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 16px;cursor:pointer;font:600 13px inherit}
+.modal-actions .save{background:var(--teal);border-color:var(--teal);color:#fff}
+#toast{position:fixed;right:22px;bottom:22px;max-width:460px;background:var(--navy);color:#fff;border-radius:9px;padding:14px 16px;font-size:13px;box-shadow:0 12px 30px rgba(0,0,0,.2);display:none;white-space:pre-wrap;z-index:30}
+#toast.show{display:block}
+@media(max-width:800px){.wrap{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line)}main{padding:18px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">World Generic Drug Alliance · 内容后台</div>
+  <a href="http://localhost:8765/" target="_blank" rel="noopener">预览网站 ↗</a>
+</header>
+<div class="wrap">
+  <aside>
+    <button class="tab active" data-tab="news">新闻管理 <span id="newsCount">0</span></button>
+    <button class="tab" data-tab="drugs">药品管理 <span id="drugCount">0</span></button>
+    <div class="sep"></div>
+    <button class="action" id="addBtn">+ 新增当前类型</button>
+    <button class="action primary" id="saveBtn">保存全部</button>
+    <button class="action" id="rebuildBtn">重建网站</button>
+    <div class="sep"></div>
+    <p class="hint">本地演示账号：<code>admin</code> / <code>wgda-demo-2026</code><br>仅用于本地编辑预览，正式上线前必须更换账号密码并加 HTTPS。</p>
+  </aside>
+  <main>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="搜索标题、slug、分类或摘要…">
+      <button id="refreshBtn">刷新数据</button>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead id="head"></thead>
+        <tbody id="body"></tbody>
+      </table>
+    </div>
+  </main>
+</div>
+
+<div class="modal hidden" id="modal">
+  <div class="modal-card">
+    <h2 id="modalTitle">编辑</h2>
+    <div id="fields"></div>
+    <div class="modal-actions">
+      <button id="cancelBtn">取消</button>
+      <button class="save" id="modalSave">保存这一条</button>
+    </div>
+  </div>
+</div>
+<div id="toast"></div>
+
+<script>
+var state = { news: [], drugs: [] };
+var tab = 'news';
+var editing = null;
+
+var CONFIG = {
+  news: {
+    title: '新闻',
+    columns: ['标题', 'slug', '日期', '分类', '来源'],
+    fields: [
+      { key: 'title', label: '标题', required: true },
+      { key: 'slug', label: 'Slug', required: true, hint: '小写字母、数字、连字符；决定详情页 URL' },
+      { key: 'date', label: '发布日期', type: 'date', required: true },
+      { key: 'category', label: '分类', required: true },
+      { key: 'summary', label: '摘要', type: 'textarea', required: true },
+      { key: 'sourceName', label: '来源名称', required: true },
+      { key: 'sourceUrl', label: '来源链接', type: 'url', required: true }
+    ]
+  },
+  drugs: {
+    title: '药品',
+    columns: ['药品名称', 'slug', '治疗领域', '剂型', '审核日期'],
+    fields: [
+      { key: 'name', label: '药品名称（INN）', required: true },
+      { key: 'slug', label: 'Slug', required: true, hint: '小写字母、数字、连字符；也作为药品子域名' },
+      { key: 'category', label: '治疗领域', required: true },
+      { key: 'form', label: '剂型', required: true },
+      { key: 'strengths', label: '规格', type: 'array', hint: '用逗号分隔，例如 10 mg, 20 mg' },
+      { key: 'intro', label: '简介', type: 'textarea', required: true },
+      { key: 'use', label: '用途说明', type: 'textarea', required: true },
+      { key: 'reviewed', label: '审核日期', type: 'date', required: true },
+      { key: 'source', label: '内部来源链接', type: 'url' }
+    ]
+  }
+};
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+
+function toast(msg) {
+  var el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toast._t);
+  toast._t = setTimeout(function () { el.classList.remove('show'); }, 8000);
+}
+
+function load() {
+  fetch('/api/content').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (data) {
+      state.news = data.news || [];
+      state.drugs = data.drugs || [];
+      document.getElementById('newsCount').textContent = state.news.length;
+      document.getElementById('drugCount').textContent = state.drugs.length;
+      render();
+    })
+    .catch(function (e) { toast('加载失败：' + e.message); });
+}
+
+function filtered() {
+  var q = (document.getElementById('search').value || '').toLowerCase().trim();
+  var list = state[tab];
+  if (!q) return list;
+  return list.filter(function (item) {
+    return Object.keys(item).some(function (k) { return String(item[k] || '').toLowerCase().indexOf(q) !== -1; });
+  });
+}
+
+function render() {
+  var cfg = CONFIG[tab];
+  document.getElementById('head').innerHTML = '<tr>' + cfg.columns.map(function (c) { return '<th>' + esc(c) + '</th>'; }).join('') + '<th>操作</th></tr>';
+  var rows = filtered().map(function (item) {
+    var realIndex = state[tab].indexOf(item);
+    var cells;
+    if (tab === 'news') {
+      cells = [
+        '<strong>' + esc(item.title) + '</strong><div class="summary">' + esc(item.summary) + '</div>',
+        '<span class="slug">' + esc(item.slug) + '</span>',
+        esc(item.date), esc(item.category), esc(item.sourceName)
+      ];
+    } else {
+      cells = [
+        '<strong>' + esc(item.name) + '</strong>',
+        '<span class="slug">' + esc(item.slug) + '</span>',
+        esc(item.category), esc(item.form), esc(item.reviewed)
+      ];
+    }
+    return '<tr>' + cells.map(function (c) { return '<td>' + c + '</td>'; }).join('') +
+      '<td class="row-actions"><button data-action="edit" data-index="' + realIndex + '">编辑</button>' +
+      '<button class="del" data-action="delete" data-index="' + realIndex + '">删除</button></td></tr>';
+  }).join('');
+  document.getElementById('body').innerHTML = rows || '<tr><td colspan="' + (cfg.columns.length + 1) + '">没有匹配内容</td></tr>';
+}
+
+function openEditor(index) {
+  editing = index;
+  var cfg = CONFIG[tab];
+  var item = index == null ? {} : state[tab][index];
+  document.getElementById('modalTitle').textContent = (index == null ? '新增' : '编辑') + cfg.title;
+  document.getElementById('fields').innerHTML = cfg.fields.map(function (f) {
+    var value = item[f.key];
+    if (f.type === 'array') value = Array.isArray(value) ? value.join(', ') : '';
+    var input;
+    if (f.type === 'textarea') {
+      input = '<textarea data-key="' + f.key + '">' + esc(value) + '</textarea>';
+    } else {
+      input = '<input data-key="' + f.key + '" type="' + (f.type || 'text') + '" value="' + esc(value) + '">';
+    }
+    return '<div class="field"><label>' + esc(f.label) + (f.required ? ' *' : '') + '</label>' + input +
+      (f.hint ? '<small>' + esc(f.hint) + '</small>' : '') + '</div>';
+  }).join('');
+  document.getElementById('modal').classList.remove('hidden');
+}
+
+function closeEditor() { document.getElementById('modal').classList.add('hidden'); editing = null; }
+
+function saveEditor() {
+  var cfg = CONFIG[tab];
+  var item = editing == null ? {} : JSON.parse(JSON.stringify(state[tab][editing]));
+  var valid = true;
+  cfg.fields.forEach(function (f) {
+    var el = document.querySelector('[data-key="' + f.key + '"]');
+    var v = el ? el.value.trim() : '';
+    if (f.required && !v) { valid = false; el.style.borderColor = '#b42318'; }
+    if (f.type === 'array') item[f.key] = v ? v.split(',').map(function (x) { return x.trim(); }).filter(Boolean) : [];
+    else item[f.key] = v;
+  });
+  if (!valid) { toast('请填写所有必填项。'); return; }
+  if (editing == null) state[tab].push(item);
+  else state[tab][editing] = item;
+  closeEditor();
+  render();
+  toast('已更新内存中的数据，请点“保存全部”写入文件。');
+}
+
+function saveAll() {
+  fetch('/api/content', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ drugs: state.drugs, news: state.news })
+  }).then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+    .then(function (res) {
+      if (!res.ok || !res.data.ok) throw new Error(res.data.error || 'HTTP error');
+      toast('已保存：' + res.data.counts.news + ' 条新闻，' + res.data.counts.drugs + ' 个药品。');
+      load();
+    })
+    .catch(function (e) { toast('保存失败：' + e.message); });
+}
+
+function rebuild() {
+  toast('正在重建网站，请稍候…');
+  fetch('/api/rebuild', { method: 'POST' })
+    .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+    .then(function (res) {
+      if (!res.ok || !res.data.ok) throw new Error(res.data.error || 'HTTP error');
+      toast('重建完成。\n' + res.data.output);
+    })
+    .catch(function (e) { toast('重建失败：' + e.message); });
+}
+
+document.querySelectorAll('.tab').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    tab = btn.getAttribute('data-tab');
+    document.querySelectorAll('.tab').forEach(function (b) { b.classList.toggle('active', b === btn); });
+    render();
+  });
+});
+document.getElementById('search').addEventListener('input', render);
+document.getElementById('addBtn').addEventListener('click', function () { openEditor(null); });
+document.getElementById('cancelBtn').addEventListener('click', closeEditor);
+document.getElementById('modalSave').addEventListener('click', saveEditor);
+document.getElementById('saveBtn').addEventListener('click', saveAll);
+document.getElementById('rebuildBtn').addEventListener('click', rebuild);
+document.getElementById('refreshBtn').addEventListener('click', load);
+document.getElementById('body').addEventListener('click', function (e) {
+  var btn = e.target.closest('button[data-action]');
+  if (!btn) return;
+  var index = parseInt(btn.getAttribute('data-index'), 10);
+  if (btn.getAttribute('data-action') === 'edit') { openEditor(index); return; }
+  if (btn.getAttribute('data-action') === 'delete') {
+    if (!confirm('确定删除这一条吗？删除后仍需点“保存全部”。')) return;
+    state[tab].splice(index, 1);
+    render();
+    toast('已标记为删除，请点“保存全部”写入文件。');
+  }
+});
+
+load();
+</script>
+</body>
+</html>

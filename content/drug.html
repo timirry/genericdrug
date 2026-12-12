@@ -1,0 +1,75 @@
+<section class="page-hero page-hero-drug">
+  <div class="shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{HOME_URL}}">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><a href="{{MEDICINES_URL}}">{{T_breadcrumb_medicines}}</a><span aria-hidden="true">/</span><a href="{{CATEGORY_URL}}">{{CATEGORY}}</a><span aria-hidden="true">/</span><span aria-current="page">{{NAME}}</span></nav>
+    <div class="drug-heading">
+      <div>
+        <p class="eyebrow">{{T_drug_eyebrow}}</p>
+        <h1>{{NAME}}</h1>
+        <p class="page-lede">{{INTRO}}</p>
+      </div>
+      <div class="drug-heading-tags"><span class="tag tag-lg">{{CATEGORY}}</span><span class="tag tag-alt tag-lg">{{FORM}}</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-compact">
+  <div class="shell drug-layout">
+    <article class="drug-main">
+      <figure class="packshot-figure">
+        <img class="packshot" src="{{IMG_SRC}}" alt="{{PACKSHOT_ALT}} {{NAME}}" loading="lazy">
+        <figcaption>{{T_packshot_caption}}</figcaption>
+      </figure>
+
+      <section class="prose-card" aria-labelledby="overview-title">
+        <h2 id="overview-title">{{T_overview}}</h2>
+        <p>{{INTRO}}</p>
+        <dl class="fact-list">
+          <div><dt>{{T_active_ingredient}}</dt><dd>{{NAME}}</dd></div>
+          <div><dt>{{T_dosage_form}}</dt><dd>{{FORM}}</dd></div>
+          <div><dt>{{T_strengths}}</dt><dd>{{STRENGTHS}}</dd></div>
+          <div><dt>{{T_therapeutic_area}}</dt><dd>{{CATEGORY}}</dd></div>
+          <div><dt>{{T_last_reviewed}}</dt><dd><time datetime="{{REVIEWED}}">{{REVIEWED}}</time></dd></div>
+        </dl>
+      </section>
+
+      <section class="prose-card" aria-labelledby="use-title">
+        <h2 id="use-title">{{T_use_title}}</h2>
+        {{TRANSLATION_NOTICE}}
+        <p>{{USE}}</p>
+        <p class="attribution">{{T_attribution}}</p>
+      </section>
+
+      <section class="safety-card" aria-labelledby="safety-title">
+        <h2 id="safety-title">{{T_safety_title}}</h2>
+        <ul>
+          <li>{{T_safety1}}</li>
+          <li>{{T_safety2}}</li>
+          <li>{{T_safety3}}</li>
+        </ul>
+      </section>
+
+      <section class="prose-card" aria-labelledby="source-title">
+        <h2 id="source-title">{{T_source_title}}</h2>
+        <p>{{T_source_text}} <a href="{{SOURCES_URL}}">{{T_source_link}} <span aria-hidden="true">&nearr;</span></a>.</p>
+        <p>{{T_source_review}} <time datetime="{{REVIEWED}}">{{REVIEWED}}</time>. {{T_corrections}}</p>
+      </section>
+    </article>
+
+    <aside class="drug-side">
+      <div class="contact-card">
+        <p class="eyebrow">{{T_contact_eyebrow}}</p>
+        <h2>{{T_contact_title}}</h2>
+        <p>{{T_contact_text}}</p>
+        <a class="btn btn-primary btn-block" href="{{EMAIL_HREF}}">{{T_email_btn}}</a>
+        <a class="btn btn-ghost btn-block" href="{{WA_HREF}}" rel="noopener" target="_blank">{{T_wa_btn}}</a>
+        <p class="contact-note">{{T_contact_note}}</p>
+      </div>
+      {{NEWS_CARD}}
+      <div class="related-card">
+        <p class="eyebrow">{{T_related_eyebrow}}</p>
+        <h2>{{T_related_title}} {{CATEGORY}}</h2>
+        <ul>{{RELATED}}</ul>
+      </div>
+    </aside>
+  </div>
+</section>

@@ -1,0 +1,902 @@
+[
+    {
+        "title":  "CHMP gives negative opinion for Pimjetmi",
+        "slug":  "pimjetmi-pimicotinib-chmp-negative-2026",
+        "date":  "2026-12-11",
+        "category":  "Regulatory",
+        "summary":  "The EMA CHMP gave a negative opinion for pimicotinib in giant cell tumour of tendon sheath in patients aged 12 years and older.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP recommends Bevqolva bevacizumab biosimilar",
+        "slug":  "bevqolva-bevacizumab-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Biosimilar",
+        "summary":  "The EMA CHMP recommended a bevacizumab biosimilar for adults with advanced or metastatic cancer.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP recommends Yorlivi for primary sclerosing cholangitis",
+        "slug":  "yorlivi-norucholic-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Rare liver disease",
+        "summary":  "The EMA CHMP recommended conditional approval of norucholic acid for adults with large-duct primary sclerosing cholangitis and inadequate existing treatment.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/new-medicine-rare-progressive-bile-duct-disease-recommended-authorisation"
+    },
+    {
+        "title":  "CHMP recommends Ambelvist MRI contrast agent",
+        "slug":  "ambelvist-gadoquatrane-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Diagnostics",
+        "summary":  "The EMA CHMP recommended gadoquatrane for contrast-enhanced MRI in adults and children of all ages.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "Applicant withdraws Verquvo heart failure variation",
+        "slug":  "verquvo-withdrawal-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Regulatory",
+        "summary":  "An application to change the use of vericiguat in chronic heart failure was withdrawn.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP recommends Gazyvaro for membranous nephropathy",
+        "slug":  "gazyvaro-membranous-nephropathy-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Nephrology",
+        "summary":  "The EMA CHMP recommended extending obinutuzumab to adults at medium to high risk of progression of primary membranous nephropathy.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP recommends conditional approval of Beqalzi",
+        "slug":  "beqalzi-chmp-mcl-2026",
+        "date":  "2026-12-11",
+        "category":  "Haematological oncology",
+        "summary":  "The EMA CHMP recommended conditional approval of sonrotoclax for relapsed or refractory mantle cell lymphoma after anti-CD20 and BTK inhibitor therapy.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP recommends Secorzio, a second enlicitide application",
+        "slug":  "secorzio-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Cardiology",
+        "summary":  "The EMA CHMP gave a positive opinion for a second application for the same active substance enlicitide.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP recommends Lipfendra for hypercholesterolaemia",
+        "slug":  "lipfendra-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Cardiology",
+        "summary":  "The EMA CHMP recommended oral enlicitide for adults with primary hypercholesterolaemia or mixed dyslipidaemia.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP recommends Talemqi for ROS1-positive NSCLC",
+        "slug":  "talemqi-taletrectinib-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Oncology",
+        "summary":  "The EMA CHMP recommended taletrectinib for adults with ROS1-positive advanced non-small cell lung cancer.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP recommends Tachymist for PSVT",
+        "slug":  "tachymist-etripamil-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Cardiology",
+        "summary":  "The EMA CHMP recommended etripamil to convert paroxysmal supraventricular tachycardia to sinus rhythm in adults.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP recommends Pasatru, first EU therapy for FOP",
+        "slug":  "pasatru-fop-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Rare disease",
+        "summary":  "The EMA CHMP recommended garetosmab as the first EU medicine for prevention of heterotopic ossification in fibrodysplasia ossificans progressiva.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/first-medicine-eu-fibrodysplasia-ossificans-progressiva"
+    },
+    {
+        "title":  "CHMP recommends mFlusiva mRNA influenza vaccine",
+        "slug":  "mflusiva-mrna-flu-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Vaccine",
+        "summary":  "The EMA CHMP recommended an mRNA influenza vaccine for seasonal influenza prevention in people aged 50 years and older.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "FDA grants accelerated approval to Velexbru for primary CNS lymphoma",
+        "slug":  "velexbru-tirabrutinib-fda-2026",
+        "date":  "2026-12-03",
+        "category":  "Oncology",
+        "summary":  "The US FDA granted accelerated approval to tirabrutinib for primary central nervous system lymphoma after at least one prior line including high-dose methotrexate.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma"
+    },
+    {
+        "title":  "NMPA approves bepirovirsen sodium for chronic hepatitis B",
+        "slug":  "nmpa-bepirovirsen-2026",
+        "date":  "2026-11-26",
+        "category":  "Antiviral",
+        "summary":  "China\u0027s NMPA approved bepirovirsen sodium injection under priority review for functional cure of chronic hepatitis B in defined adult populations.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20261126172235108.html"
+    },
+    {
+        "title":  "NMPA approves deuteration baloxavir marboxil tablets",
+        "slug":  "nmpa-deuterated-baloxavir-2026",
+        "date":  "2026-11-26",
+        "category":  "Antiviral",
+        "summary":  "China\u0027s NMPA approved deuterated baloxavir marboxil tablets for uncomplicated influenza A and B in previously healthy patients aged 12 years and older.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://ypjgj.qinghai.gov.cn/Article/FormDetailsYJJ?Article_ID=680F65A2-073B-4F79-9ACE-D26E89177A98"
+    },
+    {
+        "title":  "NMPA approves contezolid injection for skin infection",
+        "slug":  "nmpa-contezolid-2026",
+        "date":  "2026-11-26",
+        "category":  "Anti-infective",
+        "summary":  "China\u0027s NMPA approved injectable contezolid for complicated skin and soft tissue infections caused by susceptible organisms.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20261126172300168.html"
+    },
+    {
+        "title":  "NMPA approves linerixibat for PBC pruritus",
+        "slug":  "nmpa-linerixibat-2026",
+        "date":  "2026-11-26",
+        "category":  "Hepatology",
+        "summary":  "China\u0027s NMPA approved linerixibat tablets under priority review for cholestatic pruritus in adults with primary biliary cholangitis.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20261126172322112.html"
+    },
+    {
+        "title":  "FDA approves Ekitna with sunitinib for GIST",
+        "slug":  "ekitna-bezuclastinib-fda-2026",
+        "date":  "2026-11-24",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved bezuclastinib with sunitinib for gastrointestinal stromal tumours.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "WHO issues CPQ certificate for pretomanid API",
+        "slug":  "who-pretomanid-api-cpq-2026",
+        "date":  "2026-11-24",
+        "category":  "Tuberculosis",
+        "summary":  "WHO issued a prequalification certificate for pretomanid active pharmaceutical ingredient, a component of BPaL and BPaLM regimens for drug-resistant tuberculosis.",
+        "sourceName":  "WHO PQ",
+        "sourceUrl":  "https://www.hongqipharma.com/news_x/108.html"
+    },
+    {
+        "title":  "FDA approves Welgemda for limb-girdle muscular dystrophy",
+        "slug":  "welgemda-ribitol-fda-2026",
+        "date":  "2026-11-23",
+        "category":  "Rare disease",
+        "summary":  "The US FDA approved ribitol for limb-girdle muscular dystrophy type 2I and R9, the first approved therapy for these conditions.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "NMPA approves sovelitinib tablets",
+        "slug":  "nmpa-sovelitinib-2026",
+        "date":  "2026-11-23",
+        "category":  "Oncology",
+        "summary":  "China\u0027s NMPA approved sovelitinib acetate tablets, a class 1 Syk inhibitor innovative medicine.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://bydrug.pharmcube.com/news/detail/e886f8c04d00a72e6f2e4602d1590952"
+    },
+    {
+        "title":  "Sinovac trivalent influenza vaccine receives WHO prequalification",
+        "slug":  "who-sinovac-influenza-pq-2026",
+        "date":  "2026-11-20",
+        "category":  "Vaccine",
+        "summary":  "WHO prequalified Sinovac\u0027s trivalent split influenza vaccine, the company\u0027s fourth WHO-prequalified vaccine product.",
+        "sourceName":  "WHO PQ",
+        "sourceUrl":  "https://extranet.who.int/prequal/"
+    },
+    {
+        "title":  "FDA approves Livsayis for generalised myasthenia gravis",
+        "slug":  "livsayis-cemdisiran-fda-2026",
+        "date":  "2026-11-18",
+        "category":  "Neurology",
+        "summary":  "The US FDA approved cemdisiran for generalised myasthenia gravis.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Infilbray for type 3 Gaucher disease",
+        "slug":  "infilbray-venglustat-fda-2026",
+        "date":  "2026-11-18",
+        "category":  "Rare disease",
+        "summary":  "The US FDA approved venglustat for neurological manifestations of type 3 Gaucher disease.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Lembaz for Niemann-Pick type C",
+        "slug":  "lembaz-adrabetadex-fda-2026",
+        "date":  "2026-11-17",
+        "category":  "Rare disease",
+        "summary":  "The US FDA approved adrabetadex for Niemann-Pick disease type C.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "CHMP recommends fondaparinux Evumed",
+        "slug":  "fondaparinux-evumed-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Anticoagulation",
+        "summary":  "The EMA CHMP recommended a fondaparinux sodium generic for VTE prevention and treatment of DVT and PE.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP recommends Donrafylix insulin aspart biosimilar",
+        "slug":  "donrafylix-insulin-aspart-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Biosimilar",
+        "summary":  "The EMA CHMP gave a positive opinion for a second insulin aspart biosimilar for diabetes from age one year.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP recommends Gazyvaro for systemic lupus erythematosus",
+        "slug":  "gazyvaro-sle-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Immunology",
+        "summary":  "The EMA CHMP recommended extending obinutuzumab to adults with moderate to severe active systemic lupus erythematosus.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/ema-recommends-extending-gazyvaros-use-systemic-lupus-erythematosus"
+    },
+    {
+        "title":  "CHMP recommends ruxolitinib Krka",
+        "slug":  "ruxolitinib-krka-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Haematology",
+        "summary":  "The EMA CHMP recommended a ruxolitinib generic for myelofibrosis, polycythaemia vera and GvHD.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP recommends Baxfendy for uncontrolled hypertension",
+        "slug":  "baxfendy-chmp-hypertension-2026",
+        "date":  "2026-11-13",
+        "category":  "Cardiology",
+        "summary":  "The EMA CHMP recommended baxdrostat for approval in adults with uncontrolled hypertension.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP recommends Aumseqa for non-small cell lung cancer",
+        "slug":  "aumseqa-aumolertinib-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Oncology",
+        "summary":  "The EMA CHMP recommended aumolertinib for approval in adults with non-small cell lung cancer.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP recommends Garzulys insulin aspart biosimilar",
+        "slug":  "garzulys-insulin-aspart-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Biosimilar",
+        "summary":  "The EMA CHMP recommended an insulin aspart biosimilar for diabetes from age one year.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP recommends Zybrivo for non-squamous NSCLC",
+        "slug":  "zybrivo-sintilimab-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Oncology",
+        "summary":  "The EMA CHMP recommended sintilimab with pemetrexed and platinum for first-line treatment of non-squamous NSCLC without EGFR or ALK alterations.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP recommends Isturisa for children with Cushing syndrome",
+        "slug":  "isturisa-cushing-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Rare endocrine",
+        "summary":  "The EMA CHMP recommended extending osilodrostat to children and adolescents aged six years and older with endogenous Cushing syndrome.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "Applicant withdraws Qezzaqar application",
+        "slug":  "qezzaqar-withdrawal-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Regulatory",
+        "summary":  "The applicant withdrew the initial marketing application for catequentinib in leiomyosarcoma and synovial sarcoma.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "Applicant withdraws Amlypave application",
+        "slug":  "amlypave-withdrawal-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Regulatory",
+        "summary":  "The applicant withdrew the initial marketing application for anselamimab in kappa light chain amyloidosis.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "NMPA approves imipenem cilastatin relebactam combination",
+        "slug":  "nmpa-imipenem-cilastatin-fonobactam-2026",
+        "date":  "2026-11-13",
+        "category":  "Anti-infective",
+        "summary":  "China\u0027s NMPA approved imipenem cilastatin sodium and fonobactam for injection, a class 1 beta-lactam and beta-lactamase inhibitor combination.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://da.jiangsu.gov.cn/art/2026/11/13/art_84604_11859830.html"
+    },
+    {
+        "title":  "CHMP issues DHPC on Mounjaro and oral contraceptives",
+        "slug":  "mounjaro-dhpc-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Safety communication",
+        "summary":  "The CHMP advised a direct healthcare professional communication on tirzepatide and the potential impact on oral contraceptive reliability.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP recommends 100 mg dapivirine vaginal ring",
+        "slug":  "dapivirine-ring-100mg-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "HIV prevention",
+        "summary":  "Under the EU-M4All procedure, the CHMP recommended a 100 mg dapivirine vaginal ring allowing replacement every three months.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP recommends Cosentyx for adolescent hidradenitis suppurativa",
+        "slug":  "cosentyx-hs-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Immunology",
+        "summary":  "The EMA CHMP gave a positive opinion to extend secukinumab to adolescents aged 12 years and older with moderate to severe hidradenitis suppurativa.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP maintains refusal of Meplyffa for Niemann-Pick type C",
+        "slug":  "meplyffa-chmp-refusal-2026",
+        "date":  "2026-11-13",
+        "category":  "Regulatory",
+        "summary":  "After re-examination, the CHMP maintained its refusal of arimoclomol for Niemann-Pick disease type C from age two years.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP maintains refusal of KemSu for paediatric acute pain",
+        "slug":  "kemsu-chmp-refusal-2026",
+        "date":  "2026-11-13",
+        "category":  "Regulatory",
+        "summary":  "After re-examination, the CHMP maintained its refusal of sufentanil and ketamine for acute pain in children aged one to 18 years.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "NMPA approves orforglipron calcium tablets for weight management",
+        "slug":  "nmpa-orforglipron-2026",
+        "date":  "2026-11-12",
+        "category":  "Metabolism",
+        "summary":  "China\u0027s NMPA approved orforglipron calcium tablets, a class 1 innovative medicine, for long-term adult weight management.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20261112142147117.html"
+    },
+    {
+        "title":  "WHO prequalifies Macleods paediatric primaquine products",
+        "slug":  "who-primaquine-paediatric-pq-2026",
+        "date":  "2026-11-10",
+        "category":  "Malaria",
+        "summary":  "WHO prequalified paediatric primaquine 2.5 mg, 5 mg and 7.5 mg tablets for relapse prevention in vivax and ovale malaria.",
+        "sourceName":  "WHO PQ",
+        "sourceUrl":  "https://extranet.who.int/prequal/news/macleodss-primaquine-pediatric-products-prequalified"
+    },
+    {
+        "title":  "FDA approves Sunharbo, first FXIa inhibitor for stroke prevention",
+        "slug":  "sunharbo-asundexian-fda-2026",
+        "date":  "2026-11-09",
+        "category":  "Cardiology",
+        "summary":  "The US FDA approved asundexian to reduce stroke risk after recent mild-to-moderate non-cardioembolic ischaemic stroke or high-risk TIA; it is the first approved Factor XIa inhibitor.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk"
+    },
+    {
+        "title":  "WHO prequalifies Cipla nirmatrelvir and ritonavir co-blister",
+        "slug":  "who-nirmatrelvir-ritonavir-cipla-pq-2026",
+        "date":  "2026-11-02",
+        "category":  "Antiviral",
+        "summary":  "WHO prequalified a nirmatrelvir 150 mg and ritonavir 100 mg co-blister product for non-severe COVID-19 patients at high risk of progression.",
+        "sourceName":  "WHO PQ",
+        "sourceUrl":  "https://extranet.who.int/prequal/news/ciplas-nirmatrelvir-ritonavir-and-getzs-moxifloxacin-tablet-products-prequalified"
+    },
+    {
+        "title":  "WHO prequalifies Getz moxifloxacin tablet",
+        "slug":  "who-moxifloxacin-getz-pq-2026",
+        "date":  "2026-11-02",
+        "category":  "Tuberculosis",
+        "summary":  "WHO prequalified Getz Pharma\u0027s moxifloxacin hydrochloride 400 mg tablet for use in multidrug-resistant tuberculosis combination regimens.",
+        "sourceName":  "WHO PQ",
+        "sourceUrl":  "https://extranet.who.int/prequal/news/ciplas-nirmatrelvir-ritonavir-and-getzs-moxifloxacin-tablet-products-prequalified"
+    },
+    {
+        "title":  "WHO prequalifies first biosimilar insulin glargine",
+        "slug":  "who-biosimilar-glargine-pq-2026",
+        "date":  "2026-10-06",
+        "category":  "Biosimilar",
+        "summary":  "WHO prequalified a biosimilar insulin glargine 100 U/mL product using a simplified review pathway based on EMA approval.",
+        "sourceName":  "WHO PQ",
+        "sourceUrl":  "https://extranet.who.int/prequal/"
+    },
+    {
+        "title":  "WHO launches Tumaini Ebola vaccine platform trial",
+        "slug":  "who-tumaini-ebola-trial-2026",
+        "date":  "2026-10-01",
+        "category":  "Vaccine trial",
+        "summary":  "WHO reported the start of the Tumaini phase 2 and 3 adaptive platform trial in the Democratic Republic of the Congo for Bundibugyo virus candidates including Ervebo, ChAdOx1 and mRNA-1469.",
+        "sourceName":  "WHO",
+        "sourceUrl":  "https://www.who.int/zh/news-room/questions-and-answers/item/ebola-vaccines"
+    },
+    {
+        "title":  "WHO prequalifies CERVAVAC quadrivalent HPV vaccine",
+        "slug":  "who-cervavac-pq-2026",
+        "date":  "2026-09-25",
+        "category":  "Vaccine",
+        "summary":  "WHO added CERVAVAC, a quadrivalent HPV vaccine, to its prequalified list, making it eligible for UN procurement.",
+        "sourceName":  "WHO PQ",
+        "sourceUrl":  "https://extranet.who.int/prequal/"
+    },
+    {
+        "title":  "FDA approves Mimrylo for polycythaemia vera",
+        "slug":  "mimrylo-rusfertide-fda-2026",
+        "date":  "2026-08-28",
+        "category":  "Haematology",
+        "summary":  "The US FDA approved rusfertide for erythrocytosis in adults with polycythaemia vera.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Rasonque for metastatic pancreatic cancer",
+        "slug":  "rasonque-daraxonrasib-fda-2026",
+        "date":  "2026-08-26",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved daraxonrasib for metastatic pancreatic cancer.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Orzeyful for narcolepsy type 1",
+        "slug":  "orzeyful-oveporexton-fda-2026",
+        "date":  "2026-08-05",
+        "category":  "Neurology",
+        "summary":  "The US FDA approved oveporexton for narcolepsy type 1.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Lipfendra to lower LDL cholesterol",
+        "slug":  "lipfendra-enlicitide-fda-2026",
+        "date":  "2026-07-15",
+        "category":  "Cardiology",
+        "summary":  "The US FDA approved oral enlicitide decanoate, a PCSK9 inhibitor, to reduce LDL cholesterol.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Utebzi for complicated urinary tract infection",
+        "slug":  "utebzi-tebipenem-fda-2026",
+        "date":  "2026-06-17",
+        "category":  "Anti-infective",
+        "summary":  "The US FDA approved oral tebipenem pivoxil for complicated urinary tract infection, including pyelonephritis, in adults.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Xocova for COVID-19 post-exposure prophylaxis",
+        "slug":  "xocova-ensitrelvir-fda-2026",
+        "date":  "2026-05-29",
+        "category":  "Antiviral",
+        "summary":  "The US FDA approved ensitrelvir for post-exposure prophylaxis of COVID-19 after contact with an infected person.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Decnupaz for BPDCN",
+        "slug":  "decnupaz-bpdcn-fda-2026",
+        "date":  "2026-05-27",
+        "category":  "Haematological oncology",
+        "summary":  "The US FDA approved pivekimab sunirine-pvzy for blastic plasmacytoid dendritic cell neoplasm.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Hepcludex for chronic hepatitis D",
+        "slug":  "hepcludex-bulevirtide-fda-2026",
+        "date":  "2026-05-22",
+        "category":  "Antiviral",
+        "summary":  "The US FDA approved bulevirtide-gmod for chronic hepatitis D in patients without cirrhosis or with compensated cirrhosis.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Baxfendy for hypertension",
+        "slug":  "baxfendy-baxdrostat-fda-2026",
+        "date":  "2026-05-15",
+        "category":  "Cardiology",
+        "summary":  "The US FDA approved baxdrostat alongside other antihypertensive medicines for the treatment of hypertension.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Beqalzi for relapsed mantle cell lymphoma",
+        "slug":  "beqalzi-sonrotoclax-fda-2026",
+        "date":  "2026-05-13",
+        "category":  "Haematological oncology",
+        "summary":  "The US FDA approved sonrotoclax for relapsed or refractory mantle cell lymphoma after at least two prior lines including a BTK inhibitor.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Veppanu for ESR1-mutant breast cancer",
+        "slug":  "veppanu-vepdegestrant-fda-2026",
+        "date":  "2026-05-01",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved vepdegestrant for ESR1-mutant, ER-positive, HER2-negative advanced or metastatic breast cancer after endocrine therapy.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Idvynso as an HIV-1 regimen",
+        "slug":  "idvynso-hiv-1-fda-2026",
+        "date":  "2026-04-20",
+        "category":  "Antiviral",
+        "summary":  "The US FDA approved the doravirine and islatravir combination as a complete alternative regimen for virologically suppressed adults with HIV-1.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "NMPA approves bezoselutinib tablets",
+        "slug":  "nmpa-bezoselutinib-2026",
+        "date":  "2026-04-15",
+        "category":  "Oncology",
+        "summary":  "China\u0027s NMPA approved bezoselutinib tablets, a class 1 targeted oncology medicine, in April 2026.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://bydrug.pharmcube.com/news/detail/e886f8c04d00a72e6f2e4602d1590952"
+    },
+    {
+        "title":  "NMPA approves vusolizumab injection",
+        "slug":  "nmpa-vusolizumab-2026",
+        "date":  "2026-04-15",
+        "category":  "Biologic",
+        "summary":  "China\u0027s NMPA approved vusolizumab injection, a class 1 innovative biological medicine, in April 2026.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://bydrug.pharmcube.com/news/detail/e886f8c04d00a72e6f2e4602d1590952"
+    },
+    {
+        "title":  "NMPA approves andaitinib capsules",
+        "slug":  "nmpa-andaitinib-2026",
+        "date":  "2026-04-15",
+        "category":  "Oncology",
+        "summary":  "China\u0027s NMPA approved benzamide andaitinib capsules, a class 1 targeted oncology medicine, in April 2026.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://bydrug.pharmcube.com/news/detail/e886f8c04d00a72e6f2e4602d1590952"
+    },
+    {
+        "title":  "FDA approves Foundayo for long-term weight management",
+        "slug":  "foundayo-orforglipron-fda-2026",
+        "date":  "2026-04-01",
+        "category":  "Metabolism",
+        "summary":  "The US FDA approved oral orforglipron, a GLP-1 receptor agonist, for long-term weight management in adults with obesity or overweight and comorbidities.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Awiqli, a weekly basal insulin",
+        "slug":  "awiqli-insulin-icodec-fda-2026",
+        "date":  "2026-03-26",
+        "category":  "Diabetes",
+        "summary":  "The US FDA approved insulin icodec-abae, a once-weekly basal insulin, for glycaemic control in adults with type 2 diabetes.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Lifyorli for platinum-resistant ovarian cancer",
+        "slug":  "lifyorli-ovarian-cancer-fda-2026",
+        "date":  "2026-03-25",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved relacorilant for platinum-resistant ovarian, fallopian tube or primary peritoneal cancer after one to three prior lines including bevacizumab.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Avlayah for Hunter syndrome",
+        "slug":  "avlayah-hunter-syndrome-fda-2026",
+        "date":  "2026-03-24",
+        "category":  "Rare disease",
+        "summary":  "The US FDA approved tividenofusp alfa-eknm, an enzyme replacement therapy, for mucopolysaccharidosis II (Hunter syndrome).",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Lynavoy for PBC-related pruritus",
+        "slug":  "lynavoy-pbc-pruritus-fda-2026",
+        "date":  "2026-03-17",
+        "category":  "Hepatology",
+        "summary":  "The US FDA approved linerixibat for cholestatic pruritus associated with primary biliary cholangitis.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Icotyde for plaque psoriasis",
+        "slug":  "icotyde-plaque-psoriasis-fda-2026",
+        "date":  "2026-03-17",
+        "category":  "Immunology",
+        "summary":  "The US FDA approved oral icotrokinra, an IL-23 receptor antagonist peptide, for moderate to severe plaque psoriasis in patients aged 12 and older.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "WHO expands insulin master file pilot to analogues",
+        "slug":  "who-insulin-master-file-analogues-2026",
+        "date":  "2026-03-01",
+        "category":  "Regulatory policy",
+        "summary":  "WHO expanded its insulin master file pilot, established in 2023 for human insulin, to insulin analogues to improve access in lower income countries.",
+        "sourceName":  "WHO PQ",
+        "sourceUrl":  "https://extranet.who.int/prequal/"
+    },
+    {
+        "title":  "FDA approves Yuviwel for achondroplasia",
+        "slug":  "yuviwel-achondroplasia-fda-2026",
+        "date":  "2026-02-27",
+        "category":  "Paediatric endocrinology",
+        "summary":  "The US FDA approved navepegritide for linear growth in children aged two years and older with achondroplasia and open growth plates.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Loargys for arginase 1 deficiency",
+        "slug":  "loargys-arginase-1-deficiency-fda-2026",
+        "date":  "2026-02-23",
+        "category":  "Rare metabolic disease",
+        "summary":  "The US FDA approved pegzilarginase-nbln for hyperargininaemia caused by arginase 1 deficiency, alongside a low-protein diet.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Bysanti for schizophrenia and bipolar I",
+        "slug":  "bysanti-milsaperidone-fda-2026",
+        "date":  "2026-02-20",
+        "category":  "Psychiatry",
+        "summary":  "The US FDA approved milsaperidone for schizophrenia and for manic or mixed episodes associated with bipolar I disorder.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Adquey for atopic dermatitis",
+        "slug":  "adquey-atopic-dermatitis-fda-2026",
+        "date":  "2026-02-12",
+        "category":  "Dermatology",
+        "summary":  "The US FDA approved topical difamilast, a PDE4 inhibitor, for mild to moderate atopic dermatitis.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "NMPA approves relafalp alfa injection",
+        "slug":  "nmpa-relafalp-alfa-2026",
+        "date":  "2026-01-15",
+        "category":  "Oncology",
+        "summary":  "China\u0027s NMPA approved relafalp alfa injection, a class 1 innovative medicine, in January 2026.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://bydrug.pharmcube.com/news/detail/e886f8c04d00a72e6f2e4602d1590952"
+    },
+    {
+        "title":  "NMPA approves enoglutide injection",
+        "slug":  "nmpa-enoglutide-2026",
+        "date":  "2026-01-15",
+        "category":  "Metabolism",
+        "summary":  "China\u0027s NMPA approved enoglutide injection, a class 1 innovative medicine in the metabolic field, in January 2026.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://bydrug.pharmcube.com/news/detail/e886f8c04d00a72e6f2e4602d1590952"
+    },
+    {
+        "title":  "NMPA approves plurasiran sodium injection",
+        "slug":  "nmpa-plurasiran-2026",
+        "date":  "2026-01-15",
+        "category":  "Metabolism",
+        "summary":  "China\u0027s NMPA approved plurasiran sodium injection, a class 1 nucleic acid medicine, in January 2026.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://bydrug.pharmcube.com/news/detail/e886f8c04d00a72e6f2e4602d1590952"
+    },
+    {
+        "title":  "NMPA approves libevitama injection",
+        "slug":  "nmpa-libevitama-2026",
+        "date":  "2026-01-15",
+        "category":  "Biologic",
+        "summary":  "China\u0027s NMPA approved libevitama injection, a class 1 innovative biological medicine, in January 2026.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://bydrug.pharmcube.com/news/detail/e886f8c04d00a72e6f2e4602d1590952"
+    },
+    {
+        "title":  "FDA approves Zycubo for Menkes disease",
+        "slug":  "zycubo-menkes-disease-fda-2026",
+        "date":  "2026-01-12",
+        "category":  "Rare disease",
+        "summary":  "The US FDA approved copper histidinate for Menkes disease, the first approved treatment for this rare copper metabolism disorder.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+    },
+    {
+        "title":  "FDA approves Voyxact for IgA nephropathy",
+        "slug":  "voyxact-sibeprenlimab-fda-2025",
+        "date":  "2025-11-25",
+        "category":  "Nephrology",
+        "summary":  "The US FDA approved sibeprenlimab-szsi to reduce proteinuria in adults with primary IgA nephropathy.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Lynkuet for menopausal vasomotor symptoms",
+        "slug":  "lynkuet-elinzanetant-fda-2025",
+        "date":  "2025-10-24",
+        "category":  "Women\u0027s health",
+        "summary":  "The US FDA approved elinzanetant for moderate to severe vasomotor symptoms associated with menopause.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Inluriyo for ESR1-mutant breast cancer",
+        "slug":  "inluriyo-imlunestrant-fda-2025",
+        "date":  "2025-09-25",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved imlunestrant for ESR1-mutant, ER-positive, HER2-negative advanced or metastatic breast cancer after endocrine therapy.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Keytruda Qlex subcutaneous formulation",
+        "slug":  "keytruda-qlex-fda-2025",
+        "date":  "2025-09-19",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved pembrolizumab with berahyaluronidase alfa as a subcutaneous formulation of already approved intravenous pembrolizumab indications.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Dawnzera for hereditary angioedema",
+        "slug":  "dawnzera-donidalorsen-fda-2025",
+        "date":  "2025-08-21",
+        "category":  "Rare disease",
+        "summary":  "The US FDA approved donidalorsen for prophylaxis of hereditary angioedema attacks.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Brinsupri for non-cystic fibrosis bronchiectasis",
+        "slug":  "brinsupri-brensocatib-fda-2025",
+        "date":  "2025-08-12",
+        "category":  "Respiratory",
+        "summary":  "The US FDA approved brensocatib, the first DPP1 inhibitor, for non-cystic fibrosis bronchiectasis.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Modeyso for H3 K27M-mutant glioma",
+        "slug":  "modeyso-dordaviprone-fda-2025",
+        "date":  "2025-08-06",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved dordaviprone for H3 K27M-mutant diffuse midline glioma after progression on prior therapy.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Anzupgo for chronic hand eczema",
+        "slug":  "anzupgo-delgocitinib-fda-2025",
+        "date":  "2025-07-23",
+        "category":  "Dermatology",
+        "summary":  "The US FDA approved delgocitinib for moderate to severe chronic hand eczema when topical corticosteroids are unsuitable or inadequate.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Zegfrovy for EGFR exon 20 insertion NSCLC",
+        "slug":  "zegfrovy-sunvozertinib-fda-2025",
+        "date":  "2025-07-02",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved sunvozertinib for EGFR exon 20 insertion-mutant NSCLC after progression on platinum chemotherapy.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Enflonsia for infant RSV disease",
+        "slug":  "enflonsia-clesrovimab-fda-2025",
+        "date":  "2025-06-09",
+        "category":  "Paediatrics",
+        "summary":  "The US FDA approved clesrovimab-cfor for prevention of RSV lower respiratory tract disease in newborns and infants during their first RSV season.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Emrelis for c-Met high NSCLC",
+        "slug":  "emrelis-telisotuzumab-fda-2025",
+        "date":  "2025-05-14",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved telisotuzumab vedotin-tllv for c-Met high expression non-squamous NSCLC after prior systemic therapy.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Avmapki Fakzynja co-pack for ovarian cancer",
+        "slug":  "avmapki-fakzynja-ovarian-fda-2025",
+        "date":  "2025-05-08",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved avutometinib with defactinib for KRAS-mutant recurrent low-grade serous ovarian cancer.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves penpulimab for recurrent nasopharyngeal carcinoma",
+        "slug":  "penpulimab-nasopharyngeal-fda-2025",
+        "date":  "2025-04-23",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved penpulimab-kcqx with platinum and gemcitabine for recurrent or metastatic non-keratinizing nasopharyngeal carcinoma.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Qfitlia for haemophilia A or B",
+        "slug":  "qfitlia-fitusiran-fda-2025",
+        "date":  "2025-03-28",
+        "category":  "Haematology",
+        "summary":  "The US FDA approved fitusiran to prevent or reduce bleeding in haemophilia A or B, with or without inhibitors.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-treatment-hemophilia-or-b-or-without-factor-inhibitors"
+    },
+    {
+        "title":  "FDA approves Blujepa for uncomplicated urinary tract infection",
+        "slug":  "blujepa-gepotidacin-fda-2025",
+        "date":  "2025-03-25",
+        "category":  "Anti-infective",
+        "summary":  "The US FDA approved gepotidacin, a triazaacenaphthylene antibiotic, for uncomplicated urinary tract infection.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Gomekli for neurofibromatosis type 1",
+        "slug":  "gomekli-mirdametinib-fda-2025",
+        "date":  "2025-02-11",
+        "category":  "Rare disease",
+        "summary":  "The US FDA approved mirdametinib for neurofibromatosis type 1 with symptomatic plexiform neurofibromas not amenable to complete resection.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves Journavx, a non-opioid acute pain treatment",
+        "slug":  "journavx-suzetrigine-fda-2025",
+        "date":  "2025-01-30",
+        "category":  "Analgesia",
+        "summary":  "The US FDA approved suzetrigine for moderate to severe acute pain, the first non-opioid treatment with this new mechanism.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-novel-non-opioid-treatment-moderate-severe-acute-pain"
+    },
+    {
+        "title":  "FDA approves Datroway for HR-positive breast cancer",
+        "slug":  "datroway-datopotamab-fda-2025",
+        "date":  "2025-01-17",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved datopotamab deruxtecan-dlnk for HR-positive, HER2-negative unresectable or metastatic breast cancer after endocrine therapy and chemotherapy.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    }
+]

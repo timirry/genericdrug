@@ -1,0 +1,36 @@
+<section class="page-hero">
+  <div class="shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><a href="{{NEWS_INDEX_URL}}">{{T_breadcrumb_news}}</a><span aria-hidden="true">/</span><span aria-current="page">{{NEWS_TITLE}}</span></nav>
+    <p class="eyebrow">{{T_news_eyebrow}}</p>
+    <h1>{{NEWS_TITLE}}</h1>
+    <p class="news-meta"><span>{{T_news_date}}</span> <time datetime="{{NEWS_DATE}}">{{NEWS_DATE}}</time><span aria-hidden="true">&middot;</span><span>{{NEWS_CATEGORY}}</span></p>
+    <p class="page-lede">{{T_news_lede}}</p>
+  </div>
+</section>
+<section class="section section-compact">
+  <div class="shell news-layout">
+    <article class="prose-card news-main">
+      {{TRANSLATION_NOTICE}}
+      <p class="news-lead">{{NEWS_SUMMARY}}</p>
+      <p>{{T_news_disclaimer}}</p>
+      <div class="news-tags-block">
+        <h2>{{T_news_tags}}</h2>
+        <div class="tag-row">{{NEWS_TAGS}}</div>
+      </div>
+      <p class="source-line">{{T_news_source}}: <a href="{{SOURCE_URL}}" target="_blank" rel="noopener noreferrer">{{SOURCE_NAME}} <span aria-hidden="true">&nearr;</span></a></p>
+      <p><a href="{{NEWS_INDEX_URL}}">&larr; {{T_news_back}}</a></p>
+    </article>
+    <aside class="news-side">
+      <div class="related-card">
+        <p class="eyebrow">{{T_news_explore}}</p>
+        <h2>{{T_news_medicines}}</h2>
+        <ul>{{MEDICINE_LINKS}}</ul>
+      </div>
+      <div class="related-card">
+        <p class="eyebrow">{{T_news_related}}</p>
+        <h2>{{T_news_related}}</h2>
+        <ul>{{RELATED_NEWS}}</ul>
+      </div>
+    </aside>
+  </div>
+</section>

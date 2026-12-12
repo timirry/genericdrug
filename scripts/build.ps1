@@ -1,0 +1,703 @@
+$ErrorActionPreference = 'Stop'
+
+$root = Split-Path -Parent $PSScriptRoot
+$assetsDir = Join-Path $root 'assets'
+$contentDir = Join-Path $root 'content'
+$dataDir = Join-Path $root 'data'
+$i18nDir = Join-Path $root 'i18n'
+$distDir = Join-Path $root 'dist'
+
+$siteUrl = 'https://genericdrug.world'
+$siteHost = 'genericdrug.world'
+$siteName = 'World Generic Drug Alliance'
+$email = 'timirry@foxmail.com'
+$whatsappHandle = 'timirry'
+$whatsappNumber = ''
+$reviewDate = '2026-12-11'
+$year = '2026'
+$langs = @('en', 'es', 'fr', 'zh')
+$htmlLang = @{ en = 'en'; zh = 'zh-Hans'; es = 'es'; fr = 'fr' }
+$langLabel = @{ en = 'EN'; zh = (-join ([char[]]@(0x4E2D, 0x6587))); es = 'ES'; fr = 'FR' }
+
+function Read-Text([string]$path) {
+  return [System.IO.File]::ReadAllText($path, [System.Text.Encoding]::UTF8)
+}
+
+function Write-Text([string]$path, [string]$text) {
+  $dir = Split-Path -Parent $path
+  if (-not (Test-Path -LiteralPath $dir)) {
+    New-Item -ItemType Directory -Path $dir -Force | Out-Null
+  }
+  $full = [System.IO.Path]::GetFullPath($path)
+  $ioPath = $full
+  if ($ioPath -match '^[A-Za-z]:\\') { $ioPath = '\\?\' + $ioPath }
+  [System.IO.File]::WriteAllText($ioPath, $text, (New-Object System.Text.UTF8Encoding($false)))
+}
+
+function Ensure-Dir([string]$path) {
+  if (-not (Test-Path -LiteralPath $path)) {
+    New-Item -ItemType Directory -Path $path -Force | Out-Null
+  }
+}
+
+function Esc([string]$value) {
+  if ($null -eq $value) { return '' }
+  return $value.Replace('&', '&amp;').Replace('<', '&lt;').Replace('>', '&gt;').Replace('"', '&quot;').Replace("'", '&#39;')
+}
+
+function Category-Slug([string]$name) {
+  return $name.ToLower().Replace('&', 'and').Replace(' ', '-').Replace('--', '-')
+}
+
+function Get-LdScript($value) {
+  $json = $value | ConvertTo-Json -Depth 14 -Compress
+  $json = $json.Replace('<', '\u003c')
+  return '<script type="application/ld+json">' + $json + '</script>'
+}
+
+function Get-WhatsappLink([string]$message) {
+  $encoded = [System.Uri]::EscapeDataString($message)
+  if ($whatsappNumber) {
+    return 'https://wa.me/' + $whatsappNumber + '?text=' + $encoded
+  }
+  return 'https://wa.me/?text=' + $encoded
+}
+
+function Get-EmailLink([string]$subject, [string]$body) {
+  return 'mailto:' + $email + '?subject=' + [System.Uri]::EscapeDataString($subject) + '&body=' + [System.Uri]::EscapeDataString($body)
+}
+
+function BasePath([string]$lang) {
+  if ($lang -eq 'en') { return '' }
+  return '/' + $lang
+}
+
+function PageUrl([string]$lang, [string]$path) {
+  return $siteUrl + (BasePath $lang) + $path
+}
+
+function DrugUrl($drug, [string]$lang) {
+  $base = 'https://' + $drug.slug + '.' + $siteHost + '/'
+  if ($lang -eq 'en') { return $base }
+  return $base + $lang + '/'
+}
+
+function OutPath([string]$lang, [string]$relative) {
+  if ($lang -eq 'en') { return (Join-Path $distDir $relative) }
+  return (Join-Path $distDir ($lang + '\' + $relative))
+}
+
+function T([string]$lang, [string]$key) {
+  $ui = $i18n[$lang].ui
+  $prop = $ui.PSObject.Properties[$key]
+  if ($null -ne $prop) { return [string]$prop.Value }
+  $fallback = $i18n['en'].ui.PSObject.Properties[$key]
+  if ($null -ne $fallback) { return [string]$fallback.Value }
+  return $key
+}
+
+function Find-NewsDrugs($item) {
+  $text = ($item.title + ' ' + $item.summary).ToLower()
+  $found = @()
+  foreach ($drug in $script:drugs) {
+    $name = ([string]$drug.name).ToLower()
+    $slugWords = ([string]$drug.slug).Replace('-', ' ')
+    if ($text.Contains($name) -or $text.Contains($slugWords)) { $found += $drug }
+  }
+  return $found
+}
+
+function Alt-Links([string]$canonical, $alternates) {
+  $out = '<link rel="canonical" href="' + (Esc $canonical) + '">'
+  foreach ($lang in $langs) {
+    $out += '<link rel="alternate" hreflang="' + $htmlLang[$lang] + '" href="' + (Esc $alternates[$lang]) + '">'
+  }
+  $out += '<link rel="alternate" hreflang="x-default" href="' + (Esc $alternates['en']) + '">'
+  return $out
+}
+
+function Lang-Links($alternates, [string]$current) {
+  $out = ''
+  foreach ($lang in $langs) {
+    $active = ''
+    if ($lang -eq $current) { $active = ' aria-current="true" class="lang-active"' }
+    $out += '<a href="' + (Esc $alternates[$lang]) + '" hreflang="' + $htmlLang[$lang] + '"' + $active + '>' + $langLabel[$lang] + '</a>'
+  }
+  return $out
+}
+
+function Get-ChatConfig([string]$lang) {
+  $strings = [ordered]@{}
+  foreach ($key in @('chat_button', 'chat_title', 'chat_subtitle', 'chat_placeholder', 'chat_send', 'chat_disclaimer', 'chat_error', 'chat_welcome', 'chat_source')) {
+    $strings[$key] = T $lang $key
+  }
+  $config = [ordered]@{ lang = $lang; strings = $strings }
+  $json = $config | ConvertTo-Json -Depth 6 -Compress
+  $json = $json.Replace('<', '\u003c')
+  return '<script>window.CHAT_CONFIG=' + $json + ';</script>'
+}
+
+function Render-Page([string]$lang, [string]$title, [string]$description, [string]$canonical, $alternates, [string]$body, $jsonld, [string]$bodyClass, [string]$active, [string]$ogType = 'website', [string]$ogImage = '', [string]$extraMeta = '') {
+  $out = $script:template
+  $out = $out.Replace('{{BODY}}', $body)
+  $out = $out.Replace('{{HTML_LANG}}', $htmlLang[$lang])
+  $out = $out.Replace('{{TITLE}}', (Esc $title))
+  $out = $out.Replace('{{DESCRIPTION}}', (Esc $description))
+  $out = $out.Replace('{{CANONICAL}}', $canonical)
+  $out = $out.Replace('{{ALT_LINKS}}', (Alt-Links $canonical $alternates))
+  $out = $out.Replace('{{LANG_LINKS}}', (Lang-Links $alternates $lang))
+  $ld = ''
+  if ($null -ne $jsonld) { $ld = Get-LdScript $jsonld }
+  $out = $out.Replace('{{JSONLD}}', $ld)
+  $out = $out.Replace('{{CHAT_CONFIG}}', (Get-ChatConfig $lang))
+  $out = $out.Replace('{{BASE}}', (BasePath $lang))
+  $out = $out.Replace('{{BODY_CLASS}}', $bodyClass)
+  $out = $out.Replace('{{YEAR}}', $year)
+  if (-not $ogImage) { $ogImage = $siteUrl + '/logo.png' }
+  $out = $out.Replace('{{OG_TYPE}}', (Esc $ogType))
+  $out = $out.Replace('{{OG_IMAGE}}', (Esc $ogImage))
+  $out = $out.Replace('{{EXTRA_META}}', $extraMeta)
+
+  $current = @{ home = ''; medicines = ''; categories = ''; news = ''; about = ''; contact = '' }
+  if ($active -and $current.ContainsKey($active)) { $current[$active] = ' aria-current="page"' }
+  $out = $out.Replace('{{NAV_HOME}}', $current['home'])
+  $out = $out.Replace('{{NAV_MEDICINES}}', $current['medicines'])
+  $out = $out.Replace('{{NAV_CATEGORIES}}', $current['categories'])
+  $out = $out.Replace('{{NAV_NEWS}}', $current['news'])
+  $out = $out.Replace('{{NAV_ABOUT}}', $current['about'])
+  $out = $out.Replace('{{NAV_CONTACT}}', $current['contact'])
+
+  while ($true) {
+    $match = [regex]::Match($out, '\{\{T_([a-z0-9_]+)\}\}')
+    if (-not $match.Success) { break }
+    $out = $out.Replace($match.Value, (Esc (T $lang $match.Groups[1].Value)))
+  }
+  return $out
+}
+
+function Add-Sitemap([string]$url, [string]$lastmod) {
+  $script:sitemapEntries += [pscustomobject]@{ Url = $url; Last = $lastmod }
+}
+
+function Drug-Card($drug, [string]$lang) {
+  $searchText = ($drug.name + ' ' + $drug.category + ' ' + $drug.form + ' ' + $drug.intro + ' ' + ($drug.strengths -join ' '))
+  $searchText = [regex]::Replace($searchText, '\s+', ' ').Trim().ToLower()
+  $strengths = ($drug.strengths -join ' &middot; ')
+  $url = DrugUrl $drug $lang
+
+  $html = @'
+<article class="drug-card" data-drug-card data-category="__CAT__" data-form="__FORM__" data-search="__SEARCH__">
+  <div class="card-top"><span class="tag">__CAT__</span><span class="tag tag-alt">__FORM__</span></div>
+  <h3><a href="__URL__">__NAME__</a></h3>
+  <p>__INTRO__</p>
+  <div class="card-meta">__STRENGTHS__</div>
+</article>
+'@
+  $html = $html.Replace('__CAT__', (Esc $drug.category))
+  $html = $html.Replace('__FORM__', (Esc $drug.form))
+  $html = $html.Replace('__SEARCH__', (Esc $searchText))
+  $html = $html.Replace('__URL__', (Esc $url))
+  $html = $html.Replace('__NAME__', (Esc $drug.name))
+  $html = $html.Replace('__INTRO__', (Esc $drug.intro))
+  $html = $html.Replace('__STRENGTHS__', $strengths)
+  return $html
+}
+
+function New-Packshot($drug) {
+  $slug = $drug.slug
+  $realPng = Join-Path $assetsDir ('packshots\' + $slug + '.png')
+  if (Test-Path -LiteralPath $realPng) {
+    Copy-Item -LiteralPath $realPng -Destination (Join-Path $distDir ('packshots\' + $slug + '.png')) -Force
+    return '/packshots/' + $slug + '.png'
+  }
+  $name = $drug.name
+  if ($name.Length -gt 42) { $name = $name.Substring(0, 39) + '...' }
+  $dose = ($drug.strengths -join ' / ')
+  if ($dose.Length -gt 46) { $dose = $dose.Substring(0, 43) + '...' }
+  $svg = @'
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="Illustrative outer packaging">
+  <rect width="640" height="440" fill="#eef3f6"/>
+  <rect x="120" y="70" width="400" height="300" rx="10" fill="#ffffff" stroke="#c9d8e0" stroke-width="2"/>
+  <rect x="120" y="70" width="400" height="62" rx="10" fill="#0f766e"/>
+  <text x="150" y="110" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#ffffff" font-weight="bold">WORLD GENERIC DRUG ALLIANCE</text>
+  <text x="150" y="180" font-family="Arial,Helvetica,sans-serif" font-size="26" fill="#102a43" font-weight="bold">__NAME__</text>
+  <text x="150" y="222" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#486581">__FORM__</text>
+  <text x="150" y="254" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#486581">__DOSE__</text>
+  <text x="150" y="330" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#829ab1">Illustrative packaging - not a product photograph</text>
+</svg>
+'@
+  $svg = $svg.Replace('__NAME__', (Esc $name)).Replace('__FORM__', (Esc $drug.form)).Replace('__DOSE__', (Esc $dose))
+  Write-Text (Join-Path $distDir ('packshots\' + $slug + '.svg')) $svg
+  return '/packshots/' + $slug + '.svg'
+}
+
+function New-NewsImage {
+  $svg = @'
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Newsroom illustration">
+  <rect width="1200" height="675" fill="#eef3f6"/>
+  <circle cx="600" cy="337" r="240" fill="#dff1ef"/>
+  <rect x="400" y="200" width="400" height="275" rx="18" fill="#ffffff" stroke="#0f766e" stroke-width="6"/>
+  <rect x="440" y="240" width="220" height="18" rx="9" fill="#0f766e"/>
+  <rect x="440" y="286" width="320" height="12" rx="6" fill="#a8c7c5"/>
+  <rect x="440" y="318" width="300" height="12" rx="6" fill="#a8c7c5"/>
+  <rect x="440" y="350" width="260" height="12" rx="6" fill="#a8c7c5"/>
+  <circle cx="755" cy="420" r="58" fill="#0b2438"/>
+  <path d="M730 420h50M755 395v50" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+</svg>
+'@
+  Write-Text (Join-Path $distDir 'news-default.svg') $svg
+  return '/news-default.svg'
+}
+
+# ---------------------------------------------------------------------------
+# Prepare output
+# ---------------------------------------------------------------------------
+if (Test-Path -LiteralPath $distDir) { Remove-Item -LiteralPath $distDir -Recurse -Force }
+Ensure-Dir $distDir
+foreach ($sub in @('drugs', 'categories', 'packshots', 'data', 'news')) {
+  Ensure-Dir (Join-Path $distDir $sub)
+}
+foreach ($lang in $langs) {
+  if ($lang -ne 'en') {
+    foreach ($sub in @('drugs', 'categories', 'news')) {
+      Ensure-Dir (Join-Path $distDir ($lang + '\' + $sub))
+    }
+  }
+}
+
+$template = Read-Text (Join-Path $assetsDir 'template.html')
+$homeTemplate = Read-Text (Join-Path $contentDir 'home.html')
+$indexTemplate = Read-Text (Join-Path $contentDir 'drugs-index.html')
+$drugTemplate = Read-Text (Join-Path $contentDir 'drug.html')
+$newsIndexTemplate = Read-Text (Join-Path $contentDir 'news-index.html')
+$newsDetailTemplate = Read-Text (Join-Path $contentDir 'news-detail.html')
+$drugs = Read-Text (Join-Path $dataDir 'drugs.json') | ConvertFrom-Json
+$newsData = Read-Text (Join-Path $dataDir 'news.json') | ConvertFrom-Json
+$news = @($newsData | Sort-Object date -Descending)
+$i18n = @{}
+foreach ($lang in $langs) {
+  $i18n[$lang] = Read-Text (Join-Path $i18nDir ($lang + '.json')) | ConvertFrom-Json
+}
+$sitemapEntries = @()
+
+$newsByDrug = @{}
+foreach ($drug in $drugs) { $newsByDrug[$drug.slug] = @() }
+foreach ($item in $news) {
+  foreach ($drug in (Find-NewsDrugs $item)) { $newsByDrug[$drug.slug] += $item }
+}
+$newsToDrugCategory = @{
+  'Oncology' = 'Oncology'
+  'Haematology' = 'Oncology'
+  'Haematological oncology' = 'Oncology'
+  'Rare disease' = 'Rare disease'
+  'Cardiology' = 'Cardiology'
+  'Immunology' = 'Immunology'
+  'Infectious disease' = 'Infectious disease'
+  'Antiviral' = 'Infectious disease'
+  'Anti-infective' = 'Infectious disease'
+  'Tuberculosis' = 'Infectious disease'
+  'Metabolism' = 'Metabolism'
+  'Metabolic disease' = 'Metabolism'
+  'Neurology' = 'Neurology'
+  'Gastroenterology' = 'Gastroenterology'
+  'Nephrology' = 'Nephrology'
+  'Hepatology' = 'Hepatology'
+  'Urology' = 'Urology'
+  'Gynecology' = 'Gynecology'
+}
+
+$org = [ordered]@{
+  '@context' = 'https://schema.org'
+  '@type' = 'Organization'
+  '@id' = $siteUrl + '#organization'
+  name = $siteName
+  alternateName = (-join ([char[]]@(0x4E16, 0x754C, 0x4EFF, 0x5236, 0x836F, 0x8054, 0x76DF)))
+  legalName = $siteName
+  url = $siteUrl
+  email = $email
+  description = 'Hong Kong-registered, not-for-profit public-interest alliance of medical experts, pharmaceutical manufacturers, API and intermediate enterprises, research institutions and universities, publishing source-attributed generic medicines information worldwide.'
+  identifier = [ordered]@{ '@type' = 'PropertyValue'; name = 'Business Registration Number'; value = '77821548' }
+  address = [ordered]@{ '@type' = 'PostalAddress'; streetAddress = 'Flat 2304, 23/F, Ho King Commercial Centre, 2-16 Fa Yuen Street'; addressLocality = 'Mong Kok'; addressRegion = 'Hong Kong'; addressCountry = 'HK' }
+  areaServed = [ordered]@{ '@type' = 'Place'; name = 'Worldwide' }
+}
+$website = [ordered]@{
+  '@context' = 'https://schema.org'
+  '@type' = 'WebSite'
+  '@id' = $siteUrl + '#website'
+  url = $siteUrl
+  name = $siteName
+  inLanguage = 'en'
+  publisher = [ordered]@{ '@id' = $siteUrl + '#organization' }
+}
+$homeLd = [ordered]@{ '@context' = 'https://schema.org'; '@graph' = @($org, $website) }
+
+$categoryDesc = @{
+  'Oncology' = 'Targeted therapies, inhibitors and supportive-care medicines used across tumour types.'
+  'Infectious disease' = 'Antivirals, antibiotics and antimycobacterial agents recorded in public catalogues.'
+  'Neurology' = 'Medicines used in seizure disorders, sleep medicine and related neurological conditions.'
+  'Immunology' = 'Immunomodulatory agents described in public information.'
+  'Metabolism' = 'Oral agents studied in metabolic and weight-management settings.'
+  'Supportive care' = 'Medicines used alongside primary treatment to address treatment-related symptoms.'
+  'Nephrology' = 'Agents used in proteinuric kidney disease, anaemia of chronic kidney disease and complement-mediated disorders.'
+  'Gastroenterology' = 'Oral therapies used in inflammatory bowel disease and related conditions.'
+  'Cardiology' = 'Medicines used in lipid management, amyloid cardiomyopathy and cardiovascular care.'
+  'Rare disease' = 'Therapies described for rare and genetic conditions.'
+  'Gynecology' = 'Hormonal therapies used in gynecological conditions.'
+  'Hepatology' = 'Agents investigated in chronic liver disease.'
+  'Urology' = 'Medicines used for lower urinary tract symptoms.'
+}
+
+$categories = @()
+foreach ($drug in $drugs) {
+  if ($categories -notcontains $drug.category) { $categories += $drug.category }
+}
+$categories = $categories | Sort-Object
+
+$packshotPaths = @{}
+foreach ($drug in $drugs) { $packshotPaths[$drug.slug] = New-Packshot $drug }
+$newsImagePath = New-NewsImage
+$newsImagePath = New-NewsImage
+
+# ---------------------------------------------------------------------------
+# Per-language output
+# ---------------------------------------------------------------------------
+foreach ($lang in $langs) {
+  $prefix = BasePath $lang
+
+  function Alts-For([string]$path) {
+    $map = @{}
+    foreach ($l in $langs) { $map[$l] = PageUrl $l $path }
+    return $map
+  }
+
+  # Home
+  $alt = Alts-For '/'
+  $categoryCards = ''
+  foreach ($category in ($categories | Sort-Object { @($drugs | Where-Object { $_.category -eq $category }).Count } -Descending)) {
+    $count = @($drugs | Where-Object { $_.category -eq $category }).Count
+    $slug = Category-Slug $category
+    $categoryCards += '<a class="category-card" href="' + (Esc $prefix) + '/categories/' + (Esc $slug) + '/"><strong>' + (Esc $category) + '</strong><span>' + $count + ' ' + (Esc (T $lang 'stat_profiles')) + '</span></a>'
+  }
+  $featuredSlugs = @('sotorasib', 'venetoclax', 'orforglipron', 'sparsentan', 'ibrutinib', 'lemborexant')
+  $featuredHtml = ''
+  foreach ($slug in $featuredSlugs) {
+    $match = @($drugs | Where-Object { $_.slug -eq $slug })
+    if ($match.Count -gt 0) { $featuredHtml += Drug-Card $match[0] $lang }
+  }
+  $homeBody = $homeTemplate.Replace('{{CATEGORY_CARDS}}', $categoryCards).Replace('{{FEATURED}}', $featuredHtml)
+  Write-Text (OutPath $lang 'index.html') (Render-Page $lang ('Generic medicines information worldwide | ' + $siteName) (T $lang 'hero_lede') (PageUrl $lang '/') $alt $homeBody $homeLd 'page-home' 'home')
+  Add-Sitemap (PageUrl $lang '/') $reviewDate
+
+  # Medicine index
+  $alt = Alts-For '/drugs/'
+  $chips = '<button class="chip" type="button" data-category-chip="" aria-pressed="true">' + (Esc (T $lang 'chip_all')) + '</button>'
+  foreach ($category in $categories) {
+    $chips += '<button class="chip" type="button" data-category-chip="' + (Esc $category) + '" aria-pressed="false">' + (Esc $category) + '</button>'
+  }
+  $allCards = ''
+  foreach ($drug in $drugs) { $allCards += Drug-Card $drug $lang }
+  $indexBody = $indexTemplate.Replace('{{CHIPS}}', $chips).Replace('{{COUNT}}', [string]$drugs.Count).Replace('{{CARDS}}', $allCards)
+  Write-Text (OutPath $lang 'drugs\index.html') (Render-Page $lang ((T $lang 'idx_title') + ' | ' + $siteName) (T $lang 'idx_lede') (PageUrl $lang '/drugs/') $alt $indexBody $null 'page-index' 'medicines')
+  Add-Sitemap (PageUrl $lang '/drugs/') $reviewDate
+
+  # News index
+  $alt = Alts-For '/news/'
+  $newsCategories = @()
+  foreach ($item in $news) {
+    if ($newsCategories -notcontains $item.category) { $newsCategories += $item.category }
+  }
+  $newsChips = '<button class="chip" type="button" data-news-chip="" aria-pressed="true">' + (Esc (T $lang 'news_all')) + '</button>'
+  foreach ($category in ($newsCategories | Sort-Object)) {
+    $newsChips += '<button class="chip" type="button" data-news-chip="' + (Esc $category) + '" aria-pressed="false">' + (Esc $category) + '</button>'
+  }
+  $newsCards = ''
+  foreach ($item in $news) {
+    $matched = @(Find-NewsDrugs $item)
+    $extraTerms = ''
+    foreach ($drug in $matched) { $extraTerms += ' ' + $drug.name }
+    $searchText = [regex]::Replace(($item.title + ' ' + $item.summary + ' ' + $item.category + $extraTerms), '\s+', ' ').Trim().ToLower()
+    $itemUrl = PageUrl $lang ('/news/' + $item.slug + '/')
+    $newsCards += '<article class="news-card" data-news-card data-news-category="' + (Esc $item.category) + '" data-news-search="' + (Esc $searchText) + '"><div class="news-card-top"><span class="tag">' + (Esc $item.category) + '</span><time datetime="' + (Esc $item.date) + '">' + (Esc $item.date) + '</time></div><h2><a href="' + (Esc $itemUrl) + '">' + (Esc $item.title) + '</a></h2><p>' + (Esc $item.summary) + '</p><div class="news-card-foot"><span>' + (Esc $item.sourceName) + '</span><a href="' + (Esc $itemUrl) + '">' + (Esc (T $lang 'news_read')) + ' &rarr;</a></div></article>'
+  }
+  $newsIndexBody = $newsIndexTemplate.Replace('{{NEWS_CHIPS}}', $newsChips).Replace('{{NEWS_CARDS}}', $newsCards).Replace('__COUNT__', [string]$news.Count)
+  $newsIndexLd = [ordered]@{ '@context' = 'https://schema.org'; '@type' = 'CollectionPage'; name = (T $lang 'news_title'); url = (PageUrl $lang '/news/'); description = (T $lang 'news_lede'); publisher = [ordered]@{ '@id' = $siteUrl + '#organization' } }
+  Write-Text (OutPath $lang 'news\index.html') (Render-Page $lang ((T $lang 'news_title') + ' | ' + $siteName) (T $lang 'news_lede') (PageUrl $lang '/news/') $alt $newsIndexBody $newsIndexLd 'page-news-index' 'news')
+  Add-Sitemap (PageUrl $lang '/news/') $reviewDate
+
+  # News detail pages
+  foreach ($item in $news) {
+    $path = '/news/' + $item.slug + '/'
+    $canonical = PageUrl $lang $path
+    $alt = Alts-For $path
+    $matched = @(Find-NewsDrugs $item)
+
+    $tagHtml = ''
+    foreach ($drug in $matched) {
+      $tagHtml += '<a class="tag tag-drug" href="' + (Esc (DrugUrl $drug $lang)) + '">' + (Esc $drug.name) + ' ' + (Esc (T $lang 'news_profile')) + ' &nearr;</a>'
+    }
+    $tagHtml += '<span class="tag tag-plain">' + (Esc $item.category) + '</span>'
+
+    $mappedCategory = [string]$newsToDrugCategory[$item.category]
+    $areaDrugs = @()
+    if ($mappedCategory) { $areaDrugs = @($drugs | Where-Object { $_.category -eq $mappedCategory }) }
+    $areaSlugs = @($areaDrugs | ForEach-Object { $_.slug })
+    if ($areaDrugs.Count -lt 3) {
+      $fallback = @($drugs | Where-Object { $areaSlugs -notcontains $_.slug } | Select-Object -First (3 - $areaDrugs.Count))
+      $areaDrugs = @($areaDrugs) + @($fallback)
+    }
+    $medicineLinks = ''
+    foreach ($drug in ($areaDrugs | Select-Object -First 3)) {
+      $medicineLinks += '<li><a href="' + (Esc (DrugUrl $drug $lang)) + '">' + (Esc $drug.name) + '</a></li>'
+    }
+
+    $relatedNews = @($news | Where-Object { $_.category -eq $item.category -and $_.slug -ne $item.slug } | Select-Object -First 4)
+    if ($relatedNews.Count -lt 4) {
+      $extraNews = @($news | Where-Object { $_.category -ne $item.category -and $_.slug -ne $item.slug } | Select-Object -First (4 - $relatedNews.Count))
+      $relatedNews = @($relatedNews) + @($extraNews)
+    }
+    $relatedNewsHtml = ''
+    foreach ($related in $relatedNews) {
+      $relatedNewsHtml += '<li><time datetime="' + (Esc $related.date) + '">' + (Esc $related.date) + '</time><a href="' + (Esc (PageUrl $lang ('/news/' + $related.slug + '/'))) + '">' + (Esc $related.title) + '</a></li>'
+    }
+
+    $notice = ''
+    if ($lang -ne 'en') { $notice = '<p class="translation-notice">' + (Esc (T $lang 'news_translation_notice')) + '</p>' }
+
+    $body = $newsDetailTemplate
+    $body = $body.Replace('{{NEWS_TITLE}}', (Esc $item.title))
+    $body = $body.Replace('{{NEWS_DATE}}', (Esc $item.date))
+    $body = $body.Replace('{{NEWS_CATEGORY}}', (Esc $item.category))
+    $body = $body.Replace('{{NEWS_SUMMARY}}', (Esc $item.summary))
+    $body = $body.Replace('{{SOURCE_NAME}}', (Esc $item.sourceName))
+    $body = $body.Replace('{{SOURCE_URL}}', (Esc $item.sourceUrl))
+    $body = $body.Replace('{{NEWS_TAGS}}', $tagHtml)
+    $body = $body.Replace('{{MEDICINE_LINKS}}', $medicineLinks)
+    $body = $body.Replace('{{RELATED_NEWS}}', $relatedNewsHtml)
+    $body = $body.Replace('{{TRANSLATION_NOTICE}}', $notice)
+    $body = $body.Replace('{{NEWS_INDEX_URL}}', (Esc (PageUrl $lang '/news/')))
+
+    $about = @()
+    foreach ($drug in $matched) {
+      $about += [ordered]@{ '@type' = 'Drug'; name = $drug.name; description = $drug.intro; url = (DrugUrl $drug $lang) }
+    }
+    $ldArticle = [ordered]@{
+      '@context' = 'https://schema.org'
+      '@type' = 'NewsArticle'
+      headline = $item.title
+      description = $item.summary
+      datePublished = ($item.date + 'T00:00:00+00:00')
+      dateModified = ($item.date + 'T00:00:00+00:00')
+      author = [ordered]@{ '@type' = 'Organization'; name = $siteName; url = $siteUrl }
+      publisher = [ordered]@{ '@id' = ($siteUrl + '#organization') }
+      mainEntityOfPage = $canonical
+      url = $canonical
+      inLanguage = $htmlLang[$lang]
+      articleSection = $item.category
+      isAccessibleForFree = $true
+      about = $about
+      breadcrumb = [ordered]@{
+        '@type' = 'BreadcrumbList'
+        itemListElement = @(
+          [ordered]@{ '@type' = 'ListItem'; position = 1; name = 'Home'; item = (PageUrl $lang '/') },
+          [ordered]@{ '@type' = 'ListItem'; position = 2; name = (T $lang 'news_title'); item = (PageUrl $lang '/news/') },
+          [ordered]@{ '@type' = 'ListItem'; position = 3; name = $item.title; item = $canonical }
+        )
+      }
+    }
+    $articleImagePath = $newsImagePath
+    if ($matched.Count -gt 0) { $articleImagePath = $packshotPaths[$matched[0].slug] }
+    $articleImageUrl = $siteUrl + $articleImagePath
+    $ldArticle['image'] = @($articleImageUrl)
+    $articleTime = $item.date + 'T00:00:00+00:00'
+    $extraMeta = '<meta property="article:published_time" content="' + (Esc $articleTime) + '"><meta property="article:modified_time" content="' + (Esc $articleTime) + '">'
+
+    $title = $item.title
+    if ($item.title.Length -le 45) { $title = $item.title + ' | ' + $siteName }
+    Write-Text (OutPath $lang ('news\' + $item.slug + '\index.html')) (Render-Page $lang $title $item.summary $canonical $alt $body $ldArticle 'page-news-detail' 'news' 'article' $articleImageUrl $extraMeta)
+    Add-Sitemap $canonical $item.date
+  }
+
+  # Categories overview
+  $alt = Alts-For '/categories/'
+  $overviewCards = ''
+  foreach ($category in ($categories | Sort-Object)) {
+    $count = @($drugs | Where-Object { $_.category -eq $category }).Count
+    $slug = Category-Slug $category
+    $desc = $categoryDesc[$category]
+    if (-not $desc) { $desc = 'Public-source medicine profiles.' }
+    $overviewCards += '<article class="audience-card"><h3><a href="' + (Esc $prefix) + '/categories/' + (Esc $slug) + '/">' + (Esc $category) + ' <span aria-hidden="true">&rarr;</span></a></h3><p>' + (Esc $desc) + '</p><p class="card-meta">' + $count + ' ' + (Esc (T $lang 'stat_profiles')) + '</p></article>'
+  }
+  $overviewBody = @'
+<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><span aria-current="page">{{T_breadcrumb_categories}}</span></nav><p class="eyebrow">{{T_cov_eyebrow}}</p><h1>{{T_cov_title}}</h1><p class="page-lede">{{T_cov_lede}}</p></div></section><section class="section section-compact"><div class="shell"><div class="audience-grid">{{CARDS}}</div></div></section>
+'@
+  $overviewBody = $overviewBody.Replace('{{CARDS}}', $overviewCards)
+  Write-Text (OutPath $lang 'categories\index.html') (Render-Page $lang ((T $lang 'cov_title') + ' | ' + $siteName) (T $lang 'cov_lede') (PageUrl $lang '/categories/') $alt $overviewBody $null 'page-categories' 'categories')
+  Add-Sitemap (PageUrl $lang '/categories/') $reviewDate
+
+  # Category pages
+  foreach ($category in $categories) {
+    $slug = Category-Slug $category
+    $path = '/categories/' + $slug + '/'
+    $alt = Alts-For $path
+    $items = @($drugs | Where-Object { $_.category -eq $category })
+    $cards = ''
+    foreach ($item in $items) { $cards += Drug-Card $item $lang }
+    $desc = $categoryDesc[$category]
+    if (-not $desc) { $desc = 'Public-source medicine profiles.' }
+    $body = @'
+<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><a href="{{BASE}}/categories/">{{T_breadcrumb_categories}}</a><span aria-hidden="true">/</span><span aria-current="page">__CAT__</span></nav><p class="eyebrow">{{T_cat_breadcrumb}}</p><h1>__CAT__</h1><p class="page-lede">__DESC__</p></div></section><section class="section section-compact"><div class="shell"><p class="result-count">__COUNT__ __T_COUNT__</p><div class="card-grid">__CARDS__</div><p class="scope-note">{{T_cat_scope}}</p></div></section>
+'@
+    $body = $body.Replace('__CAT__', (Esc $category)).Replace('__DESC__', (Esc $desc)).Replace('__COUNT__', [string]$items.Count).Replace('__T_COUNT__', (Esc (T $lang 'cat_count'))).Replace('__CARDS__', $cards)
+    $ld = [ordered]@{ '@context' = 'https://schema.org'; '@type' = 'CollectionPage'; name = $category; url = (PageUrl $lang $path); description = $desc }
+    Write-Text (OutPath $lang ('categories\' + $slug + '\index.html')) (Render-Page $lang ($category + ' | ' + $siteName) $desc (PageUrl $lang $path) $alt $body $ld 'page-category' 'categories')
+    Add-Sitemap (PageUrl $lang $path) $reviewDate
+  }
+
+  # Medicine detail pages on per-drug hostnames
+  foreach ($drug in $drugs) {
+    $slug = $drug.slug
+    $canonical = DrugUrl $drug $lang
+    $alt = @{}
+    foreach ($l in $langs) { $alt[$l] = DrugUrl $drug $l }
+    $catSlug = Category-Slug $drug.category
+    $strengthHtml = ''
+    foreach ($strength in $drug.strengths) { $strengthHtml += '<span class="tag tag-alt">' + (Esc $strength) + '</span> ' }
+
+    $related = @($drugs | Where-Object { $_.category -eq $drug.category -and $_.slug -ne $slug } | Select-Object -First 3)
+    if ($related.Count -lt 3) {
+      $extra = @($drugs | Where-Object { $_.category -ne $drug.category -and $_.slug -ne $slug } | Select-Object -First (3 - $related.Count))
+      $related = @($related) + @($extra)
+    }
+    $relatedHtml = ''
+    foreach ($item in $related) {
+      $relatedHtml += '<li><a href="' + (Esc (DrugUrl $item $lang)) + '">' + (Esc $item.name) + '</a></li>'
+    }
+
+    $emailBody = 'Hello,' + "`n`n" + 'I would like to request general information about ' + $drug.name + ' (INN).' + "`n`n" + 'Please note: I am not requesting a price, quotation, offer, prescription or delivery.' + "`n`n" + 'Regards,' + "`n"
+    $emailHref = Get-EmailLink ('Information request - ' + $drug.name) $emailBody
+    $waHref = Get-WhatsappLink ('Hello ' + $whatsappHandle + ', I have a general information question about generic medicines. I am not requesting a price or an order.')
+
+    $notice = ''
+    if ($lang -ne 'en') { $notice = '<p class="translation-notice">{{T_translation_notice}}</p>' }
+
+    $body = $drugTemplate
+    $body = $body.Replace('{{NAME}}', (Esc $drug.name))
+    $body = $body.Replace('{{CATEGORY}}', (Esc $drug.category))
+    $body = $body.Replace('{{FORM}}', (Esc $drug.form))
+    $body = $body.Replace('{{STRENGTHS}}', $strengthHtml.Trim())
+    $body = $body.Replace('{{INTRO}}', (Esc $drug.intro))
+    $body = $body.Replace('{{USE}}', (Esc $drug.use))
+    $body = $body.Replace('{{REVIEWED}}', (Esc $drug.reviewed))
+    $body = $body.Replace('{{IMG_SRC}}', (Esc $packshotPaths[$slug]))
+    $body = $body.Replace('{{PACKSHOT_ALT}}', (Esc (T $lang 'packshot_alt')))
+    $body = $body.Replace('{{EMAIL_HREF}}', (Esc $emailHref))
+    $body = $body.Replace('{{WA_HREF}}', (Esc $waHref))
+    $drugNewsHtml = ''
+    foreach ($item in (@($newsByDrug[$slug]) | Select-Object -First 3)) {
+      $drugNewsHtml += '<li><time datetime="' + (Esc $item.date) + '">' + (Esc $item.date) + '</time><a href="' + (Esc (PageUrl $lang ('/news/' + $item.slug + '/'))) + '">' + (Esc $item.title) + '</a></li>'
+    }
+    $drugNewsCard = ''
+    if ($drugNewsHtml) {
+      $drugNewsCard = '<div class="related-card"><p class="eyebrow">' + (Esc (T $lang 'news_eyebrow')) + '</p><h2>' + (Esc (T $lang 'news_related')) + '</h2><ul>' + $drugNewsHtml + '</ul></div>'
+    }
+    $body = $body.Replace('{{NEWS_CARD}}', $drugNewsCard)
+    $body = $body.Replace('{{RELATED}}', $relatedHtml)
+    $body = $body.Replace('{{TRANSLATION_NOTICE}}', $notice)
+    $body = $body.Replace('{{HOME_URL}}', (Esc (PageUrl $lang '/')))
+    $body = $body.Replace('{{MEDICINES_URL}}', (Esc (PageUrl $lang '/drugs/')))
+    $body = $body.Replace('{{CATEGORY_URL}}', (Esc (PageUrl $lang ('/categories/' + $catSlug + '/'))))
+    $body = $body.Replace('{{SOURCES_URL}}', (Esc (PageUrl $lang '/sources/')))
+
+    $ld = [ordered]@{
+      '@context' = 'https://schema.org'
+      '@type' = 'MedicalWebPage'
+      name = $drug.name + ' - generic medicine profile'
+      description = $drug.intro
+      url = $canonical
+      inLanguage = $htmlLang[$lang]
+      lastReviewed = $drug.reviewed
+      publisher = [ordered]@{ '@id' = $siteUrl + '#organization' }
+      mainEntity = [ordered]@{ '@type' = 'Drug'; name = $drug.name; description = $drug.intro; dosageForm = $drug.form; url = $canonical }
+      breadcrumb = [ordered]@{
+        '@type' = 'BreadcrumbList'
+        'itemListElement' = @(
+          [ordered]@{ '@type' = 'ListItem'; position = 1; name = 'Home'; item = (PageUrl $lang '/') },
+          [ordered]@{ '@type' = 'ListItem'; position = 2; name = 'Medicines'; item = (PageUrl $lang '/drugs/') },
+          [ordered]@{ '@type' = 'ListItem'; position = 3; name = $drug.category; item = (PageUrl $lang ('/categories/' + $catSlug + '/')) },
+          [ordered]@{ '@type' = 'ListItem'; position = 4; name = $drug.name; item = $canonical }
+        )
+      }
+    }
+    $title = $drug.name + ' - generic medicine profile | ' + $siteName
+    $description = $drug.name + ': ' + $drug.intro
+    Write-Text (OutPath $lang ('drugs\' + $slug + '\index.html')) (Render-Page $lang $title $description $canonical $alt $body $ld 'page-drug' 'medicines')
+    Add-Sitemap $canonical $drug.reviewed
+  }
+
+  # Static pages
+  $pageDefs = @(
+    @{ File = 'about.html'; Path = '/about/'; Active = 'about' },
+    @{ File = 'editorial-policy.html'; Path = '/editorial-policy/'; Active = '' },
+    @{ File = 'privacy.html'; Path = '/privacy/'; Active = '' },
+    @{ File = 'terms.html'; Path = '/terms/'; Active = '' },
+    @{ File = 'contact.html'; Path = '/contact/'; Active = 'contact' },
+    @{ File = 'sources.html'; Path = '/sources/'; Active = '' }
+  )
+  foreach ($page in $pageDefs) {
+    $key = $page.File.Replace('.html', '')
+    $pageBody = ''
+    $pagesNode = $i18n[$lang].pages
+    if ($lang -ne 'en' -and $null -ne $pagesNode -and $null -ne $pagesNode.PSObject.Properties[$key]) {
+      $pageBody = [string]$pagesNode.PSObject.Properties[$key].Value
+    } else {
+      $pageBody = Read-Text (Join-Path $contentDir $page.File)
+    }
+    $waGeneral = Get-WhatsappLink ('Hello ' + $whatsappHandle + ', I have a general question about the information on genericdrug.world.')
+    $pageBody = $pageBody.Replace('{{EMAIL}}', (Esc $email)).Replace('{{WHATSAPP}}', (Esc $whatsappHandle)).Replace('{{WA_LINK}}', (Esc $waGeneral))
+    $title = $key + ' | ' + $siteName
+    $desc = T $lang 'footer_intro'
+    $alt = Alts-For $page.Path
+    Write-Text (OutPath $lang $page.File) (Render-Page $lang $title $desc (PageUrl $lang $page.Path) $alt $pageBody $null 'page-static' $page.Active)
+    Add-Sitemap (PageUrl $lang $page.Path) $reviewDate
+  }
+
+  # 404
+  $alt = Alts-For '/404/'
+  $notFound = @'
+<section class="page-hero"><div class="shell"><p class="eyebrow">{{T_notfound_eyebrow}}</p><h1>{{T_notfound_title}}</h1><p class="page-lede">{{T_notfound_text}}</p></div></section>
+'@
+  Write-Text (OutPath $lang '404.html') (Render-Page $lang ('404 | ' + $siteName) (T $lang 'notfound_text') (PageUrl $lang '/404/') $alt $notFound $null 'page-static' '')
+}
+
+# ---------------------------------------------------------------------------
+# Redirects, sitemap, robots, assets
+# ---------------------------------------------------------------------------
+$redirects = ''
+foreach ($drug in $drugs) {
+  $target = 'https://' + $drug.slug + '.' + $siteHost + '/'
+  $redirects += '/drugs/' + $drug.slug + '/ ' + $target + ' 301' + "`n"
+  $redirects += '/drugs/' + $drug.slug + ' ' + $target + ' 301' + "`n"
+}
+Write-Text (Join-Path $distDir '_redirects') $redirects
+
+$xml = '<?xml version="1.0" encoding="UTF-8"?>' + "`n" + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "`n"
+foreach ($entry in $sitemapEntries) {
+  $xml += '  <url><loc>' + (Esc $entry.Url) + '</loc><lastmod>' + $entry.Last + '</lastmod><changefreq>monthly</changefreq></url>' + "`n"
+}
+$xml += '</urlset>' + "`n"
+Write-Text (Join-Path $distDir 'sitemap.xml') $xml
+Write-Text (Join-Path $distDir 'robots.txt') ('User-agent: *' + "`n" + 'Allow: /' + "`n" + 'Sitemap: ' + $siteUrl + '/sitemap.xml' + "`n")
+Write-Text (Join-Path $distDir 'CNAME') ($siteUrl.Replace('https://', '') + "`n")
+
+Copy-Item -LiteralPath (Join-Path $assetsDir 'styles.css') -Destination (Join-Path $distDir 'styles.css') -Force
+Copy-Item -LiteralPath (Join-Path $assetsDir 'app.js') -Destination (Join-Path $distDir 'app.js') -Force
+Copy-Item -LiteralPath (Join-Path $assetsDir 'chat.js') -Destination (Join-Path $distDir 'chat.js') -Force
+Copy-Item -LiteralPath (Join-Path $assetsDir 'logo.png') -Destination (Join-Path $distDir 'logo.png') -Force
+$publicDrugs = $drugs | Select-Object name, slug, category, form, strengths, intro, use, reviewed
+$publicJson = $publicDrugs | ConvertTo-Json -Depth 6
+Write-Text (Join-Path $distDir 'data\drugs.json') $publicJson
+$publicNews = $news | Select-Object title, slug, date, category, summary, sourceName, sourceUrl
+Write-Text (Join-Path $distDir 'data\news.json') ($publicNews | ConvertTo-Json -Depth 6)
+
+Write-Host ('Build complete: ' + $drugs.Count + ' profiles, ' + $news.Count + ' news items x ' + $langs.Count + ' languages, ' + $categories.Count + ' categories, ' + $sitemapEntries.Count + ' sitemap URLs.')
+Write-Host ('Output: ' + $distDir)

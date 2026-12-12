@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="{{HTML_LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="robots" content="index, follow">
+{{ALT_LINKS}}
+<meta property="og:type" content="{{OG_TYPE}}">
+<meta property="og:url" content="{{CANONICAL}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:site_name" content="World Generic Drug Alliance">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="{{OG_IMAGE}}">
+{{EXTRA_META}}
+<meta name="theme-color" content="#0b2438">
+<link rel="icon" type="image/png" href="/logo.png">
+{{JSONLD}}
+{{CHAT_CONFIG}}
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="{{BODY_CLASS}}">
+<a class="skip-link" href="#main">{{T_skip}}</a>
+<div class="legal-strip"><div class="shell">{{T_legal_strip}}</div></div>
+<header class="site-header">
+  <div class="shell nav-wrap">
+    <a class="brand" href="{{BASE}}/"{{NAV_HOME}}><img class="brand-mark-img" src="/logo.png" alt="" width="40" height="40"><span class="brand-text">World Generic Drug Alliance<small>{{T_brand_sub}}</small></span></a>
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <a href="{{BASE}}/drugs/"{{NAV_MEDICINES}}>{{T_nav_medicines}}</a>
+      <a href="{{BASE}}/categories/"{{NAV_CATEGORIES}}>{{T_nav_categories}}</a>
+      <a href="{{BASE}}/news/"{{NAV_NEWS}}>{{T_nav_news}}</a>
+      <a href="{{BASE}}/about/"{{NAV_ABOUT}}>{{T_nav_about}}</a>
+      <a href="{{BASE}}/contact/"{{NAV_CONTACT}}>{{T_nav_contact}}</a>
+    </nav>
+    <div class="lang-switch" aria-label="Language">{{LANG_LINKS}}</div>
+  </div>
+</header>
+<main id="main">{{BODY}}</main>
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div class="footer-intro">
+      <a class="brand brand-footer" href="{{BASE}}/"><span class="brand-mark" aria-hidden="true">WG</span><span class="brand-text">World Generic Drug Alliance</span></a>
+      <p>{{T_footer_intro}}</p>
+    </div>
+    <div>
+      <h2 class="footer-heading">{{T_footer_explore}}</h2>
+      <ul class="footer-links">
+        <li><a href="{{BASE}}/drugs/">{{T_footer_medicine_index}}</a></li>
+        <li><a href="{{BASE}}/categories/">{{T_footer_categories}}</a></li>
+        <li><a href="{{BASE}}/news/">{{T_footer_news}}</a></li>
+        <li><a href="{{BASE}}/about/">{{T_footer_about}}</a></li>
+        <li><a href="{{BASE}}/contact/">{{T_footer_contact}}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-heading">{{T_footer_policies}}</h2>
+      <ul class="footer-links">
+        <li><a href="{{BASE}}/editorial-policy/">{{T_footer_editorial}}</a></li>
+        <li><a href="{{BASE}}/privacy/">{{T_footer_privacy}}</a></li>
+        <li><a href="{{BASE}}/terms/">{{T_footer_terms}}</a></li>
+        <li><a href="{{BASE}}/sources/">{{T_source_link}}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-heading">{{T_footer_notice}}</h2>
+      <p class="footer-note">{{T_footer_notice_text}}</p>
+    </div>
+  </div>
+  <div class="shell footer-registration">Hong Kong Business Registration No. 77821548 &middot; Flat 2304, 23/F, Ho King Commercial Centre, 2-16 Fa Yuen Street, Mong Kok, Hong Kong</div>
+  <div class="shell footer-bottom"><span>&copy; {{YEAR}} World Generic Drug Alliance. Not-for-profit public-interest organisation registered in Hong Kong.</span><span>{{T_footer_bottom_right}}</span></div>
+</footer>
+<script src="/app.js" defer></script>
+<script src="/chat.js" defer></script>
+</body>
+</html>

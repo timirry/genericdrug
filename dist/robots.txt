@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://genericdrug.world/sitemap.xml

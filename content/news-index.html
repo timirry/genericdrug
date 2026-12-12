@@ -1,0 +1,20 @@
+<section class="page-hero">
+  <div class="shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><span aria-current="page">{{T_breadcrumb_news}}</span></nav>
+    <p class="eyebrow">{{T_news_eyebrow}}</p>
+    <h1>{{T_news_title}}</h1>
+    <p class="page-lede">{{T_news_lede}}</p>
+  </div>
+</section>
+<section class="section section-compact">
+  <div class="shell">
+    <div class="filter-bar news-filter-bar">
+      <input id="news-search" class="news-search" type="search" aria-label="{{T_news_search}}" placeholder="{{T_news_search}}" autocomplete="off">
+      <div class="chips news-chips">{{NEWS_CHIPS}}</div>
+    </div>
+    <p class="result-count"><span id="news-count-num">__COUNT__</span> {{T_news_count}}</p>
+    <div class="news-grid">{{NEWS_CARDS}}</div>
+    <p class="empty-state" id="news-empty" hidden>{{T_news_empty}}</p>
+    <p class="scope-note">{{T_news_disclaimer}}</p>
+  </div>
+</section>

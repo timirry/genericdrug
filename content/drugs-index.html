@@ -1,0 +1,34 @@
+<section class="page-hero">
+  <div class="shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><span aria-current="page">{{T_breadcrumb_medicines}}</span></nav>
+    <p class="eyebrow">{{T_idx_eyebrow}}</p>
+    <h1>{{T_idx_title}}</h1>
+    <p class="page-lede">{{T_idx_lede}}</p>
+  </div>
+</section>
+
+<section class="section section-compact">
+  <div class="shell">
+    <div class="filter-bar">
+      <label class="search-wrap">
+        <span class="sr-only">{{T_search_placeholder}}</span>
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+        <input id="drug-search" type="search" placeholder="{{T_search_placeholder}}" autocomplete="off">
+      </label>
+      <div class="select-wrap">
+        <label class="sr-only" for="form-filter">{{T_form_all}}</label>
+        <select id="form-filter">
+          <option value="">{{T_form_all}}</option>
+          <option value="Tablets">Tablets</option>
+          <option value="Capsules">Capsules</option>
+          <option value="Injection">Injection</option>
+        </select>
+      </div>
+    </div>
+    <div class="chips" id="category-filters" role="group" aria-label="Filter">{{CHIPS}}</div>
+    <p class="result-count" id="result-count" aria-live="polite">{{COUNT}} {{T_result_count}}</p>
+    <div class="card-grid" id="drug-grid">{{CARDS}}</div>
+    <p class="empty-state" id="empty-state" hidden>{{T_empty}}</p>
+    <p class="scope-note">{{T_scope_note}}</p>
+  </div>
+</section>
