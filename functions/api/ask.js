@@ -69,7 +69,7 @@ export async function onRequestPost(context) {
       return jsonResponse({ answer: 'The AI assistant is not configured on this deployment yet. Please use the contact page.' });
     }
 
-    const result = await env.AI.run('@cf/meta/llama-3.1-8b-instruct', {
+    const result = await env.AI.run('@cf/meta/llama-3.3-70b-instruct-fp8-fast', {
       messages: messages,
       max_tokens: 320,
       temperature: 0.2
@@ -78,6 +78,6 @@ export async function onRequestPost(context) {
     const answer = String(result.response || result.result || '').trim().slice(0, 1400);
     return jsonResponse({ answer: answer || 'The assistant could not produce an answer. Please use the contact page.' });
   } catch (error) {
-    return jsonResponse({ answer: 'The assistant is temporarily unavailable. Please use the contact page.', _debug: String((error && error.message) || error) });
+    return jsonResponse({ answer: 'The assistant is temporarily unavailable. Please use the contact page.' });
   }
 }
