@@ -675,7 +675,7 @@ foreach ($lang in $langs) {
     $title = $key + ' | ' + $siteName
     $desc = T $lang 'footer_intro'
     $alt = Alts-For $page.Path
-    Write-Text (OutPath $lang $page.File) (Render-Page $lang $title $desc (PageUrl $lang $page.Path) $alt $pageBody $null 'page-static' $page.Active)
+    Write-Text (OutPath $lang ($key + '\index.html')) (Render-Page $lang $title $desc (PageUrl $lang $page.Path) $alt $pageBody $null 'page-static' $page.Active)
     Add-Sitemap (PageUrl $lang $page.Path) $reviewDate
   }
 
