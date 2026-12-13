@@ -69,7 +69,7 @@ export async function onRequestPost(context) {
       return jsonResponse({ answer: 'The AI assistant is not configured on this deployment yet. Please use the contact page.' });
     }
 
-    const result = await env.AI.run('@cf/meta/llama-3.3-70b-instruct-fp8-fast', {
+    const result = await env.AI.run('@cf/qwen/qwen3-30b-a3b-fp8', {
       messages: messages,
       max_tokens: 320,
       temperature: 0.2
