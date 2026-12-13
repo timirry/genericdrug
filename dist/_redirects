@@ -1,1 +1,1 @@
-IyBNZWRpY2luZSBwcm9maWxlcyBhcmUgc2VydmVkIGF0IC9kcnVncy88c2x1Zz4vIG9uIHRoZSBtYWluIGRvbWFpbi4gTm8gZHluYW1pYyByZWRpcmVjdHMgcmVxdWlyZWQuCg==
+# Medicine profiles are served at /drugs/<slug>/ on the main domain. No dynamic redirects required.
