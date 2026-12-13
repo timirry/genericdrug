@@ -117,9 +117,8 @@ Cloudflare Pages does **not** accept `*.genericdrug.world` as a Pages custom-dom
 
 Workers AI:
 
-- `wrangler.toml` declares `[ai] binding = "AI"`, but Cloudflare requires Pages Functions AI bindings to be added in the dashboard.
-- In Cloudflare Dashboard → **Workers & Pages** → **generic-drug** → **Settings → Bindings**, add a binding of type **Workers AI** with variable name `AI`, then redeploy.
-- `functions/api/ask.js` responds to `POST /api/ask`. Until the binding exists, the API returns a fallback message.
+- A **Workers AI** binding named `AI` is configured in Cloudflare Dashboard → **Workers & Pages** → **generic-drug** → **Settings → Bindings**. `wrangler.toml` also declares `[ai] binding = "AI"` for local parity.
+- `functions/api/ask.js` responds to `POST /api/ask` and uses the current `@cf/meta/llama-3.3-70b-instruct-fp8-fast` model. If a model is deprecated or the binding is missing, the API returns a safe fallback message directing visitors to the contact page.
 - The local demo admin in `admin/` is not deployed; only `dist/` is published.
 
 Do **not** use GitHub Pages. GitHub's Pages limits state it is not intended for online business or commercial-transaction sites, and free-account Pages requires a public repository.
