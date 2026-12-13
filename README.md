@@ -138,17 +138,14 @@ Do **not** use GitHub Pages. GitHub's Pages limits state it is not intended for 
 
 ## Google SEO integration
 
-The build script injects Google tags into the `<head>` of every generated page from two variables in `scripts/build.ps1`:
+Google integration is active and live:
 
-- `$gscVerification` — the HTML verification token from Google Search Console (the `content` value of the `google-site-verification` meta tag). When set, `<meta name="google-site-verification" content="...">` is added to every page.
-- `$gaMeasurementId` — the GA4 Measurement ID (format `G-XXXXXXXXXX`). When set, the standard `gtag.js` snippet is added to every page.
+- **Search Console verification** uses a DNS TXT record on the Cloudflare zone, not an HTML meta tag. The record `genericdrug.world TXT "google-site-verification=k5Eh-OgJxEpVWVtWG7FkeK-P39QFV6RmPn-XVfXwq5U"` is in place. Keep this record; removing it breaks verification.
+- **Google Tag Manager** container `GTM-P7XP3VFS` is injected into the `<head>` of every generated page via `$gtmId` in `scripts/build.ps1`. The snippet loads `https://www.googletagmanager.com/gtm.js?id=GTM-P7XP3VFS` and initializes `dataLayer`. Configure tags, GA4 and any other tracking inside the GTM container itself — no site rebuild is needed for changes made in GTM.
 
-Both are empty by default, so no Google tags are emitted until credentials are supplied. To activate:
+To change the container, update `$gtmId` in `scripts/build.ps1`, rebuild, and commit `scripts/build.ps1` plus the regenerated `dist/` to `main`.
 
-1. In [Google Search Console](https://search.google.com/search-console), add the `genericdrug.world` property and choose the **HTML tag** verification method. Copy the token and set `$gscVerification` in `scripts/build.ps1`.
-2. In [Google Analytics](https://analytics.google.com/), create a GA4 property and copy its Measurement ID. Set `$gaMeasurementId` in `scripts/build.ps1`.
-3. Rebuild, commit `scripts/build.ps1` and the regenerated `dist/`, and push to `main`.
-4. Back in Search Console, click **Verify** (the meta tag is now live), then open **Sitemaps** and submit `sitemap.xml`.
+In [Google Search Console](https://search.google.com/search-console), the `genericdrug.world` property is verified via the DNS record; open **Sitemaps** and submit `sitemap.xml` to finish indexing setup.
 
 ## Before you go live — unresolved items
 

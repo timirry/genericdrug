@@ -17,10 +17,10 @@ $reviewDate = '2026-12-11'
 $year = '2026'
 $langs = @('en', 'es', 'fr', 'zh')
 
-# Google SEO integration. Fill these in from Google Search Console (HTML verification token)
-# and Google Analytics 4 (Measurement ID, format G-XXXXXXXXXX). Leave empty to omit the tags.
-$gscVerification = ''
-$gaMeasurementId = ''
+# Google SEO integration.
+# Search Console verification uses a DNS TXT record at the Cloudflare zone (no meta tag needed).
+# $gtmId is the Google Tag Manager container ID; leave empty to omit the GTM snippet.
+$gtmId = 'GTM-P7XP3VFS'
 $htmlLang = @{ en = 'en'; zh = 'zh-Hans'; es = 'es'; fr = 'fr' }
 $langLabel = @{ en = 'EN'; zh = (-join ([char[]]@(0x4E2D, 0x6587))); es = 'ES'; fr = 'FR' }
 
@@ -132,13 +132,14 @@ function Lang-Links($alternates, [string]$current) {
 
 function Get-SeoHead() {
   $out = ''
-  if ($gscVerification) {
-    $out += '<meta name="google-site-verification" content="' + (Esc $gscVerification) + '">' + "`n"
-  }
-  if ($gaMeasurementId) {
-    $safeId = Esc $gaMeasurementId
-    $out += '<script async src="https://www.googletagmanager.com/gtag/js?id=' + $safeId + '"></script>' + "`n"
-    $out += '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(''js'',new Date());gtag(''config'',''' + $safeId + ''');</script>' + "`n"
+  if ($gtmId) {
+    $safeId = Esc $gtmId
+    $out += '<script async src="https://www.googletagmanager.com/gtm.js?id=' + $safeId + '"></script>' + "`n"
+    $out += '<script>' + "`n"
+    $out += '  window.dataLayer = window.dataLayer || [];' + "`n"
+    $out += '  function gtag(){dataLayer.push(arguments);}' + "`n"
+    $out += '  gtag(''js'', new Date());' + "`n"
+    $out += '</script>' + "`n"
   }
   return $out
 }
