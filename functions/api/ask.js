@@ -56,8 +56,8 @@ export async function onRequestPost(context) {
       'Never claim regulatory approval, equivalence between products, or that a medicine is safe or effective for the visitor.',
       'Never invent a medicine name, manufacturer, or source. Do not mention any manufacturer or supplier name.',
       'Keep the answer under 140 words. Be neutral and factual.',
-      'Always answer in the language requested in the visitor message.',
-      'End with this exact sentence in the requested language: Based on public-source profiles on genericdrug.world.'
+      'Always write the entire answer in the requested language and nothing else. Do not echo the prompt, labels or the phrase "SITE PROFILES".',
+      'End with this exact sentence as the final line: Based on public-source profiles on genericdrug.world.'
     ].join(' ');
 
     const messages = [
@@ -69,7 +69,7 @@ export async function onRequestPost(context) {
       return jsonResponse({ answer: 'The AI assistant is not configured on this deployment yet. Please use the contact page.' });
     }
 
-    const result = await env.AI.run('@cf/qwen/qwen3-30b-a3b-fp8', {
+    const result = await env.AI.run('@cf/meta/llama-3.3-70b-instruct-fp8-fast', {
       messages: messages,
       max_tokens: 320,
       temperature: 0.2
