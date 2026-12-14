@@ -224,7 +224,11 @@ function Drug-Card($drug, [string]$lang) {
 
 function New-Packshot($drug) {
   $slug = $drug.slug
-  # All packshots are neutral illustrations: no manufacturer logos or watermarks.
+  $realPng = Join-Path $assetsDir ('packshots\' + $slug + '.png')
+  if (Test-Path -LiteralPath $realPng) {
+    Copy-Item -LiteralPath $realPng -Destination (Join-Path $distDir ('packshots\' + $slug + '.png')) -Force
+    return '/packshots/' + $slug + '.png'
+  }
   $name = $drug.name
   if ($name.Length -gt 42) { $name = $name.Substring(0, 39) + '...' }
   $dose = ($drug.strengths -join ' / ')

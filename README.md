@@ -17,7 +17,7 @@ It publishes INN-keyed generic medicine profiles and sourced innovative-medicine
 | `assets/app.js` | Client-side search and filters on the medicine index and news index. |
 | `assets/chat.js` | Front-end for the AI information assistant. |
 | `assets/logo.png`, `assets/wg-alliance-logo.png` | Site-ready 256px LOGO and its full-resolution source. |
-| `assets/packshots/` | Empty; packshots are generated as neutral SVGs into `dist/packshots/` by the build script. |
+| `assets/packshots/` | Drop `assets/packshots/<slug>.png` here to replace an SVG placeholder with an authorised packshot. |
 | `scripts/build.ps1` | Zero-dependency generator. Reads the files above and writes `dist/`. |
 | `admin/server.ps1`, `admin/index.html` | Local demo admin for editing news and medicine profiles. |
 | `functions/api/ask.js` | Cloudflare Pages Function for the AI assistant. Kept at repo root; Pages discovers it automatically. |
@@ -91,7 +91,13 @@ $whatsappNumber = ''
 
 ## Packaging images
 
-All 60 medicine profiles use neutral SVG illustrations generated at `dist/packshots/<slug>.svg`. They show only the generic name (INN), dosage form and strengths, with a visible note that they are illustrative, not product photographs. No manufacturer logos, brand names or watermarks are present, which matches the site's policy of not naming manufacturers or suppliers. The generator lives in `New-Packshot` in `scripts/build.ps1`; use the drug slug from `data/drugs.json`.
+57 drugs now use real outer-packaging photographs downloaded from the manufacturer's official sites and stored as `assets/packshots/<slug>.png`. The remaining drugs fall back to a neutral SVG at `dist/packshots/<slug>.svg`. To add or replace a real packshot, place an authorised image at:
+
+```text
+assets/packshots/<slug>.png
+```
+
+Then rebuild. If the PNG exists, it is used instead of the SVG. Use the drug slug from `data/drugs.json` as the filename.
 
 ## Deploy to GitHub + Cloudflare Pages
 
@@ -143,7 +149,7 @@ In [Google Search Console](https://search.google.com/search-console), the `gener
 
 ## Before you go live — unresolved items
 
-1. **Packshot images.** All profiles now use neutral SVG illustrations. If you later want real photographs, source them with proper authorisation, remove manufacturer branding, and update `New-Packshot` accordingly.
+1. **Remaining packshots.** `apalutamide`, `baloxavir-marboxil` and `tenofovir-disoproxil` still use SVG placeholders because no matching official product page was found. Add authorised images following the naming rule above. Keep the image-usage authorisation on file.
 2. **AI guardrail testing.** Test the assistant in at least four languages and confirm it never returns prices, offers, dosage advice, manufacturer names or approval claims. Tighten the system prompt in `functions/api/ask.js` if needed.
 3. **Medical reviewer.** Google treats health content as YMYL. A named reviewer with verifiable credentials and review dates is still needed; placeholder names or attributing regulator content to invented experts are deliberately not used because that would be misleading.
 4. **Contact domain.** `timirry@foxmail.com` is a personal mailbox. Use `info@genericdrug.world` with SPF, DKIM and DMARC records, then update `$email` and rebuild.
