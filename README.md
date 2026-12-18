@@ -1,6 +1,6 @@
 # genericdrug.world
 
-Static, English-first multilingual information site for the World Generic Drug Alliance (世界仿制药联盟), a Hong Kong-registered not-for-profit public-interest organisation initiated by medical experts, pharmaceutical manufacturers, API and intermediate enterprises, research institutions and universities.
+Static, English-first multilingual information site for the World Generic Drug Alliance, a Hong Kong-registered not-for-profit public-interest organisation initiated by medical experts, pharmaceutical manufacturers, API and intermediate enterprises, research institutions and universities.
 
 It publishes INN-keyed generic medicine profiles and sourced innovative-medicine news worldwide. The site provides information, not professional medical advice; for all questions about generic medicines, please contact us. Manufacturer and supplier names are deliberately omitted.
 

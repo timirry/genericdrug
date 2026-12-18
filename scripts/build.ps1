@@ -330,7 +330,6 @@ $org = [ordered]@{
   '@type' = 'Organization'
   '@id' = $siteUrl + '#organization'
   name = $siteName
-  alternateName = (-join ([char[]]@(0x4E16, 0x754C, 0x4EFF, 0x5236, 0x836F, 0x8054, 0x76DF)))
   legalName = $siteName
   url = $siteUrl
   email = $email
