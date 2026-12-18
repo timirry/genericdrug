@@ -90,6 +90,16 @@
       })
       .then(function (data) {
         pending.textContent = (data && data.answer) ? data.answer : s.chat_error;
+        var c = data && data.contact;
+        if (c && c.email) {
+          var subject = 'Information question - ' + cfg.lang;
+          var link = document.createElement('a');
+          link.className = 'chat-contact';
+          link.href = 'mailto:' + c.email + '?subject=' + encodeURIComponent(subject);
+          link.textContent = c.label || c.email;
+          pending.appendChild(document.createElement('br'));
+          pending.appendChild(link);
+        }
       })
       .catch(function () {
         pending.textContent = s.chat_error;
