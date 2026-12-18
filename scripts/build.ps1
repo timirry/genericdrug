@@ -125,12 +125,14 @@ function Alt-Links([string]$canonical, $alternates) {
 }
 
 function Lang-Links($alternates, [string]$current) {
-  $out = ''
+  $out = '<label class="lang-select-wrap"><span class="lang-select-icon" aria-hidden="true">&#127760;</span><select class="lang-select" aria-label="Language" onchange="if(this.value)window.location.href=this.value">'
   foreach ($lang in $langs) {
-    $active = ''
-    if ($lang -eq $current) { $active = ' aria-current="true" class="lang-active"' }
-    $out += '<a href="' + (Esc $alternates[$lang]) + '" hreflang="' + $htmlLang[$lang] + '"' + $active + '>' + $langLabel[$lang] + '</a>'
+    $selected = ''
+    if ($lang -eq $current) { $selected = ' selected' }
+    $name = [string]$i18n[$lang].name
+    $out += '<option value="' + (Esc $alternates[$lang]) + '" lang="' + $htmlLang[$lang] + '"' + $selected + '>' + (Esc $name) + '</option>'
   }
+  $out += '</select></label>'
   return $out
 }
 
