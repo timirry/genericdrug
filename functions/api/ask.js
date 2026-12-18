@@ -2,7 +2,13 @@ const LANG_NAME = {
   en: 'English',
   zh: 'Simplified Chinese',
   es: 'Spanish',
-  fr: 'French'
+  fr: 'French',
+  de: 'German',
+  pt: 'Portuguese',
+  it: 'Italian',
+  ja: 'Japanese',
+  ar: 'Arabic',
+  ru: 'Russian'
 };
 
 function jsonResponse(payload, status) {

@@ -10,7 +10,8 @@ It publishes INN-keyed generic medicine profiles and sourced innovative-medicine
 | --- | --- |
 | `data/drugs.json` | 60 medicine profiles. Edit names, category, form, strengths, English intro, use and review date here. The `source` field is internal only and is not published. |
 | `data/news.json` | 100 sourced innovative-medicine news items. Edit title, slug, date, category, summary, sourceName and sourceUrl here. |
-| `i18n/en.json`, `zh.json`, `es.json`, `fr.json` | UI strings for English, Simplified Chinese, Spanish and French, plus translated policy page bodies for non-English languages. |
+| `i18n/<lang>.json` | UI strings and translated policy pages for en, es, fr, zh, de, pt, it, ja, ar, ru. |
+| `i18n/content-<lang>.json` | Translated news titles/summaries and medicine intro/use for each non-English language. English uses the source data files. |
 | `content/*.html` | English page templates: home, medicine index/detail, news index/detail, policies and sources. Non-English policy pages come from the `pages` object in each `i18n` file. |
 | `assets/template.html` | Shared head, header, footer, language switcher, LOGO and SEO tags. |
 | `assets/styles.css` | Styling, responsive layout, language switcher, news cards and chat widget. |
@@ -32,15 +33,17 @@ On Windows PowerShell:
 powershell -ExecutionPolicy Bypass -File .\scripts\build.ps1
 ```
 
-Expected summary: `60 profiles, 100 news items x 4 languages, 13 categories, 732 sitemap URLs`. Never edit files inside `dist/` directly; the script recreates it from scratch.
+Expected summary: `60 profiles, 100 news items x 10 languages, 13 categories, 1830 sitemap URLs`. Never edit files inside `dist/` directly; the script recreates it from scratch.
 
 ## Languages
 
-- English is the primary language and lives at the domain root.
-- Other languages live under `/zh/`, `/es/` and `/fr/`.
-- Every page carries canonical and `hreflang` tags for all four languages, plus `x-default`.
-- Medicine descriptions currently use the English source text on all language versions; non-English medicine pages show a visible notice that the translation is being prepared. Add translated fields per drug in a future pass if required.
-- To adjust wording, edit `ui` keys in `i18n/*.json`. Any missing key falls back to English.
+Ten languages: English (en), Spanish (es), French (fr), Simplified Chinese (zh), German (de), Portuguese (pt), Italian (it), Japanese (ja), Arabic (ar) and Russian (ru).
+
+- English is the primary language and lives at the domain root; others live under `/<code>/` (for example `/de/`, `/zh/`).
+- Every page carries canonical and reciprocal `hreflang` tags for all ten languages, plus `x-default` pointing to English.
+- Arabic pages set `dir="rtl"` on `<html>` and use RTL CSS overrides; other languages are left-to-right.
+- News titles/summaries and medicine intro/use are translated per language in `i18n/content-<lang>.json`; a visible notice still marks non-English body text as a translation of the English source for medical-accuracy transparency.
+- To adjust interface wording, edit `ui` keys in `i18n/<lang>.json`. Any missing key falls back to English.
 
 ## Medicine profile URLs
 

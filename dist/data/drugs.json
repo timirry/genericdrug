@@ -7,8 +7,8 @@
         "strengths":  [
                           "50 mg / 200 mg / 25 mg"
                       ],
-        "intro":  "A fixed-dose oral combination of an integrase strand transfer inhibitor and two nucleoside reverse transcriptase inhibitors used in HIV-1 treatment regimens.",
-        "use":  "The source manufacturer\u0027s public catalogue lists this combination as part of a complete regimen for adults and paediatric patients weighing at least 14 kg.",
+        "intro":  "Фиксированная пероральная комбинация ингибитора интегральной транскриптазы и двух нуклеозидных ингибиторов обратной транскриптазы, применяемая в схемах лечения ВИЧ-1.",
+        "use":  "Каталог производителя-источника указывает эту комбинацию как часть полной схемы для взрослых и педиатрических пациентов массой не менее 14 kg.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -24,8 +24,8 @@
                           "14.5 mg",
                           "17.2 mg"
                       ],
-        "intro":  "An orally administered small-molecule glucagon-like peptide-1 receptor agonist described in public manufacturer materials for weight management.",
-        "use":  "The source catalogue describes orforglipron for use alongside reduced-calorie diet and increased physical activity in adults with obesity or overweight.",
+        "intro":  "Пероральный низкомолекулярный агонист рецептора глюкагоноподобного пептида-1, описанный в общедоступных материалах производителя для контроля массы тела.",
+        "use":  "Каталог-источник описывает orforglipron для применения вместе с диетой с пониженной калорийностью и повышенной физической активностью у взрослых с ожирением или избыточной массой тела.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -37,8 +37,8 @@
                           "100 mg",
                           "150 mg"
                       ],
-        "intro":  "An oral small-molecule Ras inhibitor described in the source catalogue as a development candidate for pancreatic cancer.",
-        "use":  "The manufacturer\u0027s public information includes daraxonrasib in its recently introduced oncology range; local approval status varies by jurisdiction.",
+        "intro":  "Пероральный низкомолекулярный ингибитор Ras, описанный в каталоге-источнике как кандидат в разработке при раке поджелудочной железы.",
+        "use":  "Общедоступная информация производителя включает daraxonrasib в недавно добавленный онкологический ассортимент; статус одобрения в разных юрисдикциях различается.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -49,8 +49,8 @@
         "strengths":  [
                           "125 mg"
                       ],
-        "intro":  "An oral small-molecule dopamine receptor agonist and ClpP activator explored in brain tumour research.",
-        "use":  "The source catalogue includes dordaviprone in its recently added oncology range; regulatory status should be checked against the local label.",
+        "intro":  "Пероральный низкомолекулярный агонист дофаминовых рецепторов и активатор ClpP, изучаемый в исследованиях опухолей головного мозга.",
+        "use":  "Каталог-источник включает dordaviprone в недавно добавленный онкологический ассортимент; регуляторный статус следует проверять по местной инструкции.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -61,8 +61,8 @@
         "strengths":  [
                           "120 mg"
                       ],
-        "intro":  "An oral, selective KRAS G12C inhibitor used in precision oncology.",
-        "use":  "The source manufacturer\u0027s catalogue lists sotorasib for certain non-small cell lung cancer and metastatic colorectal cancer settings where a KRAS G12C mutation is present.",
+        "intro":  "Пероральный селективный ингибитор KRAS G12C, применяемый в прецизионной онкологии.",
+        "use":  "Каталог производителя-источника указывает sotorasib для определённых случаев немелкоклеточного рака лёгких и метастатического колоректального рака при наличии мутации KRAS G12C.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -73,8 +73,8 @@
         "strengths":  [
                           "40 mg"
                       ],
-        "intro":  "An oral tyrosine kinase inhibitor designed around EGFR exon 20 insertion alterations.",
-        "use":  "Public manufacturer information describes mobocertinib for non-small cell lung cancer associated with EGFR exon 20 insertion mutations.",
+        "intro":  "Пероральный ингибитор тирозинкиназы, разработанный с учётом изменений вставки в экзоне 20 гена EGFR.",
+        "use":  "Общедоступная информация производителя описывает mobocertinib при немелкоклеточном раке лёгких, связанном с мутациями-вставками в экзоне 20 гена EGFR.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -86,8 +86,8 @@
                           "10 mg",
                           "25 mg"
                       ],
-        "intro":  "An oral MEK1/2 inhibitor used in the management of neurofibromatosis type 1.",
-        "use":  "The source catalogue lists selumetinib for adult and paediatric patients with neurofibromatosis type 1.",
+        "intro":  "Пероральный ингибитор MEK1/2, применяемый при нейрофиброматозе 1 типа.",
+        "use":  "Каталог-источник указывает selumetinib для взрослых и педиатрических пациентов с нейрофиброматозом 1 типа.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -98,8 +98,8 @@
         "strengths":  [
                           "250 mg"
                       ],
-        "intro":  "An oral antiseizure medicine used as adjunctive therapy in Dravet syndrome.",
-        "use":  "The source manufacturer describes stiripentol for seizure episodes associated with Dravet syndrome in patients from six months of age who are also taking clobazam.",
+        "intro":  "Пероральное противосудорожное лекарство, применяемое как вспомогательная терапия при синдроме Драве.",
+        "use":  "Производитель-источник описывает stiripentol при судорожных эпизодах, связанных с синдромом Драве, у пациентов с шести месяцев, которые также принимают clobazam.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -110,8 +110,8 @@
         "strengths":  [
                           "200 mg"
                       ],
-        "intro":  "A narrow-spectrum oral macrolide antibiotic active against Clostridioides difficile.",
-        "use":  "The source catalogue lists fidaxomicin for diarrhoea caused by Clostridioides difficile infection.",
+        "intro":  "Узкоспектральный пероральный макролидный антибиотик, активный в отношении Clostridioides difficile.",
+        "use":  "Каталог-источник указывает fidaxomicin при диарее, вызванной инфекцией Clostridioides difficile.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -122,8 +122,8 @@
         "strengths":  [
                           "500 mg"
                       ],
-        "intro":  "An oral GABA transaminase inhibitor used as adjunctive treatment for refractory seizures.",
-        "use":  "Public manufacturer information describes vigabatrin for refractory complex partial seizures and for infantile spasms in the stated age groups.",
+        "intro":  "Пероральный ингибитор ГАМК-трансферазы, применяемый как вспомогательное лечение при рефрактерных судорогах.",
+        "use":  "Общедоступная информация производителя описывает vigabatrin при рефрактерных сложных парциальных судорогах и инфантильных спазмах в указанных возрастных группах.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -135,8 +135,8 @@
                           "100 mg",
                           "200 mg"
                       ],
-        "intro":  "An oral TRK and ROS1 inhibitor used in tumours with specific gene alterations.",
-        "use":  "The source catalogue lists entrectinib for certain lung cancers and other solid tumours with the relevant gene alterations.",
+        "intro":  "Пероральный ингибитор TRK и ROS1, применяемый при опухолях со специфическими генетическими изменениями.",
+        "use":  "Каталог-источник указывает entrectinib при определённых раках лёгких и других солидных опухолях с соответствующими генетическими изменениями.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -147,8 +147,8 @@
         "strengths":  [
                           "15 mg"
                       ],
-        "intro":  "An oral selective JAK1 inhibitor used in several inflammatory conditions.",
-        "use":  "The source manufacturer lists upadacitinib for active polyarticular juvenile idiopathic arthritis and psoriatic arthritis in the stated age groups.",
+        "intro":  "Пероральный селективный ингибитор JAK1, применяемый при ряде воспалительных заболеваний.",
+        "use":  "Производитель-источник указывает upadacitinib при активном полиартикулярном ювенильном идиопатическом артрите и псориатическом артрите в указанных возрастных группах.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -161,8 +161,8 @@
                           "4 mg",
                           "5 mg"
                       ],
-        "intro":  "An oral pan-FGFR tyrosine kinase inhibitor used in urothelial cancer.",
-        "use":  "The source catalogue describes erdafitinib for adult patients with locally advanced or metastatic urothelial carcinoma.",
+        "intro":  "Пероральный пан-FGFR ингибитор тирозинкиназы, применяемый при уротелиальном раке.",
+        "use":  "Каталог-источник описывает erdafitinib для взрослых пациентов с локально прогрессирующим или метастатическим уротелиальным раком.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -173,8 +173,8 @@
         "strengths":  [
                           "150 mg"
                       ],
-        "intro":  "An oral PI3K-alpha inhibitor used in PIK3CA-altered breast cancer and related overgrowth spectrum.",
-        "use":  "Public manufacturer information lists alpelisib for certain advanced or metastatic breast cancers and for PIK3CA-related overgrowth spectrum.",
+        "intro":  "Пероральный ингибитор PI3K-альфа, применяемый при раке молочной железы с изменением PIK3CA и связанном спектре гиперплазии.",
+        "use":  "Общедоступная информация производителя указывает alpelisib при определённых прогрессирующих или метастатических раках молочной железы и при спектре гиперплазии, связанном с PIK3CA.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -185,8 +185,8 @@
         "strengths":  [
                           "50 mg"
                       ],
-        "intro":  "An oral ghrelin receptor agonist investigated for cancer cachexia.",
-        "use":  "The source catalogue lists anamorelin for adult patients with cancer cachexia associated with several solid tumours.",
+        "intro":  "Пероральный агонист рецептора грелина, изучаемый при раковой кахексии.",
+        "use":  "Каталог-источник указывает anamorelin для взрослых пациентов с раковой кахексией при ряде солидных опухолей.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -197,8 +197,8 @@
         "strengths":  [
                           "500 mg"
                       ],
-        "intro":  "An oral adrenolytic agent used in adrenocortical carcinoma.",
-        "use":  "The source manufacturer describes mitotane for unresectable, functional or non-functional adrenocortical carcinoma.",
+        "intro":  "Пероральный адренолитический препарат, применяемый при раке коры надпочечников.",
+        "use":  "Производитель-источник описывает mitotane при неоперабельном, функциональном или нефункциональном раке коры надпочечников.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -209,8 +209,8 @@
         "strengths":  [
                           "200 mg"
                       ],
-        "intro":  "An oral MET inhibitor used in non-small cell lung cancer with MET exon 14 skipping.",
-        "use":  "The source catalogue lists capmatinib for patients whose tumours carry MET exon 14 skipping mutations.",
+        "intro":  "Пероральный ингибитор MET, применяемый при немелкоклеточном раке лёгких с пропуском экзона 14 гена MET.",
+        "use":  "Каталог-источник указывает capmatinib для пациентов, опухоли которых несут мутации с пропуском экзона 14 гена MET.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -221,8 +221,8 @@
         "strengths":  [
                           "100 mg"
                       ],
-        "intro":  "An oral BCL-2 inhibitor used in certain blood cancers.",
-        "use":  "Public manufacturer information describes venetoclax for adult patients with chronic lymphocytic leukaemia or small lymphocytic lymphoma.",
+        "intro":  "Пероральный ингибитор BCL-2, применяемый при определённых гематологических опухолях.",
+        "use":  "Общедоступная информация производителя описывает venetoclax для взрослых пациентов с хроническим лимфоцитарным лейкозом или малой лимфоцитарной лимфомой.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -233,8 +233,8 @@
         "strengths":  [
                           "4.5 mg"
                       ],
-        "intro":  "An oral FGFR1-3 inhibitor used in cholangiocarcinoma with FGFR2 alterations.",
-        "use":  "The source catalogue lists pemigatinib for previously treated, unresectable locally advanced or metastatic disease with FGFR2 alterations.",
+        "intro":  "Пероральный ингибитор FGFR1-3, применяемый при холангиокарциноме с изменениями FGFR2.",
+        "use":  "Каталог-источник указывает pemigatinib при ранее леченном неоперабельном локально прогрессирующем или метастатическом заболевании с изменениями FGFR2.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -245,8 +245,8 @@
         "strengths":  [
                           "40 mg"
                       ],
-        "intro":  "An oral highly selective RET inhibitor used in RET-altered tumours.",
-        "use":  "The source manufacturer lists selpercatinib for RET-positive advanced non-small cell lung cancer and thyroid cancer.",
+        "intro":  "Пероральный высокоселективный ингибитор RET, применяемый при опухолях с изменениями RET.",
+        "use":  "Производитель-источник указывает selpercatinib при RET-положительном прогрессирующем немелкоклеточном раке лёгких и раке щитовидной железы.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -257,8 +257,8 @@
         "strengths":  [
                           "40 mg"
                       ],
-        "intro":  "An oral hypoxia-inducible factor-2 alpha inhibitor used in renal cell carcinoma and related syndromes.",
-        "use":  "Public manufacturer materials describe belzutifan for certain renal cell carcinoma settings and von Hippel-Lindau disease-associated tumours.",
+        "intro":  "Пероральный ингибитор фактора, индуцируемого гипоксией, 2 альфа, применяемый при почечноклеточном раке и связанных синдромах.",
+        "use":  "Общедоступные материалы производителя описывают belzutifan при определённых случаях почечноклеточного рака и опухолях, связанных с болезнью фон Гиппеля — Линдау.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -269,8 +269,8 @@
         "strengths":  [
                           "75 mg"
                       ],
-        "intro":  "An oral BRAF inhibitor used with a MEK inhibitor in BRAF-mutant cancers.",
-        "use":  "The source catalogue lists encorafenib for BRAF V600-mutant metastatic colorectal cancer and melanoma regimens.",
+        "intro":  "Пероральный ингибитор BRAF, применяемый с ингибитором MEK при опухолях с мутацией BRAF.",
+        "use":  "Каталог-источник указывает encorafenib в схемах при метастатическом колоректальном раке и меланоме с мутацией BRAF V600.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -283,8 +283,8 @@
                           "110 mg",
                           "160 mg"
                       ],
-        "intro":  "An oral menin inhibitor investigated in acute leukaemias with KMT2A rearrangements.",
-        "use":  "The source manufacturer includes revumenib in its recently added oncology range; local approval status varies by jurisdiction.",
+        "intro":  "Пероральный ингибитор менина, изучаемый при острых лейкемиях с перестройками KMT2A.",
+        "use":  "Производитель-источник включает revumenib в недавно добавленный онкологический ассортимент; статус одобрения в разных юрисдикциях различается.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -295,8 +295,8 @@
         "strengths":  [
                           "40 mg"
                       ],
-        "intro":  "An oral dual IDH1/2 inhibitor used in IDH-mutant glioma.",
-        "use":  "Public manufacturer information describes vorasidenib for IDH-mutant diffuse glioma in the settings listed by the source.",
+        "intro":  "Пероральный двойной ингибитор IDH1/2, применяемый при глиоме с мутацией IDH.",
+        "use":  "Общедоступная информация производителя описывает vorasidenib при IDH-мутированной диффузной глиоме в случаях, указанных источником.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -307,8 +307,8 @@
         "strengths":  [
                           "200 mg"
                       ],
-        "intro":  "An oral EZH2 inhibitor used in epithelioid sarcoma and follicular lymphoma.",
-        "use":  "The source catalogue lists tazemetostat for EZH2-altered or relapsed disease settings as described by the manufacturer.",
+        "intro":  "Пероральный ингибитор EZH2, применяемый при эпителиоидной саркоме и фолликулярной лимфоме.",
+        "use":  "Каталог-источник указывает tazemetostat при заболеваниях с изменением EZH2 или рецидивирующих, как описано производителем.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -319,8 +319,8 @@
         "strengths":  [
                           "15 mg"
                       ],
-        "intro":  "An oral MEK1/2 inhibitor used in combination for BRAF-mutant melanoma.",
-        "use":  "The source manufacturer describes binimetinib as part of combination regimens for certain BRAF-mutant cancers.",
+        "intro":  "Пероральный ингибитор MEK1/2, применяемый в комбинации при меланоме с мутацией BRAF.",
+        "use":  "Производитель-источник описывает binimetinib как часть комбинированных схем при определённых опухолях с мутацией BRAF.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -331,8 +331,8 @@
         "strengths":  [
                           "100 mg"
                       ],
-        "intro":  "An oral JAK1/2 and ACVR1 inhibitor used in myelofibrosis.",
-        "use":  "Public manufacturer information lists momelotinib for myelofibrosis with anaemia in the settings described by the source.",
+        "intro":  "Пероральный ингибитор JAK1/2 и ACVR1, применяемый при миелофиброзе.",
+        "use":  "Общедоступная информация производителя указывает momelotinib при миелофиброзе с анемией в случаях, описанных источником.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -343,8 +343,8 @@
         "strengths":  [
                           "86 mg"
                       ],
-        "intro":  "An oral selective oestrogen receptor degrader used in ER-positive breast cancer.",
-        "use":  "The source catalogue lists elacestrant for ER-positive, HER2-negative advanced breast cancer after prior endocrine therapy.",
+        "intro":  "Пероральный селективный деградатор эстрогеновых рецепторов, применяемый при ER-положительном раке молочной железы.",
+        "use":  "Каталог-источник указывает elacestrant при ER-положительном, HER2-отрицательном прогрессирующем раке молочной железы после предшествующей эндокринной терапии.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -356,8 +356,8 @@
                           "200 mg",
                           "400 mg"
                       ],
-        "intro":  "An oral dual endothelin and angiotensin receptor antagonist used in proteinuric kidney disease.",
-        "use":  "The source manufacturer describes sparsentan for immunoglobulin A nephropathy and focal segmental glomerulosclerosis in the listed settings.",
+        "intro":  "Пероральный двойной антагонист рецепторов эндотелина и ангиотензина, применяемый при протеинурической болезни почек.",
+        "use":  "Производитель-источник описывает sparsentan при IgA-нефропатии и фокально-сегментарном гломерулосклерозе в указанных случаях.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -369,8 +369,8 @@
                           "160 mg",
                           "200 mg"
                       ],
-        "intro":  "An oral pan-AKT inhibitor used with endocrine therapy in HR-positive breast cancer.",
-        "use":  "Public manufacturer information lists capivasertib for certain HR-positive, HER2-negative breast cancers with PIK3CA, AKT1 or PTEN alterations.",
+        "intro":  "Пероральный пан-AKT ингибитор, применяемый с эндокринной терапией при HR-положительном раке молочной железы.",
+        "use":  "Общедоступная информация производителя указывает capivasertib при определённых HR-положительных, HER2-отрицательных раках молочной железы с изменениями PIK3CA, AKT1 или PTEN.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -381,8 +381,8 @@
         "strengths":  [
                           "100 mg"
                       ],
-        "intro":  "An oral JAK2/FLT3 inhibitor used in myelofibrosis with thrombocytopenia.",
-        "use":  "The source catalogue describes pacritinib for adult patients with myelofibrosis and low platelet counts.",
+        "intro":  "Пероральный ингибитор JAK2/FLT3, применяемый при миелофиброзе с тромбоцитопенией.",
+        "use":  "Каталог-источник описывает pacritinib для взрослых пациентов с миелофиброзом и низким уровнем тромбоцитов.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -393,8 +393,8 @@
         "strengths":  [
                           "200 mg"
                       ],
-        "intro":  "An oral factor B inhibitor of the complement alternative pathway.",
-        "use":  "The source manufacturer lists iptacopan for complement-mediated kidney diseases such as paroxysmal nocturnal haemoglobinuria and IgA nephropathy.",
+        "intro":  "Пероральный ингибитор фактора B альтернативного пути комплемента.",
+        "use":  "Производитель-источник указывает iptacopan при опосредованных комплементом болезнях почек, таких как пароксизмальная ночная гемоглобинурия и IgA-нефропатия.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -405,8 +405,8 @@
         "strengths":  [
                           "1 mg"
                       ],
-        "intro":  "An oral PARP inhibitor used in BRCA-altered breast cancer.",
-        "use":  "Public manufacturer information describes talazoparib for germline BRCA-mutated, HER2-negative advanced breast cancer.",
+        "intro":  "Пероральный ингибитор PARP, применяемый при раке молочной железы с изменением BRCA.",
+        "use":  "Общедоступная информация производителя описывает talazoparib при HER2-отрицательном прогрессирующем раке молочной железы с герминативной мутацией BRCA.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -417,8 +417,8 @@
         "strengths":  [
                           "140 mg"
                       ],
-        "intro":  "An oral covalent Bruton tyrosine kinase inhibitor used in B-cell malignancies.",
-        "use":  "The source catalogue lists ibrutinib for chronic lymphocytic leukaemia and other B-cell cancers in the settings described by the manufacturer.",
+        "intro":  "Пероральный ковалентный ингибитор тирозинкиназы Брутона, применяемый при B-клеточных опухолях.",
+        "use":  "Каталог-источник указывает ibrutinib при хроническом лимфоцитарном лейкозе и других B-клеточных опухолях в случаях, описанных производителем.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -429,8 +429,8 @@
         "strengths":  [
                           "2 mg"
                       ],
-        "intro":  "An oral sphingosine-1-phosphate receptor modulator used in ulcerative colitis.",
-        "use":  "The source manufacturer describes etrasimod for moderately to severely active ulcerative colitis in adults.",
+        "intro":  "Пероральный модулятор рецептора сфингозин-1-фосфата, применяемый при язвенном колите.",
+        "use":  "Производитель-источник описывает etrasimod при умеренно и тяжёло активном язвенном колите у взрослых.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -442,8 +442,8 @@
                           "3 mg",
                           "9 mg"
                       ],
-        "intro":  "An oral PI3K-alpha inhibitor used in PIK3CA-mutated breast cancer.",
-        "use":  "Public manufacturer information lists inavolisib for certain PIK3CA-mutated, HR-positive breast cancer settings.",
+        "intro":  "Пероральный ингибитор PI3K-альфа, применяемый при раке молочной железы с мутацией PIK3CA.",
+        "use":  "Общедоступная информация производителя указывает inavolisib при определённых случаях рака молочной железы с мутацией PIK3CA и HR-положительным статусом.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -454,8 +454,8 @@
         "strengths":  [
                           "356 mg"
                       ],
-        "intro":  "An oral transthyretin stabiliser used in transthyretin amyloid cardiomyopathy.",
-        "use":  "The source catalogue describes acoramidis for adults with transthyretin amyloid cardiomyopathy.",
+        "intro":  "Пероральный стабилизатор транстиретина, применяемый при транстиретиновой амилоидной кардиомиопатии.",
+        "use":  "Каталог-источник описывает acoramidis для взрослых с транстиретиновой амилоидной кардиомиопатией.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -466,8 +466,8 @@
         "strengths":  [
                           "Injectable formulation"
                       ],
-        "intro":  "A long-acting capsid inhibitor used in HIV-1 treatment.",
-        "use":  "The source manufacturer lists a lenacapavir injection in its antiretroviral range; formulation details should be checked against the local label.",
+        "intro":  "Длительнодействующий ингибитор капсида, применяемый при лечении ВИЧ-1.",
+        "use":  "Производитель-источник указывает инъекцию lenacapavir в своём ассортименте антиретровирусных препаратов; подробности формы следует проверять по местной инструкции.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -478,8 +478,8 @@
         "strengths":  [
                           "Injectable formulation"
                       ],
-        "intro":  "An analogue of C-type natriuretic peptide used in achondroplasia.",
-        "use":  "Public manufacturer information describes vosoritide for children with achondroplasia in the settings listed by the source.",
+        "intro":  "Аналог натрийуретического пептида типа C, применяемый при ахондроплазии.",
+        "use":  "Общедоступная информация производителя описывает vosoritide для детей с ахондроплазией в случаях, указанных источником.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -490,8 +490,8 @@
         "strengths":  [
                           "20 mg"
                       ],
-        "intro":  "An oral multi-kinase inhibitor targeting VEGFR, MET and AXL pathways.",
-        "use":  "The source catalogue lists cabozantinib for renal cell carcinoma and hepatocellular carcinoma in the stated settings.",
+        "intro":  "Пероральный мультикиназный ингибитор, нацеленный на пути VEGFR, MET и AXL.",
+        "use":  "Каталог-источник указывает cabozantinib при почечноклеточном и гепатоцеллюлярном раке в указанных случаях.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -504,8 +504,8 @@
                           "450 mg",
                           "600 mg"
                       ],
-        "intro":  "An oral hypoxia-inducible factor prolyl hydroxylase inhibitor used for anaemia in chronic kidney disease.",
-        "use":  "The source manufacturer describes vadadustat for anaemia associated with chronic kidney disease in the settings listed by the source.",
+        "intro":  "Пероральный ингибитор пролилгидроксилазы фактора, индуцируемого гипоксией, применяемый при анемии при хронической болезни почек.",
+        "use":  "Производитель-источник описывает vadadustat при анемии, связанной с хронической болезнью почек, в случаях, указанных источником.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -517,8 +517,8 @@
                           "5 mg",
                           "10 mg"
                       ],
-        "intro":  "An oral orexin receptor antagonist used for insomnia.",
-        "use":  "Public manufacturer information describes lemborexant for adult patients with insomnia in the stated doses.",
+        "intro":  "Пероральный антагонист рецепторов орексина, применяемый при бессоннице.",
+        "use":  "Общедоступная информация производителя описывает lemborexant для взрослых пациентов с бессонницей в указанных дозах.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -530,8 +530,8 @@
                           "150 mg",
                           "200 mg"
                       ],
-        "intro":  "An oral gonadotropin-releasing hormone receptor antagonist used in endometriosis-associated pain.",
-        "use":  "The source catalogue lists elagolix for endometriosis-associated pain in premenopausal women.",
+        "intro":  "Пероральный антагонист рецептора гонадотропин-рилизинг гормона, применяемый при боли, связанной с эндометриозом.",
+        "use":  "Каталог-источник указывает elagolix при боли, связанной с эндометриозом, у женщин в пременопаузе.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -542,8 +542,8 @@
         "strengths":  [
                           "180 mg"
                       ],
-        "intro":  "An oral ATP citrate lyase inhibitor used to lower LDL cholesterol.",
-        "use":  "The source manufacturer describes bempedoic acid for adults with elevated LDL cholesterol in the settings listed by the source.",
+        "intro":  "Пероральный ингибитор АТФ-цитратлиазы, применяемый для снижения уровня ЛПНП-холестерина.",
+        "use":  "Производитель-источник описывает bempedoic acid для взрослых с повышенным уровнем ЛПНП-холестерина в случаях, указанных источником.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -555,8 +555,8 @@
                           "20 mg",
                           "40 mg"
                       ],
-        "intro":  "An oral cap-dependent endonuclease inhibitor used in influenza.",
-        "use":  "Public manufacturer information lists baloxavir marboxil for influenza A and B in the settings described by the source.",
+        "intro":  "Пероральный ингибитор эндонуклеазы, зависимой от кэпа, применяемый при гриппе.",
+        "use":  "Общедоступная информация производителя указывает baloxavir marboxil при гриппе A и B в случаях, описанных источником.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -570,8 +570,8 @@
                           "3 mg",
                           "4 mg"
                       ],
-        "intro":  "An oral immunomodulatory agent used in multiple myeloma.",
-        "use":  "The source catalogue describes pomalidomide for relapsed or refractory multiple myeloma in the listed regimens.",
+        "intro":  "Пероральный иммуномодулирующий препарат, применяемый при множественной миеломе.",
+        "use":  "Каталог-источник описывает pomalidomide при рецидивирующей или рефрактерной множественной миеломе в указанных схемах.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -585,8 +585,8 @@
                           "15 mg",
                           "20 mg"
                       ],
-        "intro":  "An oral JAK1/JAK2 inhibitor used in myeloproliferative neoplasms.",
-        "use":  "Public manufacturer information describes ruxolitinib for myelofibrosis and polycythaemia vera in the settings listed by the source.",
+        "intro":  "Пероральный ингибитор JAK1/JAK2, применяемый при миелопролиферативных новообразованиях.",
+        "use":  "Общедоступная информация производителя описывает ruxolitinib при миелофиброзе и истинной полицитемии в случаях, указанных источником.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -598,8 +598,8 @@
                           "240 mg",
                           "480 mg"
                       ],
-        "intro":  "An oral cytomegalovirus terminase inhibitor used for prophylaxis in transplant recipients.",
-        "use":  "The source catalogue lists letermovir for cytomegalovirus prophylaxis in the transplant settings described by the manufacturer.",
+        "intro":  "Пероральный ингибитор терминазы цитомегаловируса, применяемый для профилактики у реципиентов трансплантата.",
+        "use":  "Каталог-источник указывает letermovir для профилактики цитомегаловирусной инфекции при трансплантации в случаях, описанных производителем.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -610,8 +610,8 @@
         "strengths":  [
                           "200 mg"
                       ],
-        "intro":  "An oral antimycobacterial agent used in multidrug-resistant tuberculosis regimens.",
-        "use":  "The source manufacturer describes pretomanid as part of combination therapy for extensively drug-resistant or treatment-intolerant tuberculosis.",
+        "intro":  "Пероральный противомикобактериальный препарат, применяемый в схемах при лекарственно-устойчивом туберкулёзе.",
+        "use":  "Производитель-источник описывает pretomanid как часть комбинированной терапии при экстенсивно лекарственно-устойчивом туберкулёзе или непереносимости лечения.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -623,8 +623,8 @@
                           "5 mg",
                           "10 mg"
                       ],
-        "intro":  "An oral selective PPAR-delta agonist investigated in primary biliary cholangitis.",
-        "use":  "Public manufacturer information lists seladelpar for primary biliary cholangitis in the settings described by the source.",
+        "intro":  "Пероральный селективный агонист PPAR-дельта, изучаемый при первичном билиарном холангите.",
+        "use":  "Общедоступная информация производителя указывает seladelpar при первичном билиарном холангите в случаях, описанных источником.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -636,8 +636,8 @@
                           "100 mg",
                           "300 mg"
                       ],
-        "intro":  "An oral tyrosine kinase inhibitor targeting RET, VEGFR and EGFR.",
-        "use":  "The source catalogue describes vandetanib for medullary thyroid carcinoma in the listed settings.",
+        "intro":  "Пероральный ингибитор тирозинкиназы, нацеленный на RET, VEGFR и EGFR.",
+        "use":  "Каталог-источник описывает vandetanib при медуллярном раке щитовидной железы в указанных случаях.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -648,8 +648,8 @@
         "strengths":  [
                           "245 mg"
                       ],
-        "intro":  "An oral nucleotide reverse transcriptase inhibitor used in HIV and hepatitis B regimens.",
-        "use":  "The source manufacturer lists tenofovir disoproxil in its antiviral range; consult local labels for approved combinations.",
+        "intro":  "Пероральный нуклеотидный ингибитор обратной транскриптазы, применяемый в схемах при ВИЧ и гепатите B.",
+        "use":  "Производитель-источник указывает tenofovir disoproxil в своём ассортименте противовирусных препаратов; одобренные комбинации указаны в местных инструкциях.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -660,8 +660,8 @@
         "strengths":  [
                           "200 mg"
                       ],
-        "intro":  "An oral multi-kinase inhibitor used in hepatocellular and renal cell carcinoma.",
-        "use":  "Public manufacturer information describes sorafenib for advanced hepatocellular carcinoma and renal cell carcinoma.",
+        "intro":  "Пероральный мультикиназный ингибитор, применяемый при гепатоцеллюлярном и почечноклеточном раке.",
+        "use":  "Общедоступная информация производителя описывает sorafenib при прогрессирующем гепатоцеллюлярном и почечноклеточном раке.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -674,8 +674,8 @@
                           "80 mg",
                           "120 mg"
                       ],
-        "intro":  "An oral multi-kinase inhibitor used in metastatic colorectal cancer and gastrointestinal stromal tumours.",
-        "use":  "The source manufacturer describes regorafenib for previously treated metastatic colorectal cancer and gastrointestinal stromal tumours.",
+        "intro":  "Пероральный мультикиназный ингибитор, применяемый при метастатическом колоректальном раке и гастроинтестинальных стромальных опухолях.",
+        "use":  "Производитель-источник описывает regorafenib при ранее леченном метастатическом колоректальном раке и гастроинтестинальных стромальных опухолях.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -688,8 +688,8 @@
                           "200 mg",
                           "300 mg"
                       ],
-        "intro":  "An oral CDK4/6 inhibitor used with endocrine therapy in HR-positive breast cancer.",
-        "use":  "Public manufacturer information lists ribociclib for HR-positive, HER2-negative advanced or metastatic breast cancer.",
+        "intro":  "Пероральный ингибитор CDK4/6, применяемый с эндокринной терапией при HR-положительном раке молочной железы.",
+        "use":  "Общедоступная информация производителя указывает ribociclib при HR-положительном, HER2-отрицательном прогрессирующем или метастатическом раке молочной железы.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -700,8 +700,8 @@
         "strengths":  [
                           "75 mg"
                       ],
-        "intro":  "An oral beta-3 adrenergic agonist used for overactive bladder.",
-        "use":  "The source catalogue describes vibegron for overactive bladder symptoms in adults.",
+        "intro":  "Пероральный агонист бета-3 адренергических рецепторов, применяемый при гиперактивном мочевом пузыре.",
+        "use":  "Каталог-источник описывает vibegron при симптомах гиперактивного мочевого пузыря у взрослых.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -712,8 +712,8 @@
         "strengths":  [
                           "60 mg"
                       ],
-        "intro":  "An oral nonsteroidal androgen receptor inhibitor used in prostate cancer.",
-        "use":  "The source manufacturer lists apalutamide for non-metastatic castration-resistant and metastatic castration-sensitive prostate cancer.",
+        "intro":  "Пероральный нестероидный ингибитор андрогеновых рецепторов, применяемый при раке предстательной железы.",
+        "use":  "Производитель-источник указывает apalutamide при неместатическом кастрационно-резистентном и метастатическом кастрационно-чувствительном раке предстательной железы.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -727,8 +727,8 @@
                           "70 mg",
                           "100 mg"
                       ],
-        "intro":  "An oral Src/Abl tyrosine kinase inhibitor used in Philadelphia chromosome-positive leukaemias.",
-        "use":  "Public manufacturer information describes dasatinib for chronic myeloid leukaemia and acute lymphoblastic leukaemia in the stated settings.",
+        "intro":  "Пероральный ингибитор тирозинкиназы Src/Abl, применяемый при лейкемиях с хромосомой Филадельфии.",
+        "use":  "Общедоступная информация производителя описывает dasatinib при хроническом миелоидном лейкозе и остром лимфобластном лейкозе в указанных случаях.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -741,8 +741,8 @@
                           "5 mg",
                           "10 mg"
                       ],
-        "intro":  "An oral mTOR inhibitor used in several tumours and in transplant medicine.",
-        "use":  "The source catalogue lists everolimus for certain neuroendocrine tumours, renal cell carcinoma and breast cancer settings.",
+        "intro":  "Пероральный ингибитор mTOR, применяемый при ряде опухолей и в трансплантологии.",
+        "use":  "Каталог-источник указывает everolimus при определённых нейроэндокринных опухолях, почечноклеточном раке и раке молочной железы.",
         "reviewed":  "2026-12-11"
     },
     {
@@ -757,8 +757,8 @@
                           "200 mg",
                           "300 mg"
                       ],
-        "intro":  "An oral selective KIT and PDGFRA inhibitor used in gastrointestinal stromal tumours.",
-        "use":  "The source manufacturer describes avapritinib for PDGFRA exon 18-mutant gastrointestinal stromal tumours and advanced systemic mastocytosis.",
+        "intro":  "Пероральный селективный ингибитор KIT и PDGFRA, применяемый при гастроинтестинальных стромальных опухолях.",
+        "use":  "Производитель-источник описывает avapritinib при гастроинтестинальных стромальных опухолях с мутацией в экзоне 18 PDGFRA и прогрессирующем системном мастоцитозе.",
         "reviewed":  "2026-12-11"
     }
 ]

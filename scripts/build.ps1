@@ -15,14 +15,18 @@ $whatsappHandle = 'timirry'
 $whatsappNumber = ''
 $reviewDate = '2026-12-11'
 $year = '2026'
-$langs = @('en', 'es', 'fr', 'zh')
+$langs = @('en', 'es', 'fr', 'zh', 'de', 'pt', 'it', 'ja', 'ar', 'ru')
 
 # Google SEO integration.
 # Search Console verification uses a DNS TXT record at the Cloudflare zone (no meta tag needed).
 # $gtmId is the Google Tag Manager container ID; leave empty to omit the GTM snippet.
 $gtmId = 'GTM-P7XP3VFS'
-$htmlLang = @{ en = 'en'; zh = 'zh-Hans'; es = 'es'; fr = 'fr' }
-$langLabel = @{ en = 'EN'; zh = (-join ([char[]]@(0x4E2D, 0x6587))); es = 'ES'; fr = 'FR' }
+$htmlLang = @{ en='en'; zh='zh-Hans'; es='es'; fr='fr'; de='de'; pt='pt'; it='it'; ja='ja'; ar='ar'; ru='ru' }
+$langLabel = @{
+  en='EN'; es='ES'; fr='FR'; de='DE'; pt='PT'; it='IT'; ja='JP'; ar='AR'; ru='RU'
+  zh=(-join ([char[]]@(0x4E2D, 0x6587)))
+}
+$rtlLangs = @('ar')
 
 function Read-Text([string]$path) {
   return [System.IO.File]::ReadAllText($path, [System.Text.Encoding]::UTF8)
@@ -159,6 +163,9 @@ function Render-Page([string]$lang, [string]$title, [string]$description, [strin
   $out = $script:template
   $out = $out.Replace('{{BODY}}', $body)
   $out = $out.Replace('{{HTML_LANG}}', $htmlLang[$lang])
+  $dirAttr = ''
+  if ($rtlLangs -contains $lang) { $dirAttr = ' dir="rtl"' }
+  $out = $out.Replace('{{HTML_DIR}}', $dirAttr)
   $out = $out.Replace('{{TITLE}}', (Esc $title))
   $out = $out.Replace('{{DESCRIPTION}}', (Esc $description))
   $out = $out.Replace('{{CANONICAL}}', $canonical)
@@ -291,11 +298,49 @@ $drugTemplate = Read-Text (Join-Path $contentDir 'drug.html')
 $newsIndexTemplate = Read-Text (Join-Path $contentDir 'news-index.html')
 $newsDetailTemplate = Read-Text (Join-Path $contentDir 'news-detail.html')
 $drugs = Read-Text (Join-Path $dataDir 'drugs.json') | ConvertFrom-Json
+$drugsSource = @($drugs)
+$script:drugs = $drugs
 $newsData = Read-Text (Join-Path $dataDir 'news.json') | ConvertFrom-Json
 $news = @($newsData | Sort-Object date -Descending)
 $i18n = @{}
 foreach ($lang in $langs) {
   $i18n[$lang] = Read-Text (Join-Path $i18nDir ($lang + '.json')) | ConvertFrom-Json
+}
+
+# Translated body content (news titles/summaries and medicine intro/use). English uses the source data.
+$contentI18n = @{}
+foreach ($lang in $langs) {
+  $contentI18n[$lang] = @{}
+  if ($lang -eq 'en') { continue }
+  $p = Join-Path $i18nDir ('content-' + $lang + '.json')
+  if (Test-Path -LiteralPath $p) { $contentI18n[$lang] = Read-Text $p | ConvertFrom-Json }
+}
+function News-Text([string]$lang, $item, [string]$field) {
+  if ($lang -ne 'en' -and $contentI18n[$lang].news) {
+    $entry = $contentI18n[$lang].news.PSObject.Properties[$item.slug]
+    if ($null -ne $entry -and $null -ne $entry.Value.PSObject.Properties[$field]) {
+      $v = [string]$entry.Value.PSObject.Properties[$field].Value
+      if ($v) { return $v }
+    }
+  }
+  return [string]$item.$field
+}
+function Drug-Text([string]$lang, $drug, [string]$field) {
+  if ($lang -ne 'en' -and $contentI18n[$lang].drugs) {
+    $entry = $contentI18n[$lang].drugs.PSObject.Properties[$drug.slug]
+    if ($null -ne $entry -and $null -ne $entry.Value.PSObject.Properties[$field]) {
+      $v = [string]$entry.Value.PSObject.Properties[$field].Value
+      if ($v) { return $v }
+    }
+  }
+  return [string]$drug.$field
+}
+function Cat-Label([string]$lang, [string]$name) {
+  if ($lang -ne 'en' -and $contentI18n[$lang].categories) {
+    $p = $contentI18n[$lang].categories.PSObject.Properties[$name]
+    if ($null -ne $p -and $p.Value) { return [string]$p.Value }
+  }
+  return $name
 }
 $sitemapEntries = @()
 
@@ -382,6 +427,35 @@ $newsImagePath = New-NewsImage
 foreach ($lang in $langs) {
   $prefix = BasePath $lang
 
+  # Local translated copies so every downstream renderer uses this language's text.
+  $news = @($newsData | Sort-Object date -Descending | ForEach-Object {
+    $t = [pscustomobject]@{
+      title = (News-Text $lang $_ 'title')
+      slug = $_.slug
+      date = $_.date
+      category = $_.category
+      summary = (News-Text $lang $_ 'summary')
+      sourceName = $_.sourceName
+      sourceUrl = $_.sourceUrl
+    }
+    $t
+  })
+  $drugs = @($drugsSource | ForEach-Object {
+    $t = [pscustomobject]@{
+      name = $_.name
+      slug = $_.slug
+      category = $_.category
+      form = $_.form
+      strengths = $_.strengths
+      intro = (Drug-Text $lang $_ 'intro')
+      use = (Drug-Text $lang $_ 'use')
+      source = $_.source
+      reviewed = $_.reviewed
+    }
+    $t
+  })
+  $script:drugs = $drugs
+
   function Alts-For([string]$path) {
     $map = @{}
     foreach ($l in $langs) { $map[$l] = PageUrl $l $path }
@@ -394,7 +468,7 @@ foreach ($lang in $langs) {
   foreach ($category in ($categories | Sort-Object { @($drugs | Where-Object { $_.category -eq $category }).Count } -Descending)) {
     $count = @($drugs | Where-Object { $_.category -eq $category }).Count
     $slug = Category-Slug $category
-    $categoryCards += '<a class="category-card" href="' + (Esc $prefix) + '/categories/' + (Esc $slug) + '/"><strong>' + (Esc $category) + '</strong><span>' + $count + ' ' + (Esc (T $lang 'stat_profiles')) + '</span></a>'
+    $categoryCards += '<a class="category-card" href="' + (Esc $prefix) + '/categories/' + (Esc $slug) + '/"><strong>' + (Esc (Cat-Label $lang $category)) + '</strong><span>' + $count + ' ' + (Esc (T $lang 'stat_profiles')) + '</span></a>'
   }
   $featuredSlugs = @('sotorasib', 'venetoclax', 'orforglipron', 'sparsentan', 'ibrutinib', 'lemborexant')
   $featuredHtml = ''
@@ -410,7 +484,7 @@ foreach ($lang in $langs) {
   $alt = Alts-For '/drugs/'
   $chips = '<button class="chip" type="button" data-category-chip="" aria-pressed="true">' + (Esc (T $lang 'chip_all')) + '</button>'
   foreach ($category in $categories) {
-    $chips += '<button class="chip" type="button" data-category-chip="' + (Esc $category) + '" aria-pressed="false">' + (Esc $category) + '</button>'
+    $chips += '<button class="chip" type="button" data-category-chip="' + (Esc $category) + '" aria-pressed="false">' + (Esc (Cat-Label $lang $category)) + '</button>'
   }
   $allCards = ''
   foreach ($drug in $drugs) { $allCards += Drug-Card $drug $lang }
@@ -426,7 +500,7 @@ foreach ($lang in $langs) {
   }
   $newsChips = '<button class="chip" type="button" data-news-chip="" aria-pressed="true">' + (Esc (T $lang 'news_all')) + '</button>'
   foreach ($category in ($newsCategories | Sort-Object)) {
-    $newsChips += '<button class="chip" type="button" data-news-chip="' + (Esc $category) + '" aria-pressed="false">' + (Esc $category) + '</button>'
+    $newsChips += '<button class="chip" type="button" data-news-chip="' + (Esc $category) + '" aria-pressed="false">' + (Esc (Cat-Label $lang $category)) + '</button>'
   }
   $newsCards = ''
   foreach ($item in $news) {
@@ -435,7 +509,7 @@ foreach ($lang in $langs) {
     foreach ($drug in $matched) { $extraTerms += ' ' + $drug.name }
     $searchText = [regex]::Replace(($item.title + ' ' + $item.summary + ' ' + $item.category + $extraTerms), '\s+', ' ').Trim().ToLower()
     $itemUrl = PageUrl $lang ('/news/' + $item.slug + '/')
-    $newsCards += '<article class="news-card" data-news-card data-news-category="' + (Esc $item.category) + '" data-news-search="' + (Esc $searchText) + '"><div class="news-card-top"><span class="tag">' + (Esc $item.category) + '</span><time datetime="' + (Esc $item.date) + '">' + (Esc $item.date) + '</time></div><h2><a href="' + (Esc $itemUrl) + '">' + (Esc $item.title) + '</a></h2><p>' + (Esc $item.summary) + '</p><div class="news-card-foot"><span>' + (Esc $item.sourceName) + '</span><a href="' + (Esc $itemUrl) + '">' + (Esc (T $lang 'news_read')) + ' &rarr;</a></div></article>'
+    $newsCards += '<article class="news-card" data-news-card data-news-category="' + (Esc $item.category) + '" data-news-search="' + (Esc $searchText) + '"><div class="news-card-top"><span class="tag">' + (Esc (Cat-Label $lang $item.category)) + '</span><time datetime="' + (Esc $item.date) + '">' + (Esc $item.date) + '</time></div><h2><a href="' + (Esc $itemUrl) + '">' + (Esc $item.title) + '</a></h2><p>' + (Esc $item.summary) + '</p><div class="news-card-foot"><span>' + (Esc $item.sourceName) + '</span><a href="' + (Esc $itemUrl) + '">' + (Esc (T $lang 'news_read')) + ' &rarr;</a></div></article>'
   }
   $newsIndexBody = $newsIndexTemplate.Replace('{{NEWS_CHIPS}}', $newsChips).Replace('{{NEWS_CARDS}}', $newsCards).Replace('__COUNT__', [string]$news.Count)
   $newsIndexLd = [ordered]@{ '@context' = 'https://schema.org'; '@type' = 'CollectionPage'; name = (T $lang 'news_title'); url = (PageUrl $lang '/news/'); description = (T $lang 'news_lede'); publisher = [ordered]@{ '@id' = $siteUrl + '#organization' } }
@@ -453,7 +527,7 @@ foreach ($lang in $langs) {
     foreach ($drug in $matched) {
       $tagHtml += '<a class="tag tag-drug" href="' + (Esc (DrugUrl $drug $lang)) + '">' + (Esc $drug.name) + ' ' + (Esc (T $lang 'news_profile')) + ' &nearr;</a>'
     }
-    $tagHtml += '<span class="tag tag-plain">' + (Esc $item.category) + '</span>'
+    $tagHtml += '<span class="tag tag-plain">' + (Esc (Cat-Label $lang $item.category)) + '</span>'
 
     $mappedCategory = [string]$newsToDrugCategory[$item.category]
     $areaDrugs = @()
@@ -484,7 +558,7 @@ foreach ($lang in $langs) {
     $body = $newsDetailTemplate
     $body = $body.Replace('{{NEWS_TITLE}}', (Esc $item.title))
     $body = $body.Replace('{{NEWS_DATE}}', (Esc $item.date))
-    $body = $body.Replace('{{NEWS_CATEGORY}}', (Esc $item.category))
+    $body = $body.Replace('{{NEWS_CATEGORY}}', (Esc (Cat-Label $lang $item.category)))
     $body = $body.Replace('{{NEWS_SUMMARY}}', (Esc $item.summary))
     $body = $body.Replace('{{SOURCE_NAME}}', (Esc $item.sourceName))
     $body = $body.Replace('{{SOURCE_URL}}', (Esc $item.sourceUrl))
@@ -543,7 +617,7 @@ foreach ($lang in $langs) {
     $slug = Category-Slug $category
     $desc = $categoryDesc[$category]
     if (-not $desc) { $desc = 'Public-source medicine profiles.' }
-    $overviewCards += '<article class="audience-card"><h3><a href="' + (Esc $prefix) + '/categories/' + (Esc $slug) + '/">' + (Esc $category) + ' <span aria-hidden="true">&rarr;</span></a></h3><p>' + (Esc $desc) + '</p><p class="card-meta">' + $count + ' ' + (Esc (T $lang 'stat_profiles')) + '</p></article>'
+    $overviewCards += '<article class="audience-card"><h3><a href="' + (Esc $prefix) + '/categories/' + (Esc $slug) + '/">' + (Esc (Cat-Label $lang $category)) + ' <span aria-hidden="true">&rarr;</span></a></h3><p>' + (Esc $desc) + '</p><p class="card-meta">' + $count + ' ' + (Esc (T $lang 'stat_profiles')) + '</p></article>'
   }
   $overviewBody = @'
 <section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><span aria-current="page">{{T_breadcrumb_categories}}</span></nav><p class="eyebrow">{{T_cov_eyebrow}}</p><h1>{{T_cov_title}}</h1><p class="page-lede">{{T_cov_lede}}</p></div></section><section class="section section-compact"><div class="shell"><div class="audience-grid">{{CARDS}}</div></div></section>
@@ -565,7 +639,7 @@ foreach ($lang in $langs) {
     $body = @'
 <section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><a href="{{BASE}}/categories/">{{T_breadcrumb_categories}}</a><span aria-hidden="true">/</span><span aria-current="page">__CAT__</span></nav><p class="eyebrow">{{T_cat_breadcrumb}}</p><h1>__CAT__</h1><p class="page-lede">__DESC__</p></div></section><section class="section section-compact"><div class="shell"><p class="result-count">__COUNT__ __T_COUNT__</p><div class="card-grid">__CARDS__</div><p class="scope-note">{{T_cat_scope}}</p></div></section>
 '@
-    $body = $body.Replace('__CAT__', (Esc $category)).Replace('__DESC__', (Esc $desc)).Replace('__COUNT__', [string]$items.Count).Replace('__T_COUNT__', (Esc (T $lang 'cat_count'))).Replace('__CARDS__', $cards)
+    $body = $body.Replace('__CAT__', (Esc (Cat-Label $lang $category))).Replace('__DESC__', (Esc $desc)).Replace('__COUNT__', [string]$items.Count).Replace('__T_COUNT__', (Esc (T $lang 'cat_count'))).Replace('__CARDS__', $cards)
     $ld = [ordered]@{ '@context' = 'https://schema.org'; '@type' = 'CollectionPage'; name = $category; url = (PageUrl $lang $path); description = $desc }
     Write-Text (OutPath $lang ('categories\' + $slug + '\index.html')) (Render-Page $lang ($category + ' | ' + $siteName) $desc (PageUrl $lang $path) $alt $body $ld 'page-category' 'categories')
     Add-Sitemap (PageUrl $lang $path) $reviewDate

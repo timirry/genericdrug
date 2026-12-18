@@ -297,3 +297,17 @@ li { margin-bottom: 0.45em; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Right-to-left languages (Arabic). Logical layout mirrors automatically via dir="rtl". */
+[dir="rtl"] ul, [dir="rtl"] ol { padding-left: 0; padding-right: 1.2em; }
+[dir="rtl"] .hero-points li::before { margin-right: 0; margin-left: 7px; }
+[dir="rtl"] .scope-note, [dir="rtl"] .callout, [dir="rtl"] .translation-notice { border-left: 0; border-right: 3px solid var(--gold); }
+[dir="rtl"] .callout { border-right: 4px solid var(--teal); }
+[dir="rtl"] .callout-wide { border-right-width: 4px; }
+[dir="rtl"] .search-icon { left: auto; right: 15px; }
+[dir="rtl"] .search-wrap input { padding-left: 0; padding-right: 44px; }
+[dir="rtl"] .chat-launcher, [dir="rtl"] .chat-panel { right: auto; left: 22px; }
+[dir="rtl"] .chat-msg.user { margin-left: 0; margin-right: auto; }
+@media (max-width: 720px) {
+  [dir="rtl"] .chat-launcher, [dir="rtl"] .chat-panel { left: 14px; }
+}

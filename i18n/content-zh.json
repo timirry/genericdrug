@@ -1,0 +1,646 @@
+{
+  "news": {
+    "zycubo-menkes-disease-fda-2026": {
+      "title": "FDA 批准 Zycubo 用于治疗 Menkes 病",
+      "summary": "美国 FDA 批准 copper histidinate 用于治疗 Menkes 病，这是首个获批用于治疗这一罕见铜代谢障碍的药物。"
+    },
+    "adquey-atopic-dermatitis-fda-2026": {
+      "title": "FDA 批准 Adquey 用于治疗特应性皮炎",
+      "summary": "美国 FDA 批准外用 PDE4 抑制剂 difamilast，用于轻中度特应性皮炎。"
+    },
+    "bysanti-milsaperidone-fda-2026": {
+      "title": "FDA 批准 Bysanti 用于精神分裂症和双相 I 型障碍",
+      "summary": "美国 FDA 批准 milsaperidone 用于治疗精神分裂症，以及双相 I 型障碍相关的躁狂或混合发作。"
+    },
+    "loargys-arginase-1-deficiency-fda-2026": {
+      "title": "FDA 批准 Loargys 用于精氨酸酶 1 缺乏症",
+      "summary": "美国 FDA 批准 pegzilarginase-nbln 用于治疗精氨酸酶 1 缺乏症引起的高精氨酸血症，需同时配合低蛋白饮食。"
+    },
+    "yuviwel-achondroplasia-fda-2026": {
+      "title": "FDA 批准 Yuviwel 用于软骨发育不全",
+      "summary": "美国 FDA 批准 navepegritide 用于 2 岁及以上、生长板尚未闭合的软骨发育不全患儿的线性生长。"
+    },
+    "icotyde-plaque-psoriasis-fda-2026": {
+      "title": "FDA 批准 Icotyde 用于斑块状银屑病",
+      "summary": "美国 FDA 批准口服 IL-23 受体拮抗剂多肽 icotrokinra，用于 12 岁及以上中重度斑块状银屑病患者。"
+    },
+    "lynavoy-pbc-pruritus-fda-2026": {
+      "title": "FDA 批准 Lynavoy 用于 PBC 相关瘙痒",
+      "summary": "美国 FDA 批准 linerixibat 用于治疗与原发性胆汁性胆管炎相关的胆汁淤积性瘙痒。"
+    },
+    "avlayah-hunter-syndrome-fda-2026": {
+      "title": "FDA 批准 Avlayah 用于 Hunter 综合征",
+      "summary": "美国 FDA 批准酶替代疗法 tividenofusp alfa-eknm 用于治疗黏多糖贮积症 II 型（Hunter 综合征）。"
+    },
+    "lifyorli-ovarian-cancer-fda-2026": {
+      "title": "FDA 批准 Lifyorli 用于铂耐药卵巢癌",
+      "summary": "美国 FDA 批准 relacorilant 用于治疗既往接受过一至三线（含 bevacizumab）治疗的铂耐药卵巢癌、输卵管癌或原发性腹膜癌。"
+    },
+    "awiqli-insulin-icodec-fda-2026": {
+      "title": "FDA 批准每周一次的基础胰岛素 Awiqli",
+      "summary": "美国 FDA 批准每周一次的基础胰岛素 insulin icodec-abae，用于 2 型糖尿病成人患者的血糖控制。"
+    },
+    "foundayo-orforglipron-fda-2026": {
+      "title": "FDA 批准 Foundayo 用于长期体重管理",
+      "summary": "美国 FDA 批准口服 GLP-1 受体激动剂 orforglipron，用于肥胖或超重并伴有合并症成人的长期体重管理。"
+    },
+    "idvynso-hiv-1-fda-2026": {
+      "title": "FDA 批准 Idvynso 作为 HIV-1 治疗方案",
+      "summary": "美国 FDA 批准 doravirine 与 islatravir 的联合制剂，作为病毒学抑制的 HIV-1 成人患者的完整替代治疗方案。"
+    },
+    "veppanu-vepdegestrant-fda-2026": {
+      "title": "FDA 批准 Veppanu 用于 ESR1 突变型乳腺癌",
+      "summary": "美国 FDA 批准 vepdegestrant 用于内分泌治疗后 ESR1 突变、ER 阳性、HER2 阴性的晚期或转移性乳腺癌。"
+    },
+    "beqalzi-sonrotoclax-fda-2026": {
+      "title": "FDA 批准 Beqalzi 用于复发性套细胞淋巴瘤",
+      "summary": "美国 FDA 批准 sonrotoclax 用于既往至少接受过含 BTK 抑制剂的两线治疗的复发或难治性套细胞淋巴瘤。"
+    },
+    "baxfendy-baxdrostat-fda-2026": {
+      "title": "FDA 批准 Baxfendy 用于高血压",
+      "summary": "美国 FDA 批准 baxdrostat 与其他降压药联合用于治疗高血压。"
+    },
+    "hepcludex-bulevirtide-fda-2026": {
+      "title": "FDA 批准 Hepcludex 用于慢性丁型肝炎",
+      "summary": "美国 FDA 批准 bulevirtide-gmod 用于无肝硬化或代偿期肝硬化患者的慢性丁型肝炎。"
+    },
+    "decnupaz-bpdcn-fda-2026": {
+      "title": "FDA 批准 Decnupaz 用于 BPDCN",
+      "summary": "美国 FDA 批准 pivekimab sunirine-pvzy 用于治疗母细胞性浆细胞样树突细胞肿瘤。"
+    },
+    "xocova-ensitrelvir-fda-2026": {
+      "title": "FDA 批准 Xocova 用于 COVID-19 暴露后预防",
+      "summary": "美国 FDA 批准 ensitrelvir 用于与感染者接触后的 COVID-19 暴露后预防。"
+    },
+    "utebzi-tebipenem-fda-2026": {
+      "title": "FDA 批准 Utebzi 用于复杂性尿路感染",
+      "summary": "美国 FDA 批准口服 tebipenem pivoxil 用于成人复杂性尿路感染，包括肾盂肾炎。"
+    },
+    "lipfendra-enlicitide-fda-2026": {
+      "title": "FDA 批准 Lipfendra 用于降低 LDL 胆固醇",
+      "summary": "美国 FDA 批准口服 PCSK9 抑制剂 enlicitide decanoate，用于降低 LDL 胆固醇。"
+    },
+    "orzeyful-oveporexton-fda-2026": {
+      "title": "FDA 批准 Orzeyful 用于 1 型发作性睡病",
+      "summary": "美国 FDA 批准 oveporexton 用于治疗 1 型发作性睡病。"
+    },
+    "rasonque-daraxonrasib-fda-2026": {
+      "title": "FDA 批准 Rasonque 用于转移性胰腺癌",
+      "summary": "美国 FDA 批准 daraxonrasib 用于治疗转移性胰腺癌。"
+    },
+    "mimrylo-rusfertide-fda-2026": {
+      "title": "FDA 批准 Mimrylo 用于真性红细胞增多症",
+      "summary": "美国 FDA 批准 rusfertide 用于真性红细胞增多症成人患者的红细胞增多。"
+    },
+    "sunharbo-asundexian-fda-2026": {
+      "title": "FDA 批准 Sunharbo，首个用于卒中预防的 FXIa 抑制剂",
+      "summary": "美国 FDA 批准 asundexian 用于降低近期轻中度非心源性缺血性卒中或高危 TIA 后的卒中风险；这是首个获批的 FXIa 抑制剂。"
+    },
+    "velexbru-tirabrutinib-fda-2026": {
+      "title": "FDA 加速批准 Velexbru 用于原发性中枢神经系统淋巴瘤",
+      "summary": "美国 FDA 加速批准 tirabrutinib 用于既往至少接受过含大剂量甲氨蝶呤一线治疗的原发性中枢神经系统淋巴瘤。"
+    },
+    "datroway-datopotamab-fda-2025": {
+      "title": "FDA 批准 Datroway 用于 HR 阳性乳腺癌",
+      "summary": "美国 FDA 批准 datopotamab deruxtecan-dlnk 用于内分泌治疗和化疗后 HR 阳性、HER2 阴性不可切除或转移性乳腺癌。"
+    },
+    "journavx-suzetrigine-fda-2025": {
+      "title": "FDA 批准 Journavx，一种非阿片类急性疼痛治疗药物",
+      "summary": "美国 FDA 批准 suzetrigine 用于中重度急性疼痛，这是首个采用这一新机制的非阿片类治疗药物。"
+    },
+    "gomekli-mirdametinib-fda-2025": {
+      "title": "FDA 批准 Gomekli 用于 1 型神经纤维瘤病",
+      "summary": "美国 FDA 批准 mirdametinib 用于伴无法完全切除的症状性丛状神经纤维瘤的 1 型神经纤维瘤病。"
+    },
+    "blujepa-gepotidacin-fda-2025": {
+      "title": "FDA 批准 Blujepa 用于单纯性尿路感染",
+      "summary": "美国 FDA 批准三氮杂苊烯类抗生素 gepotidacin 用于单纯性尿路感染。"
+    },
+    "qfitlia-fitusiran-fda-2025": {
+      "title": "FDA 批准 Qfitlia 用于 A 型或 B 型血友病",
+      "summary": "美国 FDA 批准 fitusiran 用于 A 型或 B 型血友病（伴或不伴抑制物）患者预防或减少出血。"
+    },
+    "penpulimab-nasopharyngeal-fda-2025": {
+      "title": "FDA 批准 penpulimab 用于复发性鼻咽癌",
+      "summary": "美国 FDA 批准 penpulimab-kcqx 联合铂类和吉西他滨用于复发或转移性非角化型鼻咽癌。"
+    },
+    "avmapki-fakzynja-ovarian-fda-2025": {
+      "title": "FDA 批准 Avmapki Fakzynja 联合包装用于卵巢癌",
+      "summary": "美国 FDA 批准 avutometinib 联合 defactinib 用于 KRAS 突变复发性低级别浆液性卵巢癌。"
+    },
+    "emrelis-telisotuzumab-fda-2025": {
+      "title": "FDA 批准 Emrelis 用于 c-Met 高表达 NSCLC",
+      "summary": "美国 FDA 批准 telisotuzumab vedotin-tllv 用于既往系统治疗后 c-Met 高表达的非鳞状 NSCLC。"
+    },
+    "enflonsia-clesrovimab-fda-2025": {
+      "title": "FDA 批准 Enflonsia 用于婴儿 RSV 疾病",
+      "summary": "美国 FDA 批准 clesrovimab-cfor 用于新生儿和婴儿首个 RSV 流行季的 RSV 下呼吸道疾病预防。"
+    },
+    "zegfrovy-sunvozertinib-fda-2025": {
+      "title": "FDA 批准 Zegfrovy 用于 EGFR 外显子 20 插入突变 NSCLC",
+      "summary": "美国 FDA 批准 sunvozertinib 用于铂类化疗后进展的 EGFR 外显子 20 插入突变 NSCLC。"
+    },
+    "anzupgo-delgocitinib-fda-2025": {
+      "title": "FDA 批准 Anzupgo 用于慢性手部湿疹",
+      "summary": "美国 FDA 批准 delgocitinib 用于外用糖皮质激素不适用或疗效不足的中重度慢性手部湿疹。"
+    },
+    "modeyso-dordaviprone-fda-2025": {
+      "title": "FDA 批准 Modeyso 用于 H3 K27M 突变型胶质瘤",
+      "summary": "美国 FDA 批准 dordaviprone 用于既往治疗后进展的 H3 K27M 突变弥漫性中线胶质瘤。"
+    },
+    "brinsupri-brensocatib-fda-2025": {
+      "title": "FDA 批准 Brinsupri 用于非囊性纤维化支气管扩张症",
+      "summary": "美国 FDA 批准首个 DPP1 抑制剂 brensocatib 用于非囊性纤维化支气管扩张症。"
+    },
+    "dawnzera-donidalorsen-fda-2025": {
+      "title": "FDA 批准 Dawnzera 用于遗传性血管性水肿",
+      "summary": "美国 FDA 批准 donidalorsen 用于预防遗传性血管性水肿发作。"
+    },
+    "keytruda-qlex-fda-2025": {
+      "title": "FDA 批准 Keytruda Qlex 皮下注射制剂",
+      "summary": "美国 FDA 批准 pembrolizumab 与 berahyaluronidase alfa 组成的皮下注射制剂，用于已获批的静脉注射 pembrolizumab 适应症。"
+    },
+    "inluriyo-imlunestrant-fda-2025": {
+      "title": "FDA 批准 Inluriyo 用于 ESR1 突变型乳腺癌",
+      "summary": "美国 FDA 批准 imlunestrant 用于内分泌治疗后 ESR1 突变、ER 阳性、HER2 阴性的晚期或转移性乳腺癌。"
+    },
+    "lynkuet-elinzanetant-fda-2025": {
+      "title": "FDA 批准 Lynkuet 用于绝经相关血管舒缩症状",
+      "summary": "美国 FDA 批准 elinzanetant 用于与绝经相关的中重度血管舒缩症状。"
+    },
+    "voyxact-sibeprenlimab-fda-2025": {
+      "title": "FDA 批准 Voyxact 用于 IgA 肾病",
+      "summary": "美国 FDA 批准 sibeprenlimab-szsi 用于减少原发性 IgA 肾病成人患者的蛋白尿。"
+    },
+    "aumseqa-aumolertinib-chmp-2026": {
+      "title": "CHMP 推荐 Aumseqa 用于非小细胞肺癌",
+      "summary": "EMA CHMP 推荐 aumolertinib 获批用于非小细胞肺癌成人患者。"
+    },
+    "baxfendy-chmp-hypertension-2026": {
+      "title": "CHMP 推荐 Baxfendy 用于未控制的高血压",
+      "summary": "EMA CHMP 推荐 baxdrostat 获批用于未控制的高血压成人患者。"
+    },
+    "zybrivo-sintilimab-chmp-2026": {
+      "title": "CHMP 推荐 Zybrivo 用于非鳞状 NSCLC",
+      "summary": "EMA CHMP 推荐 sintilimab 联合 pemetrexed 和铂类一线治疗无 EGFR 或 ALK 改变的非鳞状 NSCLC。"
+    },
+    "garzulys-insulin-aspart-chmp-2026": {
+      "title": "CHMP 推荐 Garzulys insulin aspart 生物类似药",
+      "summary": "EMA CHMP 推荐一种 insulin aspart 生物类似药用于 1 岁及以上糖尿病患者的治疗。"
+    },
+    "donrafylix-insulin-aspart-chmp-2026": {
+      "title": "CHMP 推荐 Donrafylix insulin aspart 生物类似药",
+      "summary": "EMA CHMP 对第二种用于 1 岁及以上糖尿病患者的 insulin aspart 生物类似药给出积极意见。"
+    },
+    "fondaparinux-evumed-chmp-2026": {
+      "title": "CHMP 推荐 fondaparinux Evumed",
+      "summary": "EMA CHMP 推荐一种 fondaparinux sodium 仿制药用于 VTE 预防以及 DVT 和 PE 的治疗。"
+    },
+    "ruxolitinib-krka-chmp-2026": {
+      "title": "CHMP 推荐 ruxolitinib Krka",
+      "summary": "EMA CHMP 推荐一种 ruxolitinib 仿制药用于骨髓纤维化、真性红细胞增多症和 GvHD。"
+    },
+    "gazyvaro-sle-chmp-2026": {
+      "title": "CHMP 推荐 Gazyvaro 用于系统性红斑狼疮",
+      "summary": "EMA CHMP 推荐将 obinutuzumab 的适用范围扩展至中重度活动性系统性红斑狼疮成人患者。"
+    },
+    "isturisa-cushing-chmp-2026": {
+      "title": "CHMP 推荐 Isturisa 用于库欣综合征患儿",
+      "summary": "EMA CHMP 推荐将 osilodrostat 的适用范围扩展至 6 岁及以上内源性库欣综合征儿童和青少年。"
+    },
+    "cosentyx-hs-chmp-2026": {
+      "title": "CHMP 推荐 Cosentyx 用于青少年化脓性汗腺炎",
+      "summary": "EMA CHMP 对将 secukinumab 扩展至 12 岁及以上中重度化脓性汗腺炎青少年患者给出积极意见。"
+    },
+    "dapivirine-ring-100mg-chmp-2026": {
+      "title": "CHMP 推荐 100 mg dapivirine 阴道环",
+      "summary": "根据 EU-M4All 程序，CHMP 推荐一种 100 mg dapivirine 阴道环，可每三个月更换一次。"
+    },
+    "kemsu-chmp-refusal-2026": {
+      "title": "CHMP 维持拒绝 KemSu 用于儿童急性疼痛",
+      "summary": "经重新审查后，CHMP 维持拒绝 sufentanil 和 ketamine 用于 1 至 18 岁儿童急性疼痛的决定。"
+    },
+    "meplyffa-chmp-refusal-2026": {
+      "title": "CHMP 维持拒绝 Meplyffa 用于 C 型尼曼-匹克病",
+      "summary": "经重新审查后，CHMP 维持拒绝 arimoclomol 用于 2 岁及以上 C 型尼曼-匹克病的决定。"
+    },
+    "amlypave-withdrawal-chmp-2026": {
+      "title": "申请人撤回 Amlypave 上市申请",
+      "summary": "申请人撤回了 anselamimab 用于 κ 轻链型淀粉样变的首次上市申请。"
+    },
+    "qezzaqar-withdrawal-chmp-2026": {
+      "title": "申请人撤回 Qezzaqar 上市申请",
+      "summary": "申请人撤回了 catequentinib 用于平滑肌肉瘤和滑膜肉瘤的首次上市申请。"
+    },
+    "mounjaro-dhpc-chmp-2026": {
+      "title": "CHMP 就 Mounjaro 与口服避孕药发布 DHPC",
+      "summary": "CHMP 建议就 tirzepatide 及其对口服避孕药可靠性的潜在影响发布直接致医务人员沟通函。"
+    },
+    "ambelvist-gadoquatrane-chmp-2026": {
+      "title": "CHMP 推荐 Ambelvist MRI 造影剂",
+      "summary": "EMA CHMP 推荐 gadoquatrane 用于各年龄段成人和儿童的增强 MRI。"
+    },
+    "beqalzi-chmp-mcl-2026": {
+      "title": "CHMP 推荐 Beqalzi 获得有条件批准",
+      "summary": "EMA CHMP 推荐 sonrotoclax 获得有条件批准，用于抗 CD20 和 BTK 抑制剂治疗后复发或难治性套细胞淋巴瘤。"
+    },
+    "lipfendra-chmp-2026": {
+      "title": "CHMP 推荐 Lipfendra 用于高胆固醇血症",
+      "summary": "EMA CHMP 推荐口服 enlicitide 用于原发性高胆固醇血症或混合性血脂异常成人患者。"
+    },
+    "secorzio-chmp-2026": {
+      "title": "CHMP 推荐 Secorzio，第二份 enlicitide 申请",
+      "summary": "EMA CHMP 对同一活性成分 enlicitide 的第二份申请给出积极意见。"
+    },
+    "mflusiva-mrna-flu-chmp-2026": {
+      "title": "CHMP 推荐 mFlusiva mRNA 流感疫苗",
+      "summary": "EMA CHMP 推荐一种 mRNA 流感疫苗，用于 50 岁及以上人群的季节性流感预防。"
+    },
+    "pasatru-fop-chmp-2026": {
+      "title": "CHMP 推荐 Pasatru，欧盟首个 FOP 治疗药物",
+      "summary": "EMA CHMP 推荐 garetosmab 作为欧盟首个用于预防进行性骨化性纤维发育不良异位骨化的药物。"
+    },
+    "tachymist-etripamil-chmp-2026": {
+      "title": "CHMP 推荐 Tachymist 用于 PSVT",
+      "summary": "EMA CHMP 推荐 etripamil 用于将成人阵发性室上性心动过速转复为窦性心律。"
+    },
+    "talemqi-taletrectinib-chmp-2026": {
+      "title": "CHMP 推荐 Talemqi 用于 ROS1 阳性 NSCLC",
+      "summary": "EMA CHMP 推荐 taletrectinib 用于 ROS1 阳性晚期非小细胞肺癌成人患者。"
+    },
+    "yorlivi-norucholic-chmp-2026": {
+      "title": "CHMP 推荐 Yorlivi 用于原发性硬化性胆管炎",
+      "summary": "EMA CHMP 推荐 norucholic acid 获得有条件批准，用于大胆管型原发性硬化性胆管炎且现有治疗不足的成人患者。"
+    },
+    "bevqolva-bevacizumab-chmp-2026": {
+      "title": "CHMP 推荐 Bevqolva bevacizumab 生物类似药",
+      "summary": "EMA CHMP 推荐一种 bevacizumab 生物类似药用于晚期或转移性癌症成人患者。"
+    },
+    "pimjetmi-pimicotinib-chmp-negative-2026": {
+      "title": "CHMP 对 Pimjetmi 给出否定意见",
+      "summary": "EMA CHMP 对 12 岁及以上腱鞘巨细胞瘤患者使用 pimicotinib 给出否定意见。"
+    },
+    "gazyvaro-membranous-nephropathy-chmp-2026": {
+      "title": "CHMP 推荐 Gazyvaro 用于膜性肾病",
+      "summary": "EMA CHMP 推荐将 obinutuzumab 的适用范围扩展至原发性膜性肾病进展中高风险成人患者。"
+    },
+    "verquvo-withdrawal-chmp-2026": {
+      "title": "申请人撤回 Verquvo 心力衰竭适应症变更申请",
+      "summary": "一项变更 vericiguat 用于慢性心力衰竭用途的申请被撤回。"
+    },
+    "nmpa-orforglipron-2026": {
+      "title": "NMPA 批准 orforglipron calcium 片用于体重管理",
+      "summary": "中国 NMPA 批准 orforglipron calcium 片（1 类创新药），用于成人长期体重管理。"
+    },
+    "nmpa-imipenem-cilastatin-fonobactam-2026": {
+      "title": "NMPA 批准 imipenem cilastatin relebactam 复方",
+      "summary": "中国 NMPA 批准注射用 imipenem cilastatin sodium 与 fonobactam，为 1 类 β-内酰胺类/β-内酰胺酶抑制剂复方制剂。"
+    },
+    "nmpa-bepirovirsen-2026": {
+      "title": "NMPA 批准 bepirovirsen sodium 用于慢性乙型肝炎",
+      "summary": "中国 NMPA 经优先审评批准 bepirovirsen sodium 注射液，用于特定成人慢性乙型肝炎的功能性治愈。"
+    },
+    "nmpa-linerixibat-2026": {
+      "title": "NMPA 批准 linerixibat 用于 PBC 瘙痒",
+      "summary": "中国 NMPA 经优先审评批准 linerixibat 片，用于原发性胆汁性胆管炎成人患者的胆汁淤积性瘙痒。"
+    },
+    "nmpa-contezolid-2026": {
+      "title": "NMPA 批准 contezolid 注射液用于皮肤感染",
+      "summary": "中国 NMPA 批准注射用 contezolid，用于敏感菌所致复杂性皮肤和软组织感染。"
+    },
+    "nmpa-deuterated-baloxavir-2026": {
+      "title": "NMPA 批准氘代 baloxavir marboxil 片",
+      "summary": "中国 NMPA 批准氘代 baloxavir marboxil 片，用于既往健康的 12 岁及以上单纯性甲型和乙型流感患者。"
+    },
+    "nmpa-sovelitinib-2026": {
+      "title": "NMPA 批准 sovelitinib 片",
+      "summary": "中国 NMPA 批准 sovelitinib acetate 片，为 1 类 Syk 抑制剂创新药。"
+    },
+    "nmpa-enoglutide-2026": {
+      "title": "NMPA 批准 enoglutide 注射液",
+      "summary": "中国 NMPA 于 2026 年 1 月批准 enoglutide 注射液，为代谢领域 1 类创新药。"
+    },
+    "nmpa-relafalp-alfa-2026": {
+      "title": "NMPA 批准 relafalp alfa 注射液",
+      "summary": "中国 NMPA 于 2026 年 1 月批准 relafalp alfa 注射液，为 1 类创新药。"
+    },
+    "nmpa-libevitama-2026": {
+      "title": "NMPA 批准 libevitama 注射液",
+      "summary": "中国 NMPA 于 2026 年 1 月批准 libevitama 注射液，为 1 类创新生物药。"
+    },
+    "nmpa-plurasiran-2026": {
+      "title": "NMPA 批准 plurasiran sodium 注射液",
+      "summary": "中国 NMPA 于 2026 年 1 月批准 plurasiran sodium 注射液，为 1 类核酸药物。"
+    },
+    "nmpa-vusolizumab-2026": {
+      "title": "NMPA 批准 vusolizumab 注射液",
+      "summary": "中国 NMPA 于 2026 年 4 月批准 vusolizumab 注射液，为 1 类创新生物药。"
+    },
+    "nmpa-andaitinib-2026": {
+      "title": "NMPA 批准 andaitinib 胶囊",
+      "summary": "中国 NMPA 于 2026 年 4 月批准 benzamide andaitinib 胶囊，为 1 类肿瘤靶向药。"
+    },
+    "nmpa-bezoselutinib-2026": {
+      "title": "NMPA 批准 bezoselutinib 片",
+      "summary": "中国 NMPA 于 2026 年 4 月批准 bezoselutinib 片，为 1 类肿瘤靶向药。"
+    },
+    "who-cervavac-pq-2026": {
+      "title": "WHO 预认证 CERVAVAC 四价 HPV 疫苗",
+      "summary": "WHO 将四价 HPV 疫苗 CERVAVAC 列入预认证清单，使其具备联合国采购资格。"
+    },
+    "who-biosimilar-glargine-pq-2026": {
+      "title": "WHO 预认证首个 insulin glargine 生物类似药",
+      "summary": "WHO 基于 EMA 批准采用简化审评路径，对 insulin glargine 100 U/mL 生物类似药产品予以预认证。"
+    },
+    "who-moxifloxacin-getz-pq-2026": {
+      "title": "WHO 预认证 Getz moxifloxacin 片",
+      "summary": "WHO 对 Getz Pharma 的 moxifloxacin hydrochloride 400 mg 片予以预认证，用于耐多药结核病联合治疗方案。"
+    },
+    "who-nirmatrelvir-ritonavir-cipla-pq-2026": {
+      "title": "WHO 预认证 Cipla nirmatrelvir 与 ritonavir 联合泡罩产品",
+      "summary": "WHO 对 nirmatrelvir 150 mg 与 ritonavir 100 mg 联合泡罩产品予以预认证，用于有进展为重症高风险的轻症 COVID-19 患者。"
+    },
+    "who-primaquine-paediatric-pq-2026": {
+      "title": "WHO 预认证 Macleods 儿童 primaquine 产品",
+      "summary": "WHO 对 2.5 mg、5 mg 和 7.5 mg 儿童 primaquine 片予以预认证，用于间日疟和卵形疟的复发预防。"
+    },
+    "who-pretomanid-api-cpq-2026": {
+      "title": "WHO 向 pretomanid 原料药签发 CPQ 证书",
+      "summary": "WHO 向 pretomanid 原料药签发预认证证书，该药是耐药结核病 BPaL 和 BPaLM 方案的组成成分。"
+    },
+    "who-tumaini-ebola-trial-2026": {
+      "title": "WHO 启动 Tumaini 埃博拉疫苗平台试验",
+      "summary": "WHO 报告在刚果民主共和国启动 Tumaini 2 期和 3 期适应性平台试验，评估针对 Bundibugyo 病毒的候选疫苗，包括 Ervebo、ChAdOx1 和 mRNA-1469。"
+    },
+    "who-insulin-master-file-analogues-2026": {
+      "title": "WHO 将胰岛素主文件试点扩展至胰岛素类似物",
+      "summary": "WHO 将其 2023 年针对人胰岛素建立的胰岛素主文件试点扩展至胰岛素类似物，以改善低收入国家的可及性。"
+    },
+    "who-sinovac-influenza-pq-2026": {
+      "title": "科兴三价流感疫苗获 WHO 预认证",
+      "summary": "WHO 对科兴三价裂解流感疫苗予以预认证，这是该公司第四个获 WHO 预认证的疫苗产品。"
+    },
+    "ekitna-bezuclastinib-fda-2026": {
+      "title": "FDA 批准 Ekitna 联合 sunitinib 用于 GIST",
+      "summary": "美国 FDA 批准 bezuclastinib 联合 sunitinib 用于治疗胃肠道间质瘤。"
+    },
+    "welgemda-ribitol-fda-2026": {
+      "title": "FDA 批准 Welgemda 用于肢带型肌营养不良",
+      "summary": "美国 FDA 批准 ribitol 用于 2I 型和 R9 型肢带型肌营养不良，这是首个获批用于这些疾病的疗法。"
+    },
+    "livsayis-cemdisiran-fda-2026": {
+      "title": "FDA 批准 Livsayis 用于全身型重症肌无力",
+      "summary": "美国 FDA 批准 cemdisiran 用于治疗全身型重症肌无力。"
+    },
+    "infilbray-venglustat-fda-2026": {
+      "title": "FDA 批准 Infilbray 用于 3 型戈谢病",
+      "summary": "美国 FDA 批准 venglustat 用于 3 型戈谢病的神经系统表现。"
+    },
+    "lembaz-adrabetadex-fda-2026": {
+      "title": "FDA 批准 Lembaz 用于 C 型尼曼-匹克病",
+      "summary": "美国 FDA 批准 adrabetadex 用于治疗 C 型尼曼-匹克病。"
+    }
+  },
+  "drugs": {
+    "bictegravir-emtricitabine-tenofovir-alafenamide": {
+      "intro": "一种固定剂量口服复方制剂，由整合酶链转移抑制剂和两种核苷类逆转录酶抑制剂组成，用于 HIV-1 治疗方案。",
+      "use": "来源制造商的公开目录将该复方列为完整治疗方案的一部分，适用于成人及体重至少 14 kg 的儿科患者。"
+    },
+    "orforglipron": {
+      "intro": "一种口服小分子胰高血糖素样肽-1 受体激动剂，制造商公开资料中描述其用于体重管理。",
+      "use": "来源目录描述 orforglipron 与低热量饮食及增加体力活动联合使用，适用于肥胖或超重成人。"
+    },
+    "daraxonrasib": {
+      "intro": "一种口服小分子 Ras 抑制剂，来源目录将其描述为胰腺癌的在研候选药物。",
+      "use": "制造商公开信息将 daraxonrasib 列入其新近推出的肿瘤产品线；各地批准状态因司法管辖区而异。"
+    },
+    "dordaviprone": {
+      "intro": "一种口服小分子多巴胺受体激动剂和 ClpP 激活剂，在脑肿瘤研究中受到探索。",
+      "use": "来源目录将 dordaviprone 列入其新增的肿瘤产品线；监管状态应以当地说明书为准。"
+    },
+    "sotorasib": {
+      "intro": "一种口服选择性 KRAS G12C 抑制剂，用于精准肿瘤治疗。",
+      "use": "来源制造商目录将 sotorasib 用于存在 KRAS G12C 突变的某些非小细胞肺癌和转移性结直肠癌情形。"
+    },
+    "mobocertinib": {
+      "intro": "一种口服酪氨酸激酶抑制剂，针对 EGFR 外显子 20 插入突变设计。",
+      "use": "制造商公开资料描述 mobocertinib 用于与 EGFR 外显子 20 插入突变相关的非小细胞肺癌。"
+    },
+    "selumetinib": {
+      "intro": "一种口服 MEK1/2 抑制剂，用于 1 型神经纤维瘤病的治疗。",
+      "use": "来源目录将 selumetinib 用于 1 型神经纤维瘤病成人和儿科患者。"
+    },
+    "stiripentol": {
+      "intro": "一种口服抗癫痫药物，用作 Dravet 综合征的辅助治疗。",
+      "use": "来源制造商描述 stiripentol 用于 6 月龄及以上、同时服用 clobazam 的 Dravet 综合征相关癫痫发作。"
+    },
+    "fidaxomicin": {
+      "intro": "一种窄谱口服大环内酯类抗生素，对 Clostridioides difficile 具有活性。",
+      "use": "来源目录将 fidaxomicin 用于 Clostridioides difficile 感染引起的腹泻。"
+    },
+    "vigabatrin": {
+      "intro": "一种口服 GABA 转氨酶抑制剂，用作难治性癫痫发作的辅助治疗。",
+      "use": "制造商公开资料描述 vigabatrin 用于难治性复杂部分性癫痫发作及所述年龄组的婴儿痉挛症。"
+    },
+    "entrectinib": {
+      "intro": "一种口服 TRK 和 ROS1 抑制剂，用于具有特定基因改变的肿瘤。",
+      "use": "来源目录将 entrectinib 用于具有相关基因改变的某些肺癌及其他实体瘤。"
+    },
+    "upadacitinib": {
+      "intro": "一种口服选择性 JAK1 抑制剂，用于多种炎症性疾病。",
+      "use": "来源制造商将 upadacitinib 用于所述年龄组的活动性多关节型幼年特发性关节炎和银屑病关节炎。"
+    },
+    "erdafitinib": {
+      "intro": "一种口服泛 FGFR 酪氨酸激酶抑制剂，用于尿路上皮癌。",
+      "use": "来源目录描述 erdafitinib 用于局部晚期或转移性尿路上皮癌成人患者。"
+    },
+    "alpelisib": {
+      "intro": "一种口服 PI3K-alpha 抑制剂，用于 PIK3CA 改变的乳腺癌及相关过度生长谱系疾病。",
+      "use": "制造商公开资料将 alpelisib 用于某些晚期或转移性乳腺癌以及 PIK3CA 相关过度生长谱系疾病。"
+    },
+    "anamorelin": {
+      "intro": "一种口服胃饥饿素受体激动剂，在癌症恶病质研究中受到考察。",
+      "use": "来源目录将 anamorelin 用于与多种实体瘤相关的癌症恶病质成人患者。"
+    },
+    "mitotane": {
+      "intro": "一种口服肾上腺皮质溶解剂，用于肾上腺皮质癌。",
+      "use": "来源制造商描述 mitotane 用于不可切除的功能性或非功能性肾上腺皮质癌。"
+    },
+    "capmatinib": {
+      "intro": "一种口服 MET 抑制剂，用于伴 MET 外显子 14 跳跃突变的非小细胞肺癌。",
+      "use": "来源目录将 capmatinib 用于肿瘤携带 MET 外显子 14 跳跃突变的患者。"
+    },
+    "venetoclax": {
+      "intro": "一种口服 BCL-2 抑制剂，用于某些血液系统恶性肿瘤。",
+      "use": "制造商公开资料描述 venetoclax 用于慢性淋巴细胞白血病或小淋巴细胞淋巴瘤成人患者。"
+    },
+    "pemigatinib": {
+      "intro": "一种口服 FGFR1-3 抑制剂，用于伴 FGFR2 改变的胆管癌。",
+      "use": "来源目录将 pemigatinib 用于既往治疗过的、伴 FGFR2 改变的不可切除局部晚期或转移性疾病。"
+    },
+    "selpercatinib": {
+      "intro": "一种口服高选择性 RET 抑制剂，用于 RET 改变的肿瘤。",
+      "use": "来源制造商将 selpercatinib 用于 RET 阳性晚期非小细胞肺癌和甲状腺癌。"
+    },
+    "belzutifan": {
+      "intro": "一种口服缺氧诱导因子-2 alpha 抑制剂，用于肾细胞癌及相关综合征。",
+      "use": "制造商公开资料描述 belzutifan 用于某些肾细胞癌情形及 von Hippel-Lindau 病相关肿瘤。"
+    },
+    "encorafenib": {
+      "intro": "一种口服 BRAF 抑制剂，与 MEK 抑制剂联合用于 BRAF 突变型癌症。",
+      "use": "来源目录将 encorafenib 用于 BRAF V600 突变型转移性结直肠癌和黑色素瘤治疗方案。"
+    },
+    "revumenib": {
+      "intro": "一种口服 menin 抑制剂，在伴 KMT2A 重排的急性白血病中受到研究。",
+      "use": "来源制造商将 revumenib 纳入其新增的肿瘤产品线；各地批准状态因司法管辖区而异。"
+    },
+    "vorasidenib": {
+      "intro": "一种口服 IDH1/2 双重抑制剂，用于 IDH 突变型胶质瘤。",
+      "use": "制造商公开资料描述 vorasidenib 用于来源所列情形下的 IDH 突变型弥漫性胶质瘤。"
+    },
+    "tazemetostat": {
+      "intro": "一种口服 EZH2 抑制剂，用于上皮样肉瘤和滤泡性淋巴瘤。",
+      "use": "来源目录按制造商所述将 tazemetostat 用于 EZH2 改变或复发性疾病的情形。"
+    },
+    "binimetinib": {
+      "intro": "一种口服 MEK1/2 抑制剂，联合用于 BRAF 突变型黑色素瘤。",
+      "use": "来源制造商将 binimetinib 描述为某些 BRAF 突变型癌症联合治疗方案的一部分。"
+    },
+    "momelotinib": {
+      "intro": "一种口服 JAK1/2 和 ACVR1 抑制剂，用于骨髓纤维化。",
+      "use": "制造商公开资料将 momelotinib 用于来源所述情形下的伴贫血骨髓纤维化。"
+    },
+    "elacestrant": {
+      "intro": "一种口服选择性雌激素受体降解剂，用于 ER 阳性乳腺癌。",
+      "use": "来源目录将 elacestrant 用于既往内分泌治疗后 ER 阳性、HER2 阴性晚期乳腺癌。"
+    },
+    "sparsentan": {
+      "intro": "一种口服内皮素和血管紧张素受体双重拮抗剂，用于蛋白尿性肾脏疾病。",
+      "use": "来源制造商描述 sparsentan 用于所列情形下的免疫球蛋白 A 肾病和局灶节段性肾小球硬化。"
+    },
+    "capivasertib": {
+      "intro": "一种口服泛 AKT 抑制剂，与内分泌治疗联合用于 HR 阳性乳腺癌。",
+      "use": "制造商公开资料将 capivasertib 用于伴 PIK3CA、AKT1 或 PTEN 改变的某些 HR 阳性、HER2 阴性乳腺癌。"
+    },
+    "pacritinib": {
+      "intro": "一种口服 JAK2/FLT3 抑制剂，用于伴血小板减少的骨髓纤维化。",
+      "use": "来源目录描述 pacritinib 用于血小板计数偏低的骨髓纤维化成人患者。"
+    },
+    "iptacopan": {
+      "intro": "一种口服补体旁路途径 B 因子抑制剂。",
+      "use": "来源制造商将 iptacopan 用于补体介导的肾脏疾病，如阵发性睡眠性血红蛋白尿症和 IgA 肾病。"
+    },
+    "talazoparib": {
+      "intro": "一种口服 PARP 抑制剂，用于 BRCA 改变的乳腺癌。",
+      "use": "制造商公开资料描述 talazoparib 用于胚系 BRCA 突变、HER2 阴性晚期乳腺癌。"
+    },
+    "ibrutinib": {
+      "intro": "一种口服共价布鲁顿酪氨酸激酶抑制剂，用于 B 细胞恶性肿瘤。",
+      "use": "来源目录按制造商所述将 ibrutinib 用于慢性淋巴细胞白血病及其他 B 细胞癌症。"
+    },
+    "etrasimod": {
+      "intro": "一种口服鞘氨醇-1-磷酸受体调节剂，用于溃疡性结肠炎。",
+      "use": "来源制造商描述 etrasimod 用于中重度活动性溃疡性结肠炎成人患者。"
+    },
+    "inavolisib": {
+      "intro": "一种口服 PI3K-alpha 抑制剂，用于 PIK3CA 突变型乳腺癌。",
+      "use": "制造商公开资料将 inavolisib 用于某些 PIK3CA 突变、HR 阳性乳腺癌情形。"
+    },
+    "acoramidis": {
+      "intro": "一种口服转甲状腺素蛋白稳定剂，用于转甲状腺素蛋白淀粉样心肌病。",
+      "use": "来源目录描述 acoramidis 用于转甲状腺素蛋白淀粉样心肌病成人患者。"
+    },
+    "lenacapavir": {
+      "intro": "一种长效衣壳抑制剂，用于 HIV-1 治疗。",
+      "use": "来源制造商在其抗逆转录病毒产品线中列出 lenacapavir 注射液；具体剂型细节应以当地说明书为准。"
+    },
+    "vosoritide": {
+      "intro": "一种 C 型利钠肽类似物，用于软骨发育不全。",
+      "use": "制造商公开资料描述 vosoritide 用于来源所列情形下的软骨发育不全儿童。"
+    },
+    "cabozantinib": {
+      "intro": "一种口服多激酶抑制剂，靶向 VEGFR、MET 和 AXL 通路。",
+      "use": "来源目录将 cabozantinib 用于所述情形下的肾细胞癌和肝细胞癌。"
+    },
+    "vadadustat": {
+      "intro": "一种口服缺氧诱导因子脯氨酰羟化酶抑制剂，用于慢性肾脏病贫血。",
+      "use": "来源制造商描述 vadadustat 用于来源所列情形下与慢性肾脏病相关的贫血。"
+    },
+    "lemborexant": {
+      "intro": "一种口服食欲素受体拮抗剂，用于失眠。",
+      "use": "制造商公开资料描述 lemborexant 按所述剂量用于失眠成人患者。"
+    },
+    "elagolix": {
+      "intro": "一种口服促性腺激素释放激素受体拮抗剂，用于子宫内膜异位症相关疼痛。",
+      "use": "来源目录将 elagolix 用于绝经前女性的子宫内膜异位症相关疼痛。"
+    },
+    "bempedoic-acid": {
+      "intro": "一种口服 ATP 柠檬酸裂解酶抑制剂，用于降低 LDL 胆固醇。",
+      "use": "来源制造商描述 bempedoic acid 用于来源所列情形下 LDL 胆固醇升高的成人。"
+    },
+    "baloxavir-marboxil": {
+      "intro": "一种口服帽依赖性核酸内切酶抑制剂，用于流感。",
+      "use": "制造商公开资料将 baloxavir marboxil 用于来源所述情形下的甲型和乙型流感。"
+    },
+    "pomalidomide": {
+      "intro": "一种口服免疫调节剂，用于多发性骨髓瘤。",
+      "use": "来源目录描述 pomalidomide 按所列方案用于复发或难治性多发性骨髓瘤。"
+    },
+    "ruxolitinib": {
+      "intro": "一种口服 JAK1/JAK2 抑制剂，用于骨髓增殖性肿瘤。",
+      "use": "制造商公开资料描述 ruxolitinib 用于来源所列情形下的骨髓纤维化和真性红细胞增多症。"
+    },
+    "letermovir": {
+      "intro": "一种口服巨细胞病毒终止酶抑制剂，用于移植受者的预防治疗。",
+      "use": "来源目录按制造商所述将 letermovir 用于移植情形下巨细胞病毒的预防。"
+    },
+    "pretomanid": {
+      "intro": "一种口服抗分枝杆菌药物，用于耐多药结核病治疗方案。",
+      "use": "来源制造商将 pretomanid 描述为广泛耐药或治疗不耐受结核病联合治疗的一部分。"
+    },
+    "seladelpar": {
+      "intro": "一种口服选择性 PPAR-delta 激动剂，在原发性胆汁性胆管炎中受到研究。",
+      "use": "制造商公开资料将 seladelpar 用于来源所述情形下的原发性胆汁性胆管炎。"
+    },
+    "vandetanib": {
+      "intro": "一种口服酪氨酸激酶抑制剂，靶向 RET、VEGFR 和 EGFR。",
+      "use": "来源目录描述 vandetanib 按所列情形用于甲状腺髓样癌。"
+    },
+    "tenofovir-disoproxil": {
+      "intro": "一种口服核苷酸逆转录酶抑制剂，用于 HIV 和乙型肝炎治疗方案。",
+      "use": "来源制造商在其抗病毒产品线中列出 tenofovir disoproxil；获批联合用药请查阅当地说明书。"
+    },
+    "sorafenib": {
+      "intro": "一种口服多激酶抑制剂，用于肝细胞癌和肾细胞癌。",
+      "use": "制造商公开资料描述 sorafenib 用于晚期肝细胞癌和肾细胞癌。"
+    },
+    "regorafenib": {
+      "intro": "一种口服多激酶抑制剂，用于转移性结直肠癌和胃肠道间质瘤。",
+      "use": "来源制造商描述 regorafenib 用于既往治疗过的转移性结直肠癌和胃肠道间质瘤。"
+    },
+    "ribociclib": {
+      "intro": "一种口服 CDK4/6 抑制剂，与内分泌治疗联合用于 HR 阳性乳腺癌。",
+      "use": "制造商公开资料将 ribociclib 用于 HR 阳性、HER2 阴性晚期或转移性乳腺癌。"
+    },
+    "vibegron": {
+      "intro": "一种口服 β-3 肾上腺素能受体激动剂，用于膀胱过度活动症。",
+      "use": "来源目录描述 vibegron 用于成人膀胱过度活动症症状。"
+    },
+    "apalutamide": {
+      "intro": "一种口服非甾体雄激素受体抑制剂，用于前列腺癌。",
+      "use": "来源制造商将 apalutamide 用于非转移性去势抵抗性和转移性去势敏感性前列腺癌。"
+    },
+    "dasatinib": {
+      "intro": "一种口服 Src/Abl 酪氨酸激酶抑制剂，用于费城染色体阳性白血病。",
+      "use": "制造商公开资料描述 dasatinib 按所述情形用于慢性髓性白血病和急性淋巴细胞白血病。"
+    },
+    "everolimus": {
+      "intro": "一种口服 mTOR 抑制剂，用于多种肿瘤及移植医学。",
+      "use": "来源目录将 everolimus 用于某些神经内分泌肿瘤、肾细胞癌和乳腺癌情形。"
+    },
+    "avapritinib": {
+      "intro": "一种口服选择性 KIT 和 PDGFRA 抑制剂，用于胃肠道间质瘤。",
+      "use": "来源制造商描述 avapritinib 用于 PDGFRA 外显子 18 突变型胃肠道间质瘤和晚期系统性肥大细胞增多症。"
+    }
+  }
+}
