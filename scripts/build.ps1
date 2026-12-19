@@ -304,6 +304,14 @@ $drugsSource = @($drugs)
 $script:drugs = $drugs
 $newsData = Read-Text (Join-Path $dataDir 'news.json') | ConvertFrom-Json
 $news = @($newsData | Sort-Object date -Descending)
+$seoPath = Join-Path $dataDir 'seo.json'
+$seoData = @{}
+if (Test-Path -LiteralPath $seoPath) { $seoData = Read-Text $seoPath | ConvertFrom-Json }
+function Seo-For([string]$slug) {
+  $p = $seoData.PSObject.Properties[$slug]
+  if ($null -ne $p) { return $p.Value }
+  return $null
+}
 $i18n = @{}
 foreach ($lang in $langs) {
   $i18n[$lang] = Read-Text (Join-Path $i18nDir ($lang + '.json')) | ConvertFrom-Json
@@ -674,7 +682,19 @@ foreach ($lang in $langs) {
     $notice = ''
     if ($lang -ne 'en') { $notice = '<p class="translation-notice">{{T_translation_notice}}</p>' }
 
+    # Optional sourced SEO context block (public-regulatory facts, attributed, no brand names in headings).
+    $seo = Seo-For $slug
+    $seoContextHtml = ''
+    if ($null -ne $seo -and $seo.context) {
+      $src = '<a href="' + (Esc $seo.sourceUrl) + '" rel="noopener" target="_blank">' + (Esc $seo.sourceName) + ' <span aria-hidden="true">&nearr;</span></a>'
+      $seoContextHtml = '<section class="prose-card" aria-labelledby="context-title"><h2 id="context-title">' + (Esc (T $lang 'context_title')) + '</h2><p>' + (Esc $seo.context) + '</p><p class="attribution">' + (Esc (T $lang 'context_attribution')) + ' ' + $src + '.</p></section>'
+    }
+
     $body = $drugTemplate
+    $h1Text = $drug.name
+    if ($null -ne $seo -and $lang -eq 'en' -and $seo.h1) { $h1Text = [string]$seo.h1 }
+    $body = $body.Replace('<h1>{{NAME}}</h1>', '<h1>' + (Esc $h1Text) + '</h1>')
+    $body = $body.Replace('{{SEO_CONTEXT}}', $seoContextHtml)
     $body = $body.Replace('{{NAME}}', (Esc $drug.name))
     $body = $body.Replace('{{CATEGORY}}', (Esc $drug.category))
     $body = $body.Replace('{{FORM}}', (Esc $drug.form))
@@ -724,6 +744,16 @@ foreach ($lang in $langs) {
     }
     $title = $drug.name + ' - generic medicine profile | ' + $siteName
     $description = $drug.name + ': ' + $drug.intro
+    if ($null -ne $seo -and $lang -eq 'en') {
+      $title = [string]$seo.title + ' | ' + $siteName
+      $description = [string]$seo.description
+      $ld['name'] = [string]$seo.title
+      if ($seo.topics) {
+        $kw = @($seo.topics | ForEach-Object { [string]$_ })
+        $ld['keywords'] = ($kw -join ', ')
+        $ld['about'] = @($kw | ForEach-Object { [ordered]@{ '@type'='MedicalCondition'; name=$_ } })
+      }
+    }
     Write-Text (OutPath $lang ('drugs\' + $slug + '\index.html')) (Render-Page $lang $title $description $canonical $alt $body $ld 'page-drug' 'medicines')
     Add-Sitemap $canonical $drug.reviewed
   }

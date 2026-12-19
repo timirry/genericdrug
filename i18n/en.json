@@ -142,6 +142,8 @@
                "news_translation_notice":  "This summary is a translation of the English source text.",
                "breadcrumb_news":  "News",
                "nav_news":  "News",
-               "footer_news":  "News"
+               "footer_news":  "News",
+               "context_title":  "Mechanism and public-source context",
+               "context_attribution":  "According to public regulatory information:"
            }
 }
