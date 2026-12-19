@@ -186,11 +186,12 @@ function Render-Page([string]$lang, [string]$title, [string]$description, [strin
   $out = $out.Replace('{{EXTRA_META}}', $extraMeta)
   $out = $out.Replace('{{SEO_HEAD}}', (Get-SeoHead))
 
-  $current = @{ home = ''; medicines = ''; categories = ''; news = ''; about = ''; contact = '' }
+  $current = @{ home = ''; medicines = ''; categories = ''; conditions = ''; news = ''; about = ''; contact = '' }
   if ($active -and $current.ContainsKey($active)) { $current[$active] = ' aria-current="page"' }
   $out = $out.Replace('{{NAV_HOME}}', $current['home'])
   $out = $out.Replace('{{NAV_MEDICINES}}', $current['medicines'])
   $out = $out.Replace('{{NAV_CATEGORIES}}', $current['categories'])
+  $out = $out.Replace('{{NAV_CONDITIONS}}', $current['conditions'])
   $out = $out.Replace('{{NAV_NEWS}}', $current['news'])
   $out = $out.Replace('{{NAV_ABOUT}}', $current['about'])
   $out = $out.Replace('{{NAV_CONTACT}}', $current['contact'])
@@ -307,6 +308,13 @@ $news = @($newsData | Sort-Object date -Descending)
 $seoPath = Join-Path $dataDir 'seo.json'
 $seoData = @{}
 if (Test-Path -LiteralPath $seoPath) { $seoData = Read-Text $seoPath | ConvertFrom-Json }
+$conditionsPath = Join-Path $dataDir 'conditions.json'
+$conditions = @()
+if (Test-Path -LiteralPath $conditionsPath) {
+  $parsedConditions = Read-Text $conditionsPath | ConvertFrom-Json
+  foreach ($pc in $parsedConditions) { $conditions += $pc }
+}
+$conditionTemplate = Read-Text (Join-Path $contentDir 'condition.html')
 function Seo-For([string]$slug) {
   $p = $seoData.PSObject.Properties[$slug]
   if ($null -ne $p) { return $p.Value }
@@ -687,7 +695,14 @@ foreach ($lang in $langs) {
     $seoContextHtml = ''
     if ($null -ne $seo -and $seo.context) {
       $src = '<a href="' + (Esc $seo.sourceUrl) + '" rel="noopener" target="_blank">' + (Esc $seo.sourceName) + ' <span aria-hidden="true">&nearr;</span></a>'
-      $seoContextHtml = '<section class="prose-card" aria-labelledby="context-title"><h2 id="context-title">' + (Esc (T $lang 'context_title')) + '</h2><p>' + (Esc $seo.context) + '</p><p class="attribution">' + (Esc (T $lang 'context_attribution')) + ' ' + $src + '.</p></section>'
+      $condLink = ''
+      if ($seo.PSObject.Properties['condition'] -and $seo.condition) {
+        $condMatch = @($conditions | Where-Object { $_.slug -eq [string]$seo.condition })
+        if ($condMatch.Count -gt 0) {
+          $condLink = '<p><a href="' + (Esc (PageUrl $lang ('/conditions/' + [string]$seo.condition + '/'))) + '">' + (Esc (T $lang 'context_condition_link')) + ': ' + (Esc $condMatch[0].h1) + ' &rarr;</a></p>'
+        }
+      }
+      $seoContextHtml = '<section class="prose-card" aria-labelledby="context-title"><h2 id="context-title">' + (Esc (T $lang 'context_title')) + '</h2><p>' + (Esc $seo.context) + '</p><p class="attribution">' + (Esc (T $lang 'context_attribution')) + ' ' + $src + '.</p>' + $condLink + '</section>'
     }
 
     $body = $drugTemplate
@@ -783,6 +798,85 @@ foreach ($lang in $langs) {
     $alt = Alts-For $page.Path
     Write-Text (OutPath $lang ($key + '\index.html')) (Render-Page $lang $title $desc (PageUrl $lang $page.Path) $alt $pageBody $null 'page-static' $page.Active)
     Add-Sitemap (PageUrl $lang $page.Path) $reviewDate
+  }
+
+  # Condition (disease) pages - disease-focused SEO hubs with internal links to medicines/news.
+  if ($conditions.Count -gt 0) {
+    $conditionsUrl = (BasePath $lang) + '/conditions/'
+    $alt = Alts-For '/conditions/'
+    $idxCards = ''
+    foreach ($cond in $conditions) {
+      $cu = PageUrl $lang ('/conditions/' + $cond.slug + '/')
+      $idxCards += '<article class="audience-card"><h3><a href="' + (Esc $cu) + '">' + (Esc $cond.h1) + ' <span aria-hidden="true">&rarr;</span></a></h3><p>' + (Esc $cond.intro) + '</p></article>'
+    }
+    $idxBody = @'
+<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><span aria-current="page">{{T_conditions_breadcrumb}}</span></nav><p class="eyebrow">{{T_conditions_eyebrow}}</p><h1>{{T_conditions_title}}</h1><p class="page-lede">{{T_conditions_lede}}</p></div></section><section class="section section-compact"><div class="shell"><div class="audience-grid">{{CARDS}}</div></div></section>
+'@
+    $idxBody = $idxBody.Replace('{{CARDS}}', $idxCards)
+    Write-Text (OutPath $lang 'conditions\index.html') (Render-Page $lang ((T $lang 'conditions_title') + ' | ' + $siteName) (T $lang 'conditions_lede') (PageUrl $lang '/conditions/') $alt $idxBody $null 'page-static' 'conditions')
+    Add-Sitemap (PageUrl $lang '/conditions/') $reviewDate
+
+    foreach ($cond in $conditions) {
+      $path = '/conditions/' + $cond.slug + '/'
+      $canonical = PageUrl $lang $path
+      $alt = Alts-For $path
+
+      $sectionsHtml = ''
+      foreach ($sec in $cond.sections) {
+        $sectionsHtml += '<section class="prose-card"><h2>' + (Esc $sec.h) + '</h2><p>' + (Esc $sec.p) + '</p></section>'
+      }
+
+      $drugLinks = ''
+      foreach ($dslug in $cond.drugs) {
+        $dmatch = @($drugs | Where-Object { $_.slug -eq $dslug })
+        if ($dmatch.Count -gt 0) { $drugLinks += '<li><a href="' + (Esc (DrugUrl $dmatch[0] $lang)) + '">' + (Esc $dmatch[0].name) + '</a></li>' }
+      }
+      $newsHtml = ''
+      foreach ($nslug in $cond.news) {
+        $nmatch = @($news | Where-Object { $_.slug -eq $nslug })
+        if ($nmatch.Count -gt 0) { $newsHtml += '<li><time datetime="' + (Esc $nmatch[0].date) + '">' + (Esc $nmatch[0].date) + '</time><a href="' + (Esc (PageUrl $lang ('/news/' + $nslug + '/'))) + '">' + (Esc $nmatch[0].title) + '</a></li>' }
+      }
+      $newsCard = ''
+      if ($newsHtml) { $newsCard = '<div class="related-card"><p class="eyebrow">' + (Esc (T $lang 'news_eyebrow')) + '</p><h2>' + (Esc (T $lang 'news_related')) + '</h2><ul>' + $newsHtml + '</ul></div>' }
+
+      $waGeneral = Get-WhatsappLink ('Hello ' + $whatsappHandle + ', I have a general question about the information on genericdrug.world.')
+      $emailHref = Get-EmailLink ('Information request - ' + $cond.h1) ('Hello,' + "`n`n" + 'I have a general question about the information on genericdrug.world.' + "`n`n" + 'Regards,' + "`n")
+      $condNotice = ''
+      if ($lang -ne 'en') { $condNotice = '<p class="translation-notice">' + (Esc (T $lang 'news_translation_notice')) + '</p>' }
+      $body = $conditionTemplate
+      $body = $body.Replace('{{TRANSLATION_NOTICE}}', $condNotice)
+      $body = $body.Replace('{{H1}}', (Esc $cond.h1))
+      $body = $body.Replace('{{INTRO}}', (Esc $cond.intro))
+      $body = $body.Replace('{{SECTIONS}}', $sectionsHtml)
+      $body = $body.Replace('{{DRUG_LINKS}}', $drugLinks)
+      $body = $body.Replace('{{NEWS_CARD}}', $newsCard)
+      $body = $body.Replace('{{SOURCE_URL}}', (Esc $cond.sourceUrl))
+      $body = $body.Replace('{{SOURCE_NAME}}', (Esc $cond.sourceName))
+      $body = $body.Replace('{{CONDITIONS_URL}}', (Esc $conditionsUrl))
+      $body = $body.Replace('{{EMAIL_HREF}}', (Esc $emailHref))
+      $body = $body.Replace('{{WA_HREF}}', (Esc $waGeneral))
+
+      $ld = [ordered]@{
+        '@context' = 'https://schema.org'
+        '@type' = 'MedicalWebPage'
+        name = $cond.h1
+        description = $cond.description
+        url = $canonical
+        inLanguage = $htmlLang[$lang]
+        lastReviewed = $reviewDate
+        publisher = [ordered]@{ '@id' = $siteUrl + '#organization' }
+        about = [ordered]@{ '@type' = 'MedicalCondition'; name = $cond.h1 }
+      }
+      if ($lang -eq 'en' -and $cond.topics) {
+        $kw = @($cond.topics | ForEach-Object { [string]$_ })
+        $ld['keywords'] = ($kw -join ', ')
+      }
+      $ttl = $cond.title
+      if ($lang -eq 'en') { $ttl = $cond.title + ' | ' + $siteName }
+      else { $ttl = $cond.h1 + ' | ' + $siteName }
+      Write-Text (OutPath $lang ('conditions\' + $cond.slug + '\index.html')) (Render-Page $lang $ttl $cond.description $canonical $alt $body $ld 'page-static' 'conditions')
+      Add-Sitemap $canonical $reviewDate
+    }
   }
 
   # 404

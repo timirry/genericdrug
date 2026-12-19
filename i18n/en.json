@@ -144,6 +144,14 @@
                "nav_news":  "News",
                "footer_news":  "News",
                "context_title":  "Mechanism and public-source context",
-               "context_attribution":  "According to public regulatory information:"
+               "context_attribution":  "According to public regulatory information:",
+               "conditions_breadcrumb":  "Health conditions",
+               "conditions_eyebrow":  "Treatment areas",
+               "conditions_disclaimer":  "Information only. Not professional medical advice. For all questions about generic medicines, please contact us.",
+               "conditions_medicines":  "Related medicine profiles",
+               "nav_conditions":  "Conditions",
+               "conditions_title":  "Health conditions and treatment areas",
+               "conditions_lede":  "Information on health conditions and the medicines described in public regulatory sources. Attributed and non-promotional.",
+               "context_condition_link":  "Read more about this condition"
            }
 }

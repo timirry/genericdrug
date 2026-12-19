@@ -6,6 +6,7 @@
     "context": "Public regulatory information describes daraxonrasib as an inhibitor of the RAS GTPase family, a group of proteins involved in cell growth signalling. RAS mutations are common in pancreatic adenocarcinoma. According to the US Food and Drug Administration, daraxonrasib was approved in August 2026 for adults with metastatic pancreatic adenocarcinoma who have received at least one prior systemic therapy or who are not candidates for multiagent systemic therapy. The same source describes it as the first approved RAS-targeted therapy for this disease. Approval status and clinical appropriateness differ by country.",
     "sourceName": "US Food and Drug Administration",
     "sourceUrl": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma",
+    "condition": "pancreatic-cancer",
     "topics": ["pancreatic cancer treatment", "RAS inhibitor", "metastatic pancreatic adenocarcinoma", "targeted therapy pancreatic cancer", "what is daraxonrasib"]
   },
   "dordaviprone": {
@@ -15,6 +16,7 @@
     "context": "Public regulatory information describes dordaviprone as an oral small-molecule agent with activity at dopamine receptors and the mitochondrial protease ClpP. According to the US Food and Drug Administration, it received accelerated approval in August 2025 for adults and children one year of age and older with diffuse midline glioma harbouring an H3 K27M mutation after prior therapy. The FDA describes this as the first approval of a systemic therapy for this disease. Approval status and clinical appropriateness differ by country.",
     "sourceName": "US Food and Drug Administration",
     "sourceUrl": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma",
+    "condition": "diffuse-midline-glioma",
     "topics": ["H3 K27M glioma treatment", "diffuse midline glioma", "brain stem glioma treatment", "dordaviprone mechanism", "what is dordaviprone"]
   },
   "vorasidenib": {
@@ -24,6 +26,7 @@
     "context": "Public regulatory information describes vorasidenib as an inhibitor of isocitrate dehydrogenase 1 and 2 (IDH1/IDH2), enzymes that are altered in some low-grade gliomas. According to the US Food and Drug Administration, vorasidenib was approved in August 2024 for adults and children aged 12 and older with grade 2 astrocytoma or oligodendroglioma with a susceptible IDH1 or IDH2 mutation following surgery. The FDA describes this as its first approval of a systemic therapy for this patient group. Approval status and clinical appropriateness differ by country.",
     "sourceName": "US Food and Drug Administration",
     "sourceUrl": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation",
+    "condition": "idh-mutant-glioma",
     "topics": ["IDH mutant glioma treatment", "grade 2 glioma treatment", "IDH1 IDH2 inhibitor", "low grade glioma targeted therapy", "what is vorasidenib"]
   }
 }
