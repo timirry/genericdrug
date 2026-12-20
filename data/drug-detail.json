@@ -1,0 +1,421 @@
+{
+  "daraxonrasib": {
+    "modules": [
+      {
+        "id": "overview",
+        "title": "What is daraxonrasib and what is it used for?",
+        "paragraphs": [
+          "Daraxonrasib is an oral small-molecule medicine classified in the US prescribing information as an inhibitor of the RAS GTPase family. It is used to treat a form of pancreatic cancer that has spread to other parts of the body.",
+          "According to the US Food and Drug Administration (FDA), daraxonrasib was approved in August 2026 for adults with metastatic pancreatic adenocarcinoma who have received at least one prior systemic therapy, or who are not candidates for multiagent systemic therapy. The FDA describes it as the first RAS-targeted therapy approved for pancreatic cancer."
+        ],
+        "facts": [
+          {"k": "Active ingredient", "v": "Daraxonrasib (INN)"},
+          {"k": "Medicine class", "v": "RAS GTPase family inhibitor"},
+          {"k": "Dosage form", "v": "Oral tablets, 100 mg and 150 mg"},
+          {"k": "Therapeutic area", "v": "Oncology"},
+          {"k": "US approval", "v": "26 August 2026"},
+          {"k": "Regulatory status", "v": "Varies by jurisdiction - check the local label"}
+        ]
+      },
+      {
+        "id": "mechanism",
+        "title": "Mechanism of action and molecular target",
+        "paragraphs": [
+          "The prescribing information describes daraxonrasib as an inhibitor of the RAS GTPase family. It binds to cyclophilin A, forming a complex that binds to the active, GTP-bound state of RAS. This tri-complex blocks interactions of RAS with downstream signalling proteins and promotes GTP hydrolysis to the inactive state.",
+          "The label reports that inhibition of wild-type and mutant variants of KRAS, NRAS and HRAS induces tumour growth suppression and apoptosis. In RAS-dependent models of pancreatic adenocarcinoma, treatment led to tumour growth inhibition and regression."
+        ],
+        "note": "The exposure-response relationships and time course of pharmacodynamic response have not been fully characterised."
+      },
+      {
+        "id": "indications",
+        "title": "Indications and clinical development",
+        "paragraphs": [
+          "The labelled indication is for adults with metastatic pancreatic adenocarcinoma who have received at least one prior systemic therapy or who are not candidates for multiagent systemic therapy.",
+          "Efficacy was evaluated in RASolute 302 (NCT06625320), a global randomised, open-label, multicentre study. A total of 500 patients were randomised 1:1 to daraxonrasib 300 mg once daily or physician's choice of standard chemotherapy. The study reported statistically significant improvements in overall survival, progression-free survival and objective response rate in both the overall population and the RAS G12 subgroup."
+        ],
+        "facts": [
+          {"k": "Median overall survival", "v": "13.2 months vs 6.7 months with chemotherapy (HR 0.40)"},
+          {"k": "Median progression-free survival", "v": "7.2 months vs 3.6 months (HR 0.49)"},
+          {"k": "Objective response rate", "v": "30% vs 11%"},
+          {"k": "Trial population", "v": "500 patients in RASolute 302"}
+        ]
+      },
+      {
+        "id": "dosage",
+        "title": "Dosage and administration",
+        "paragraphs": [
+          "The recommended dosage is 300 mg taken orally once daily until disease progression or unacceptable toxicity. It should be taken at the same time each day, with or without food, and tablets swallowed whole without chewing, crushing or splitting.",
+          "The label recommends prophylactic measures including a topical corticosteroid and emollient applied to the face and chest, limiting sun exposure and using broad-spectrum sunscreen, and considering prophylactic oral antibiotics. Dose reductions for adverse reactions are to 200 mg and then 150 mg once daily."
+        ],
+        "facts": [
+          {"k": "Standard dose", "v": "300 mg once daily"},
+          {"k": "Food", "v": "With or without food"},
+          {"k": "First dose reduction", "v": "200 mg once daily"},
+          {"k": "Second dose reduction", "v": "150 mg once daily"},
+          {"k": "Missed dose", "v": "If more than 4 hours late, skip and resume next day"}
+        ]
+      },
+      {
+        "id": "safety",
+        "title": "Safety information and warnings",
+        "paragraphs": [
+          "The prescribing information lists warnings and precautions for dermatologic and soft tissue toxicity, stomatitis and oral disorders, diarrhoea, gastrointestinal perforation, interstitial lung disease or pneumonitis, and embryo-fetal toxicity. There are no listed contraindications.",
+          "Dermatologic toxicity occurred in 86% of patients in the pooled safety population, including 10% grade 3, with a median onset of 13 days. Stomatitis occurred in 57%, diarrhoea in 63%, gastrointestinal perforation in 0.9% and interstitial lung disease or pneumonitis in 2.4%. Patients should report severe abdominal pain or new or worsening respiratory symptoms immediately."
+        ],
+        "facts": [
+          {"k": "Dermatologic toxicity", "v": "86% (10% grade 3)"},
+          {"k": "Stomatitis", "v": "57% (9% grade 3)"},
+          {"k": "Diarrhoea", "v": "63% (6% grade 3)"},
+          {"k": "Gastrointestinal perforation", "v": "0.9%"},
+          {"k": "ILD / pneumonitis", "v": "2.4%"}
+        ]
+      },
+      {
+        "id": "adverse",
+        "title": "Adverse reactions and precautions",
+        "paragraphs": [
+          "The most common adverse reactions, each occurring in at least 20% of patients, were rash, diarrhoea, stomatitis, nausea, fatigue, vomiting, abdominal pain, oedema, decreased appetite and haemorrhage.",
+          "Serious adverse reactions occurred in 30% of patients in RASolute 302. Those reported in at least 2% included diarrhoea (3.7%), pyrexia (3.3%), sepsis (2.9%), fatigue (2.1%) and haemorrhage (2.1%). Permanent discontinuation due to an adverse reaction occurred in 2.9% of patients."
+        ]
+      },
+      {
+        "id": "interactions",
+        "title": "Drug interactions",
+        "paragraphs": [
+          "Daraxonrasib is a substrate of CYP3A and P-glycoprotein (P-gp). Strong CYP3A inhibitors with P-gp inhibition should be avoided. Dose reductions are specified for strong CYP3A inhibitors without P-gp inhibition, moderate CYP3A inhibitors and P-gp inhibitors. Systemic cyclosporine and strong CYP3A inducers should be avoided.",
+          "Daraxonrasib is also a P-gp inhibitor and can increase exposure to P-gp substrates; these should be taken at least four hours apart from daraxonrasib."
+        ],
+        "facts": [
+          {"k": "Strong CYP3A + P-gp inhibitors", "v": "Avoid concomitant use"},
+          {"k": "Strong CYP3A inducers", "v": "Avoid concomitant use"},
+          {"k": "P-gp substrates", "v": "Take at least 4 hours apart"},
+          {"k": "Cyclosporine A", "v": "Avoid concomitant use"}
+        ]
+      },
+      {
+        "id": "pharmacokinetics",
+        "title": "Pharmacokinetics",
+        "paragraphs": [
+          "At the recommended dose, the mean peak plasma concentration was 365 ng/mL and total exposure (AUC) was 3,760 ng·h/mL. Exposure increased approximately proportionally with dose. Median time to peak concentration was about 2.2 hours, and a high-fat meal did not produce clinically significant changes in exposure.",
+          "The apparent volume of distribution was 1,060 L and plasma protein binding was approximately 98%. Daraxonrasib is metabolised primarily by CYP3A. The mean terminal half-life was 9.2 hours and apparent clearance was 80.4 L/hour. After a radiolabelled dose, about 93% was recovered in faeces and about 1% in urine."
+        ],
+        "facts": [
+          {"k": "Median Tmax", "v": "About 2.2 hours"},
+          {"k": "Protein binding", "v": "Approximately 98%"},
+          {"k": "Terminal half-life", "v": "9.2 hours"},
+          {"k": "Primary metabolism", "v": "CYP3A"},
+          {"k": "Excretion", "v": "About 93% faeces, about 1% urine"}
+        ]
+      },
+      {
+        "id": "patient",
+        "title": "Patient guidance",
+        "paragraphs": [
+          "Take daraxonrasib once a day at the same time each day, with or without food. Swallow tablets whole. If a dose is missed by more than four hours, skip it and take the next dose at the scheduled time. If vomiting occurs, do not take an additional dose.",
+          "Use moisturising and sun-protective measures as advised, and report mouth sores, severe diarrhoea, severe abdominal pain, or new or worsening breathing symptoms. Effective contraception is advised during treatment and for one week after the last dose, and breastfeeding is not advised during treatment and for one week after the last dose."
+        ]
+      },
+      {
+        "id": "faq",
+        "title": "Frequently asked questions",
+        "faqs": [
+          {"q": "What is daraxonrasib used for?", "a": "It is used for metastatic pancreatic adenocarcinoma after at least one prior systemic therapy, or when multiagent therapy is not suitable."},
+          {"q": "How is daraxonrasib taken?", "a": "Once daily by mouth at the same time each day, with or without food; tablets are swallowed whole."},
+          {"q": "What is the standard dose?", "a": "300 mg once daily until disease progression or unacceptable toxicity."},
+          {"q": "What is a RAS inhibitor?", "a": "It is a medicine that interferes with signalling by RAS proteins, which are involved in cell growth and are commonly altered in pancreatic adenocarcinoma."},
+          {"q": "What side effects should be reported urgently?", "a": "Severe or persistent abdominal pain, signs of gastrointestinal perforation, and new or worsening cough, shortness of breath or wheezing."}
+        ]
+      },
+      {
+        "id": "references",
+        "title": "References and data sources",
+        "refs": [
+          {"name": "FDA: Approval of daraxonrasib for metastatic pancreatic adenocarcinoma", "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"},
+          {"name": "FDA: First-in-class targeted therapy for metastatic pancreatic cancer", "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-class-targeted-therapy-metastatic-pancreatic-cancer"},
+          {"name": "DailyMed: RASONQUE (daraxonrasib) medication guide", "url": "https://dailymed.nlm.nih.gov/dailymed/medguide.cfm?setid=13a65923-d072-4dac-8620-8eabbf8c3641"}
+        ]
+      }
+    ]
+  },
+  "dordaviprone": {
+    "modules": [
+      {
+        "id": "overview",
+        "title": "What is dordaviprone and what is it used for?",
+        "paragraphs": [
+          "Dordaviprone is an oral small-molecule medicine classified in the US prescribing information as a protease activator. It is taken by mouth and is used in the treatment of a rare brain tumour called diffuse midline glioma that carries an H3 K27M mutation.",
+          "According to the US Food and Drug Administration (FDA), dordaviprone received accelerated approval in August 2025. The FDA describes this as the first approval of a systemic therapy for H3 K27M-mutant diffuse midline glioma. The medicine is intended for adults and children one year of age and older whose disease has progressed after prior therapy."
+        ],
+        "facts": [
+          {"k": "Active ingredient", "v": "Dordaviprone (INN)"},
+          {"k": "Medicine class", "v": "Protease activator; dopamine D2 receptor inhibitor"},
+          {"k": "Dosage form", "v": "Oral capsules, 125 mg"},
+          {"k": "Therapeutic area", "v": "Oncology (neuro-oncology)"},
+          {"k": "US approval", "v": "Accelerated approval, 6 August 2025"},
+          {"k": "Regulatory status", "v": "Varies by jurisdiction - check the local label"}
+        ]
+      },
+      {
+        "id": "mechanism",
+        "title": "Mechanism of action and molecular target",
+        "paragraphs": [
+          "The US prescribing information describes dordaviprone as a protease activator of the mitochondrial caseinolytic protease P (ClpP). It also inhibits the dopamine D2 receptor.",
+          "H3 K27M-mutant diffuse midline gliomas are associated with loss of histone H3 K27 trimethylation. In laboratory studies, dordaviprone activated the integrated stress response, induced apoptosis and altered mitochondrial metabolism, leading to restored H3 K27 trimethylation in H3 K27M-mutant diffuse glioma models. The label reports antitumour activity in cell-based assays and in animal models of the disease."
+        ],
+        "note": "The exposure-response relationship for the pharmacodynamic effect has not been fully characterised in the published label."
+      },
+      {
+        "id": "indications",
+        "title": "Indications and clinical development",
+        "paragraphs": [
+          "The labelled indication is for the treatment of adult and paediatric patients one year of age and older with diffuse midline glioma harbouring an H3 K27M mutation with progressive disease following prior therapy. The indication was approved under accelerated approval based on overall response rate and duration of response; continued approval may be contingent upon verification in a confirmatory trial.",
+          "Efficacy was evaluated in an integrated population of 50 adult and paediatric patients with recurrent H3 K27M-mutant diffuse midline glioma enrolled across five open-label, non-randomised studies conducted in the United States (ONC006, ONC013, ONC014, ONC016 and ONC018)."
+        ],
+        "facts": [
+          {"k": "Overall response rate", "v": "22% (95% CI: 12, 36)"},
+          {"k": "Median duration of response", "v": "10.3 months (95% CI: 7.3, 15.2)"},
+          {"k": "Response duration >=6 months", "v": "73% of responders"},
+          {"k": "Response duration >=12 months", "v": "27% of responders"},
+          {"k": "Median time to response", "v": "3.6 months (range 1.6 to 15.6)"},
+          {"k": "Efficacy population", "v": "50 patients across five studies"}
+        ]
+      },
+      {
+        "id": "dosage",
+        "title": "Dosage and administration",
+        "paragraphs": [
+          "The recommended adult dosage is 625 mg taken orally once weekly (five 125 mg capsules) for patients weighing at least 52.5 kg. Treatment continues until disease progression or unacceptable toxicity.",
+          "Paediatric dosing is based on body weight for patients aged one to under 17 years and weighing at least 10 kg: 125 mg weekly for 10 to under 12.5 kg, 250 mg for 12.5 to under 27.5 kg, 375 mg for 27.5 to under 42.5 kg, 500 mg for 42.5 to under 52.5 kg, and 625 mg for 52.5 kg or more. A recommended dose has not been established below 10 kg.",
+          "Capsules should be taken on an empty stomach, at least one hour before or three hours after food, and swallowed whole. If capsules cannot be swallowed, the contents may be mixed with 15 to 30 mL of a liquid such as apple juice, water or a sports drink and taken within two hours."
+        ],
+        "facts": [
+          {"k": "Adult dose", "v": "625 mg once weekly"},
+          {"k": "Administration", "v": "Empty stomach, 1 hour before or 3 hours after food"},
+          {"k": "Missed dose", "v": "Within 2 days: take as soon as possible; more than 2 days: skip and resume schedule"},
+          {"k": "Vomiting", "v": "Do not take an extra dose; take the next dose at the scheduled time"}
+        ]
+      },
+      {
+        "id": "safety",
+        "title": "Safety information and warnings",
+        "paragraphs": [
+          "The prescribing information lists warnings and precautions for hypersensitivity reactions, QTc interval prolongation and embryo-fetal toxicity. There are no listed contraindications.",
+          "Severe hypersensitivity reactions were reported in 0.3% of patients in the pooled safety population, with signs including rash, hives, fever, low blood pressure, wheezing or swelling of the face or throat. Clinically significant hypersensitivity or anaphylaxis requires immediate interruption of treatment and medical care.",
+          "Dordaviprone causes concentration-dependent QTc interval prolongation, which can increase the risk of ventricular arrhythmia or sudden death. Electrocardiograms and electrolytes should be monitored before and periodically during treatment."
+        ],
+        "facts": [
+          {"k": "Grade 3 hypersensitivity", "v": "0.3% of patients"},
+          {"k": "QTcF increase >60 msec", "v": "6% of patients"},
+          {"k": "QTcF >500 msec", "v": "1.2% of patients"},
+          {"k": "Pregnancy", "v": "Can cause fetal harm; effective contraception advised during treatment and for 1 month after"}
+        ]
+      },
+      {
+        "id": "adverse",
+        "title": "Adverse reactions and precautions",
+        "paragraphs": [
+          "In the pooled safety population of 376 patients, serious adverse reactions occurred in 33%. Those reported in more than 2% of patients included hydrocephalus (5%), vomiting (4.3%), headache (3.2%), seizure (2.4%) and muscular weakness (2.1%). Fatal adverse reactions occurred in 1% of patients.",
+          "The most common adverse reactions, each occurring in at least 20% of patients, were fatigue (34%), headache (32%), vomiting (24%), nausea (24%) and musculoskeletal pain (20%). Other clinically important reactions seen in under 10% included peripheral neuropathy, seizure, diarrhoea, tremor and venous thromboembolic events.",
+          "The most common grade 3 or 4 laboratory abnormalities were decreased lymphocytes (7%), decreased calcium (2.7%) and increased alanine aminotransferase (2.4%). Permanent discontinuation due to an adverse reaction occurred in 2.1% of patients."
+        ]
+      },
+      {
+        "id": "interactions",
+        "title": "Drug interactions",
+        "paragraphs": [
+          "Concomitant use with strong or moderate CYP3A4 inhibitors should be avoided because they can increase dordaviprone exposure and the risk of adverse reactions. If avoidance is not possible, the label specifies dose reductions and monitoring. Strong and moderate CYP3A4 inducers should also be avoided as they can reduce exposure and potentially reduce activity.",
+          "Products known to prolong the QTc interval should be avoided. If combined use cannot be avoided, the label advises separating administration of dordaviprone and the QT-prolonging product."
+        ],
+        "facts": [
+          {"k": "CYP3A4 inhibitors", "v": "Avoid strong/moderate; reduce dose if unavoidable"},
+          {"k": "CYP3A4 inducers", "v": "Avoid strong/moderate"},
+          {"k": "QT-prolonging products", "v": "Avoid; separate administration if unavoidable"}
+        ]
+      },
+      {
+        "id": "pharmacokinetics",
+        "title": "Pharmacokinetics",
+        "paragraphs": [
+          "At the recommended dosage, the mean peak plasma concentration (Cmax) was 2.8 mcg/mL and the mean area under the curve (AUC) was 23 hr·mcg/mL. Exposure increased in a dose-proportional manner across 125 to 625 mg, with no accumulation after once-weekly dosing. The median time to peak concentration was 1.4 hours.",
+          "A high-fat meal reduced Cmax by 40% with no change in AUC, which is why the label specifies an empty stomach. The apparent volume of distribution is 450 L and plasma protein binding is 95% to 97%.",
+          "Dordaviprone is metabolised primarily by CYP3A4, with minor contributions from CYP2B6, CYP2C8, CYP2C9, CYP2D6 and CYP3A5. The mean terminal half-life is 11 hours and apparent clearance is approximately 27 L/hour. After a radiolabelled dose, 70% was recovered in urine and 20% in faeces."
+        ],
+        "facts": [
+          {"k": "Median Tmax", "v": "1.4 hours"},
+          {"k": "Protein binding", "v": "95% to 97%"},
+          {"k": "Terminal half-life", "v": "11 hours"},
+          {"k": "Primary metabolism", "v": "CYP3A4"},
+          {"k": "Excretion", "v": "70% urine, 20% faeces"}
+        ]
+      },
+      {
+        "id": "patient",
+        "title": "Patient guidance",
+        "paragraphs": [
+          "Take dordaviprone once each week on the same day of the week, with all capsules for the dose taken at the same time. Take it on an empty stomach, at least one hour before or three hours after eating. Swallow capsules whole, or follow the instructions for preparing a liquid dose if swallowing is difficult.",
+          "Patients should tell their healthcare provider about all medicines they take, including over-the-counter products, because of potential interactions with CYP3A4 medicines and QT-prolonging drugs. Effective contraception is advised during treatment and for one month after the last dose. Breastfeeding is not advised during treatment and for one week after the last dose."
+        ]
+      },
+      {
+        "id": "faq",
+        "title": "Frequently asked questions",
+        "faqs": [
+          {"q": "What type of medicine is dordaviprone?", "a": "It is an oral protease activator that also inhibits the dopamine D2 receptor, used for H3 K27M-mutant diffuse midline glioma."},
+          {"q": "How is dordaviprone taken?", "a": "Once weekly by mouth on an empty stomach, at least one hour before or three hours after food."},
+          {"q": "What is the adult dose?", "a": "625 mg once weekly for patients weighing at least 52.5 kg, continuing until disease progression or unacceptable toxicity."},
+          {"q": "Why is it called accelerated approval?", "a": "The FDA granted approval based on overall response rate and duration of response. Continued approval may depend on confirmation of benefit in a confirmatory trial."},
+          {"q": "Can dordaviprone be taken with other medicines?", "a": "Strong or moderate CYP3A4 inhibitors and inducers, and QT-prolonging products, should generally be avoided. Discuss all medicines with a healthcare provider."}
+        ]
+      },
+      {
+        "id": "references",
+        "title": "References and data sources",
+        "refs": [
+          {"name": "FDA: Accelerated approval of dordaviprone for diffuse midline glioma", "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"},
+          {"name": "DailyMed: MODEYSO (dordaviprone) prescribing information", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ad45b43e-fdef-47ad-9c34-055b41bdc576"},
+          {"name": "FDA accessdata: MODEYSO label PDF", "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219876s000lbl.pdf"}
+        ]
+      }
+    ]
+  },
+  "vorasidenib": {
+    "modules": [
+      {
+        "id": "overview",
+        "title": "What is vorasidenib and what is it used for?",
+        "paragraphs": [
+          "Vorasidenib is an oral small-molecule medicine classified as an inhibitor of isocitrate dehydrogenase 1 and 2 (IDH1 and IDH2). It is used to treat certain low-grade brain tumours that carry a susceptible IDH1 or IDH2 mutation.",
+          "According to the US Food and Drug Administration (FDA), vorasidenib was approved in August 2024. The FDA describes it as the first approval of a systemic therapy for patients with grade 2 astrocytoma or oligodendroglioma with a susceptible IDH1 or IDH2 mutation, following surgery."
+        ],
+        "facts": [
+          {"k": "Active ingredient", "v": "Vorasidenib (INN)"},
+          {"k": "Medicine class", "v": "IDH1 and IDH2 inhibitor"},
+          {"k": "Dosage form", "v": "Oral tablets, 10 mg and 40 mg"},
+          {"k": "Therapeutic area", "v": "Oncology (neuro-oncology)"},
+          {"k": "US approval", "v": "6 August 2024"},
+          {"k": "Regulatory status", "v": "Varies by jurisdiction - check the local label"}
+        ]
+      },
+      {
+        "id": "mechanism",
+        "title": "Mechanism of action and molecular target",
+        "paragraphs": [
+          "The prescribing information describes vorasidenib as a small-molecule inhibitor that targets the IDH1 and IDH2 enzymes. In laboratory studies it inhibited both wild-type and mutant variants of IDH1 and IDH2, including the R132H mutant.",
+          "In cell-based and animal tumour models expressing mutated IDH1 or IDH2 proteins, vorasidenib decreased production of the oncometabolite 2-hydroxyglutarate (2-HG) and partially restored cellular differentiation. In patients with IDH-mutant glioma, treatment reduced tumour concentrations of 2-HG."
+        ],
+        "note": "The exposure-response relationship and time course of pharmacodynamic response for safety and effectiveness have not been fully characterised."
+      },
+      {
+        "id": "indications",
+        "title": "Indications and clinical development",
+        "paragraphs": [
+          "The labelled indication is for adults and children aged 12 and older with grade 2 astrocytoma or oligodendroglioma with a susceptible IDH1 or IDH2 mutation, detected by an FDA-approved test, following surgery including biopsy, sub-total resection or gross total resection.",
+          "Efficacy was evaluated in the INDIGO trial (NCT04164901), a randomised, multicentre, double-blind, placebo-controlled study in 331 patients. Participants were randomised 1:1 to vorasidenib 40 mg once daily or placebo until disease progression or unacceptable toxicity. Progression-free survival was assessed by blinded independent central review."
+        ],
+        "facts": [
+          {"k": "Progression-free survival hazard ratio", "v": "0.39 (95% CI: 0.27, 0.56), p<0.0001"},
+          {"k": "Median time to next intervention", "v": "Not reached with vorasidenib vs 17.8 months with placebo"},
+          {"k": "Time to next intervention hazard ratio", "v": "0.26 (95% CI: 0.15, 0.43)"},
+          {"k": "Trial population", "v": "331 patients in INDIGO"}
+        ]
+      },
+      {
+        "id": "dosage",
+        "title": "Dosage and administration",
+        "paragraphs": [
+          "The recommended adult dosage is 40 mg taken orally once daily until disease progression or unacceptable toxicity. For children aged 12 and older, the dose is 40 mg daily for those weighing at least 40 kg and 20 mg daily for those weighing under 40 kg.",
+          "Tablets should be swallowed whole with water, with or without food, and should not be split, crushed or chewed. Liver laboratory tests should be evaluated before starting treatment."
+        ],
+        "facts": [
+          {"k": "Adult dose", "v": "40 mg once daily"},
+          {"k": "Paediatric dose", "v": "40 mg daily if >=40 kg; 20 mg daily if <40 kg"},
+          {"k": "Food", "v": "With or without food"},
+          {"k": "Missed dose", "v": "Within 6 hours: take as soon as possible; after 6 hours: skip and resume schedule"},
+          {"k": "Dose reductions", "v": "20 mg then 10 mg once daily in adults"}
+        ]
+      },
+      {
+        "id": "safety",
+        "title": "Safety information and warnings",
+        "paragraphs": [
+          "The prescribing information includes warnings for hepatotoxicity and embryo-fetal toxicity. There are no listed contraindications.",
+          "Vorasidenib can cause elevations in liver transaminases that may lead to hepatic failure, hepatic necrosis and autoimmune hepatitis. Liver tests should be monitored before treatment, every two weeks for the first two months, then monthly for the first two years.",
+          "Based on animal findings, vorasidenib can cause fetal harm. Effective nonhormonal contraception is advised during treatment and for three months after the last dose, because vorasidenib can reduce the effectiveness of hormonal contraceptives."
+        ],
+        "facts": [
+          {"k": "ALT elevation (any grade)", "v": "58% in pooled safety population"},
+          {"k": "Grade 3 or 4 ALT elevation", "v": "9%"},
+          {"k": "Median onset of ALT/AST increase", "v": "57 days"},
+          {"k": "Contraception", "v": "Nonhormonal, during treatment and for 3 months after"}
+        ]
+      },
+      {
+        "id": "adverse",
+        "title": "Adverse reactions and precautions",
+        "paragraphs": [
+          "In the pooled safety population of 244 patients, the most common adverse reactions, each occurring in at least 15% of patients, were fatigue (33%), headache (28%), COVID-19 (28%), musculoskeletal pain (24%), diarrhoea (21%), nausea (20%) and seizure (16%).",
+          "The most common grade 3 or 4 laboratory abnormalities were increased alanine aminotransferase (9%), increased aspartate aminotransferase (4.8%), increased gamma-glutamyl transferase (2.2%) and decreased neutrophils (2.2%). Serious adverse reactions occurred in 7% of patients, with seizure reported in 3%.",
+          "Patients should report signs of liver problems such as jaundice, dark urine, loss of appetite, right-sided abdominal pain or unusual tiredness."
+        ]
+      },
+      {
+        "id": "interactions",
+        "title": "Drug interactions",
+        "paragraphs": [
+          "Strong and moderate CYP1A2 inhibitors can increase vorasidenib concentrations and the risk of adverse reactions; concomitant use should be avoided, or managed with monitoring and dose modification if unavoidable. Moderate CYP1A2 inducers and smoking tobacco can reduce vorasidenib exposure and should be avoided.",
+          "Vorasidenib can reduce concentrations of certain CYP3A substrates and hormonal contraceptives. Nonhormonal contraception is recommended where relevant."
+        ],
+        "facts": [
+          {"k": "CYP1A2 inhibitors", "v": "Avoid strong/moderate; monitor and modify dose if unavoidable"},
+          {"k": "CYP1A2 inducers", "v": "Avoid moderate inducers and smoking tobacco"},
+          {"k": "Hormonal contraceptives", "v": "Use nonhormonal methods"}
+        ]
+      },
+      {
+        "id": "pharmacokinetics",
+        "title": "Pharmacokinetics",
+        "paragraphs": [
+          "Vorasidenib exposure increased approximately proportionally across the 10 to 200 mg dose range. At the recommended dose, steady-state mean peak concentration was 133 ng/mL and AUC was 1,988 h·ng/mL, with steady state reached within 28 days. The median time to peak concentration was 2 hours and absolute bioavailability was 34%.",
+          "The mean volume of distribution was 3,930 L and plasma protein binding was 97%. The brain tumour-to-plasma concentration ratio was 1.6. The mean terminal half-life was 10 days and oral clearance was 14 L/hour.",
+          "Vorasidenib is metabolised primarily by CYP1A2. After a radiolabelled dose, 85% was recovered in faeces and 4.5% in urine. A high-fat meal increased peak concentration 3.1-fold and AUC 1.4-fold."
+        ],
+        "facts": [
+          {"k": "Median Tmax", "v": "2 hours"},
+          {"k": "Bioavailability", "v": "34%"},
+          {"k": "Protein binding", "v": "97%"},
+          {"k": "Terminal half-life", "v": "10 days"},
+          {"k": "Primary metabolism", "v": "CYP1A2"},
+          {"k": "Excretion", "v": "85% faeces, 4.5% urine"}
+        ]
+      },
+      {
+        "id": "patient",
+        "title": "Patient guidance",
+        "paragraphs": [
+          "Take vorasidenib once a day at about the same time each day. Swallow tablets whole with water; do not split, crush or chew them. It can be taken with or without food. Do not change the dose or stop treatment without discussing it with a healthcare provider.",
+          "Tell the healthcare provider about liver or kidney problems, tobacco use, and any medicines being taken. Use nonhormonal contraception during treatment and for three months after the last dose, and do not breastfeed during treatment and for two months after the last dose."
+        ]
+      },
+      {
+        "id": "faq",
+        "title": "Frequently asked questions",
+        "faqs": [
+          {"q": "What is vorasidenib used for?", "a": "It is used for grade 2 astrocytoma or oligodendroglioma with a susceptible IDH1 or IDH2 mutation after surgery."},
+          {"q": "How is vorasidenib taken?", "a": "Once daily by mouth, swallowed whole with water, with or without food."},
+          {"q": "What is the adult dose?", "a": "40 mg once daily until disease progression or unacceptable toxicity."},
+          {"q": "Why are liver tests needed?", "a": "Vorasidenib can raise liver enzymes and, rarely, cause serious liver injury, so regular monitoring is required."},
+          {"q": "Can hormonal birth control be used?", "a": "Vorasidenib can make hormonal contraceptives less effective; nonhormonal methods are advised."}
+        ]
+      },
+      {
+        "id": "references",
+        "title": "References and data sources",
+        "refs": [
+          {"name": "FDA: Approval of vorasidenib for IDH-mutant grade 2 glioma", "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"},
+          {"name": "VORANIGO (vorasidenib) prescribing information", "url": "https://www.voranigohcp.com/pdf/prescribinginformation.pdf"},
+          {"name": "Drugs@FDA: NDA 218784 Voranigo", "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218784"}
+        ]
+      }
+    ]
+  }
+}

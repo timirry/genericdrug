@@ -152,6 +152,7 @@
                "nav_conditions":  "Conditions",
                "conditions_title":  "Health conditions and treatment areas",
                "conditions_lede":  "Information on health conditions and the medicines described in public regulatory sources. Attributed and non-promotional.",
-               "context_condition_link":  "Read more about this condition"
+               "context_condition_link":  "Read more about this condition",
+               "detail_toc_title":  "On this page"
            }
 }

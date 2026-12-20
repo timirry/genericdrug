@@ -315,6 +315,14 @@ if (Test-Path -LiteralPath $conditionsPath) {
   foreach ($pc in $parsedConditions) { $conditions += $pc }
 }
 $conditionTemplate = Read-Text (Join-Path $contentDir 'condition.html')
+$detailPath = Join-Path $dataDir 'drug-detail.json'
+$detailData = @{}
+if (Test-Path -LiteralPath $detailPath) { $detailData = Read-Text $detailPath | ConvertFrom-Json }
+function Detail-For([string]$slug) {
+  $p = $detailData.PSObject.Properties[$slug]
+  if ($null -ne $p) { return $p.Value }
+  return $null
+}
 function Seo-For([string]$slug) {
   $p = $seoData.PSObject.Properties[$slug]
   if ($null -ne $p) { return $p.Value }
@@ -705,10 +713,63 @@ foreach ($lang in $langs) {
       $seoContextHtml = '<section class="prose-card" aria-labelledby="context-title"><h2 id="context-title">' + (Esc (T $lang 'context_title')) + '</h2><p>' + (Esc $seo.context) + '</p><p class="attribution">' + (Esc (T $lang 'context_attribution')) + ' ' + $src + '.</p>' + $condLink + '</section>'
     }
 
+    # Deep-dive detail modules (11 sections) for selected medicines, from public regulatory labels.
+    $detail = Detail-For $slug
+    $detailTocHtml = ''
+    $detailBodyHtml = ''
+    if ($null -ne $detail) {
+      $tocItems = New-Object System.Collections.ArrayList
+      $sections = New-Object System.Collections.ArrayList
+      $faqLd = New-Object System.Collections.ArrayList
+      $idx = 0
+      foreach ($mod in $detail.modules) {
+        $idx++
+        $anchor = 'detail-' + [string]$mod.id
+        $mTitle = [string]$mod.title
+        [void]$tocItems.Add('<li><a href="#' + $anchor + '">' + (Esc $mTitle) + '</a></li>')
+        $inner = ''
+        if ($mod.PSObject.Properties['faqs']) {
+          foreach ($f in $mod.faqs) {
+            $inner += '<div class="faq-item"><h3>' + (Esc $f.q) + '</h3><p>' + (Esc $f.a) + '</p></div>'
+            [void]$faqLd.Add([ordered]@{ '@type'='Question'; name=[string]$f.q; acceptedAnswer=[ordered]@{ '@type'='Answer'; text=[string]$f.a } })
+          }
+        } elseif ($mod.PSObject.Properties['refs']) {
+          $inner += '<ul class="detail-refs">'
+          foreach ($r in $mod.refs) {
+            $inner += '<li><a href="' + (Esc $r.url) + '" rel="noopener" target="_blank">' + (Esc $r.name) + ' <span aria-hidden="true">&nearr;</span></a></li>'
+          }
+          $inner += '</ul>'
+        } else {
+          foreach ($p in $mod.paragraphs) { $inner += '<p>' + (Esc $p) + '</p>' }
+          if ($mod.PSObject.Properties['facts']) {
+            $inner += '<dl class="fact-list">'
+            foreach ($fact in $mod.facts) { $inner += '<div><dt>' + (Esc $fact.k) + '</dt><dd>' + (Esc $fact.v) + '</dd></div>' }
+            $inner += '</dl>'
+          }
+          if ($mod.PSObject.Properties['note'] -and $mod.note) { $inner += '<p class="detail-sub">' + (Esc $mod.note) + '</p>' }
+        }
+        [void]$sections.Add('<section class="prose-card section-anchor" id="' + $anchor + '"><h2>' + (Esc $mTitle) + '</h2>' + $inner + '</section>')
+      }
+      $detailTocHtml = '<nav class="drug-toc" aria-label="On this page"><h2>' + (Esc (T $lang 'detail_toc_title')) + '</h2><ol>' + ($tocItems -join '') + '</ol></nav>'
+      $detailNotice = ''
+      if ($lang -ne 'en') { $detailNotice = '<p class="translation-notice">' + (Esc (T $lang 'news_translation_notice')) + '</p>' }
+      $faqScript = ''
+      if ($faqLd.Count -gt 0) {
+        $faqGraph = [ordered]@{ '@context'='https://schema.org'; '@type'='FAQPage'; mainEntity=$faqLd.ToArray() }
+        $faqScript = Get-LdScript $faqGraph
+      }
+      $detailBodyHtml = $faqScript + $detailNotice + ($sections -join '')
+      $script:detailFaqLd = $faqLd.ToArray()
+    } else {
+      $script:detailFaqLd = @()
+    }
+
     $body = $drugTemplate
     $h1Text = $drug.name
     if ($null -ne $seo -and $lang -eq 'en' -and $seo.h1) { $h1Text = [string]$seo.h1 }
     $body = $body.Replace('<h1>{{NAME}}</h1>', '<h1>' + (Esc $h1Text) + '</h1>')
+    $body = $body.Replace('{{DETAIL_TOC}}', $detailTocHtml)
+    $body = $body.Replace('{{DETAIL_BODY}}', $detailBodyHtml)
     $body = $body.Replace('{{SEO_CONTEXT}}', $seoContextHtml)
     $body = $body.Replace('{{NAME}}', (Esc $drug.name))
     $body = $body.Replace('{{CATEGORY}}', (Esc $drug.category))
