@@ -596,7 +596,7 @@ foreach ($lang in $langs) {
 
     $about = @()
     foreach ($drug in $matched) {
-      $about += [ordered]@{ '@type' = 'Drug'; name = $drug.name; description = $drug.intro; url = (DrugUrl $drug $lang) }
+      $about += [ordered]@{ '@type' = 'MedicalEntity'; name = $drug.name; description = $drug.intro; url = (DrugUrl $drug $lang) }
     }
     $ldArticle = [ordered]@{
       '@context' = 'https://schema.org'
@@ -807,7 +807,7 @@ foreach ($lang in $langs) {
       inLanguage = $htmlLang[$lang]
       lastReviewed = $drug.reviewed
       publisher = [ordered]@{ '@id' = $siteUrl + '#organization' }
-      mainEntity = [ordered]@{ '@type' = 'Drug'; name = $drug.name; description = $drug.intro; dosageForm = $drug.form; url = $canonical }
+      mainEntity = [ordered]@{ '@type' = 'MedicalEntity'; name = $drug.name; description = $drug.intro; dosageForm = $drug.form; url = $canonical }
       breadcrumb = [ordered]@{
         '@type' = 'BreadcrumbList'
         'itemListElement' = @(

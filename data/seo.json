@@ -1,4 +1,13 @@
 {
+  "orforglipron": {
+    "title": "Orforglipron tablets - oral GLP-1 receptor agonist overview",
+    "description": "Orforglipron is an oral non-peptide GLP-1 receptor agonist described in public regulatory sources. Read an attributed overview of its tablet form, use and review status.",
+    "h1": "Orforglipron: an oral GLP-1 receptor agonist tablet",
+    "context": "Public regulatory information describes orforglipron as a glucagon-like peptide-1 (GLP-1) receptor agonist taken by mouth as a tablet. According to the US Food and Drug Administration, orforglipron was approved in 2026 to reduce excess body weight in adults with obesity, and for type 2 diabetes mellitus. The FDA describes it as the first non-peptide GLP-1 receptor agonist available as an oral tablet. Approval status and clinical appropriateness differ by country.",
+    "sourceName": "US Food and Drug Administration",
+    "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program",
+    "topics": ["orforglipron tablet", "oral GLP-1 receptor agonist", "orforglipron weight loss", "non-peptide GLP-1", "what is orforglipron"]
+  },
   "daraxonrasib": {
     "title": "Daraxonrasib for pancreatic cancer - mechanism and public-source overview",
     "description": "Daraxonrasib is an oral RAS inhibitor described in public regulatory sources for metastatic pancreatic adenocarcinoma. Read an attributed overview of its mechanism, use and review status.",

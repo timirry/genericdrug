@@ -1,5 +1,22 @@
 [
   {
+    "slug": "datopotamab-deruxtecan",
+    "title": "Datopotamab deruxtecan - FDA approval and public-source overview",
+    "description": "Datopotamab deruxtecan is a Trop-2 directed antibody-drug conjugate described in public regulatory sources. Read an attributed overview of its FDA approvals, indications, mechanism and review status.",
+    "h1": "Datopotamab deruxtecan: FDA approvals and indications",
+    "intro": "Datopotamab deruxtecan is an antibody-drug conjugate studied in breast and lung cancer. This page summarises its approvals as described in public regulatory information and links to the sourced news on this site.",
+    "sections": [
+      { "h": "What is datopotamab deruxtecan?", "p": "According to the US Food and Drug Administration (FDA), datopotamab deruxtecan-dlnk is a Trop-2 directed antibody and topoisomerase inhibitor conjugate. It is given as an intravenous infusion and is also referred to by the development name dato-dxd." },
+      { "h": "FDA approvals and indications", "p": "The FDA approved datopotamab deruxtecan in January 2025 for adults with unresectable or metastatic, hormone receptor-positive, HER2-negative breast cancer after prior endocrine-based therapy and chemotherapy. In June 2025 the FDA granted accelerated approval for adults with locally advanced or metastatic EGFR-mutated non-small cell lung cancer after prior EGFR-directed therapy and platinum-based chemotherapy. The lung cancer indication is approved under accelerated approval based on overall response rate and duration of response." },
+      { "h": "Mechanism and safety", "p": "Public regulatory information describes the medicine as targeting Trop-2 and delivering a topoisomerase inhibitor. The prescribing information includes warnings for interstitial lung disease or pneumonitis, ocular adverse reactions, stomatitis and embryo-fetal toxicity. Approval status and clinical appropriateness differ by country." }
+    ],
+    "drugs": [],
+    "news": ["datroway-datopotamab-fda-2025"],
+    "sourceName": "US Food and Drug Administration",
+    "sourceUrl": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-datopotamab-deruxtecan-dlnk-egfr-mutated-non-small-cell-lung-cancer",
+    "topics": ["datopotamab deruxtecan", "fda approval datopotamab deruxtecan 2025", "datopotamab deruxtecan breast cancer", "datopotamab deruxtecan nsclc", "dato dxd"]
+  },
+  {
     "slug": "pancreatic-cancer",
     "title": "Pancreatic cancer treatment - targeted therapy and public-source overview",
     "description": "An overview of metastatic pancreatic adenocarcinoma and the targeted therapies described in public regulatory sources, including RAS inhibitors. Attributed, non-promotional information.",
