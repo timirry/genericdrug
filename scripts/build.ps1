@@ -76,6 +76,35 @@ function Get-EmailLink([string]$subject, [string]$body) {
   return 'mailto:' + $email + '?subject=' + [System.Uri]::EscapeDataString($subject) + '&body=' + [System.Uri]::EscapeDataString($body)
 }
 
+function Get-EnquiryForm([string]$lang) {
+  $formAction = 'https://formsubmit.co/' + $email
+  $nextUrl = (PageUrl $lang '/thanks/')
+  $subject = 'Enquiry - ' + $siteName
+  $opts = @('opt_correction','opt_general','opt_research','opt_media','opt_patient','opt_company','opt_membership')
+  $optHtml = ''
+  foreach ($k in $opts) { $optHtml += '<option value="' + (Esc (T $lang $k)) + '">' + (Esc (T $lang $k)) + '</option>' }
+  $h = '<section class="prose-card enquiry-card" id="enquiry" aria-labelledby="enquiry-title">'
+  $h += '<p class="eyebrow">' + (Esc (T $lang 'form_eyebrow')) + '</p>'
+  $h += '<h2 id="enquiry-title">' + (Esc (T $lang 'form_title')) + '</h2>'
+  $h += '<p class="detail-sub">' + (Esc (T $lang 'form_lede')) + '</p>'
+  $h += '<form class="enquiry-form" action="' + $formAction + '" method="POST">'
+  $h += '<input type="hidden" name="_subject" value="' + (Esc $subject) + '">'
+  $h += '<input type="hidden" name="_next" value="' + (Esc $nextUrl) + '">'
+  $h += '<input type="hidden" name="_template" value="table">'
+  $h += '<input type="hidden" name="_captcha" value="false">'
+  $h += '<input type="text" name="_honey" class="enquiry-honey" tabindex="-1" autocomplete="off" aria-hidden="true">'
+  $h += '<div class="field"><label for="enq-type">' + (Esc (T $lang 'form_type')) + '</label><select id="enq-type" name="enquiry_type" required>' + $optHtml + '</select></div>'
+  $h += '<div class="field"><label for="enq-name">' + (Esc (T $lang 'form_name')) + '</label><input id="enq-name" name="name" type="text" placeholder="' + (Esc (T $lang 'form_name_ph')) + '" required></div>'
+  $h += '<div class="field"><label for="enq-email">' + (Esc (T $lang 'form_email')) + '</label><input id="enq-email" name="email" type="email" placeholder="' + (Esc (T $lang 'form_email_ph')) + '" required></div>'
+  $h += '<div class="field"><label for="enq-org">' + (Esc (T $lang 'form_org')) + ' <span class="detail-sub">' + (Esc (T $lang 'form_org_opt')) + '</span></label><input id="enq-org" name="organisation" type="text" placeholder="' + (Esc (T $lang 'form_org_ph')) + '"></div>'
+  $h += '<div class="field"><label for="enq-msg">' + (Esc (T $lang 'form_message')) + '</label><textarea id="enq-msg" name="message" rows="5" placeholder="' + (Esc (T $lang 'form_message_ph')) + '" required></textarea></div>'
+  $h += '<button class="btn btn-primary" type="submit">' + (Esc (T $lang 'form_submit')) + '</button>'
+  $h += '</form>'
+  $h += '<p class="contact-note">' + (Esc (T $lang 'form_note')) + '</p>'
+  $h += '</section>'
+  return $h
+}
+
 function BasePath([string]$lang) {
   if ($lang -eq 'en') { return '' }
   return '/' + $lang
@@ -782,6 +811,7 @@ foreach ($lang in $langs) {
     $body = $body.Replace('{{PACKSHOT_ALT}}', (Esc (T $lang 'packshot_alt')))
     $body = $body.Replace('{{EMAIL_HREF}}', (Esc $emailHref))
     $body = $body.Replace('{{WA_HREF}}', (Esc $waHref))
+    $body = $body.Replace('{{ENQUIRY_URL}}', (Esc ((PageUrl $lang '/contact/') + '#enquiry')))
     $drugNewsHtml = ''
     foreach ($item in (@($newsByDrug[$slug]) | Select-Object -First 3)) {
       $drugNewsHtml += '<li><time datetime="' + (Esc $item.date) + '">' + (Esc $item.date) + '</time><a href="' + (Esc (PageUrl $lang ('/news/' + $item.slug + '/'))) + '">' + (Esc $item.title) + '</a></li>'
@@ -841,6 +871,7 @@ foreach ($lang in $langs) {
     @{ File = 'privacy.html'; Path = '/privacy/'; Active = '' },
     @{ File = 'terms.html'; Path = '/terms/'; Active = '' },
     @{ File = 'contact.html'; Path = '/contact/'; Active = 'contact' },
+    @{ File = 'thanks.html'; Path = '/thanks/'; Active = '' },
     @{ File = 'sources.html'; Path = '/sources/'; Active = '' }
   )
   foreach ($page in $pageDefs) {
@@ -854,6 +885,12 @@ foreach ($lang in $langs) {
     }
     $waGeneral = Get-WhatsappLink ('Hello ' + $whatsappHandle + ', I have a general question about the information on genericdrug.world.')
     $pageBody = $pageBody.Replace('{{EMAIL}}', (Esc $email)).Replace('{{WHATSAPP}}', (Esc $whatsappHandle)).Replace('{{WA_LINK}}', (Esc $waGeneral))
+    if ($key -eq 'contact') { $pageBody += (Get-EnquiryForm $lang) }
+    if ($key -eq 'thanks') {
+      $tb = '<section class="page-hero"><div class="shell"><p class="eyebrow">' + (Esc (T $lang 'form_eyebrow')) + '</p><h1>' + (Esc (T $lang 'thanks_title')) + '</h1><p class="page-lede">' + (Esc (T $lang 'thanks_text')) + '</p></div></section>'
+      $tb += '<section class="section section-compact"><div class="shell"><a class="btn btn-primary" href="' + (Esc (PageUrl $lang '/')) + '">' + (Esc (T $lang 'breadcrumb_home')) + '</a></div></section>'
+      $pageBody = $tb
+    }
     $title = $key + ' | ' + $siteName
     $desc = T $lang 'footer_intro'
     $alt = Alts-For $page.Path
@@ -916,6 +953,7 @@ foreach ($lang in $langs) {
       $body = $body.Replace('{{CONDITIONS_URL}}', (Esc $conditionsUrl))
       $body = $body.Replace('{{EMAIL_HREF}}', (Esc $emailHref))
       $body = $body.Replace('{{WA_HREF}}', (Esc $waGeneral))
+      $body = $body.Replace('{{ENQUIRY_URL}}', (Esc ((PageUrl $lang '/contact/') + '#enquiry')))
 
       $ld = [ordered]@{
         '@context' = 'https://schema.org'
