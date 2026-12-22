@@ -77,28 +77,25 @@ function Get-EmailLink([string]$subject, [string]$body) {
 }
 
 function Get-EnquiryForm([string]$lang) {
-  $formAction = 'https://formsubmit.co/' + $email
   $nextUrl = (PageUrl $lang '/thanks/')
-  $subject = 'Enquiry - ' + $siteName
   $opts = @('opt_correction','opt_general','opt_research','opt_media','opt_patient','opt_company','opt_membership')
   $optHtml = ''
   foreach ($k in $opts) { $optHtml += '<option value="' + (Esc (T $lang $k)) + '">' + (Esc (T $lang $k)) + '</option>' }
+  $formId = 'enquiry-form-' + $lang
+  $statusId = 'enquiry-status-' + $lang
   $h = '<section class="prose-card enquiry-card" id="enquiry" aria-labelledby="enquiry-title">'
   $h += '<p class="eyebrow">' + (Esc (T $lang 'form_eyebrow')) + '</p>'
   $h += '<h2 id="enquiry-title">' + (Esc (T $lang 'form_title')) + '</h2>'
   $h += '<p class="detail-sub">' + (Esc (T $lang 'form_lede')) + '</p>'
-  $h += '<form class="enquiry-form" action="' + $formAction + '" method="POST">'
-  $h += '<input type="hidden" name="_subject" value="' + (Esc $subject) + '">'
-  $h += '<input type="hidden" name="_next" value="' + (Esc $nextUrl) + '">'
-  $h += '<input type="hidden" name="_template" value="table">'
-  $h += '<input type="hidden" name="_captcha" value="false">'
+  $h += '<form class="enquiry-form" id="' + $formId + '" data-next="' + (Esc $nextUrl) + '" data-lang="' + (Esc $lang) + '">'
   $h += '<input type="text" name="_honey" class="enquiry-honey" tabindex="-1" autocomplete="off" aria-hidden="true">'
-  $h += '<div class="field"><label for="enq-type">' + (Esc (T $lang 'form_type')) + '</label><select id="enq-type" name="enquiry_type" required>' + $optHtml + '</select></div>'
-  $h += '<div class="field"><label for="enq-name">' + (Esc (T $lang 'form_name')) + '</label><input id="enq-name" name="name" type="text" placeholder="' + (Esc (T $lang 'form_name_ph')) + '" required></div>'
-  $h += '<div class="field"><label for="enq-email">' + (Esc (T $lang 'form_email')) + '</label><input id="enq-email" name="email" type="email" placeholder="' + (Esc (T $lang 'form_email_ph')) + '" required></div>'
-  $h += '<div class="field"><label for="enq-org">' + (Esc (T $lang 'form_org')) + ' <span class="detail-sub">' + (Esc (T $lang 'form_org_opt')) + '</span></label><input id="enq-org" name="organisation" type="text" placeholder="' + (Esc (T $lang 'form_org_ph')) + '"></div>'
-  $h += '<div class="field"><label for="enq-msg">' + (Esc (T $lang 'form_message')) + '</label><textarea id="enq-msg" name="message" rows="5" placeholder="' + (Esc (T $lang 'form_message_ph')) + '" required></textarea></div>'
+  $h += '<div class="field"><label for="enq-type-' + $lang + '">' + (Esc (T $lang 'form_type')) + '</label><select id="enq-type-' + $lang + '" name="enquiry_type" required>' + $optHtml + '</select></div>'
+  $h += '<div class="field"><label for="enq-name-' + $lang + '">' + (Esc (T $lang 'form_name')) + '</label><input id="enq-name-' + $lang + '" name="name" type="text" placeholder="' + (Esc (T $lang 'form_name_ph')) + '" required></div>'
+  $h += '<div class="field"><label for="enq-email-' + $lang + '">' + (Esc (T $lang 'form_email')) + '</label><input id="enq-email-' + $lang + '" name="email" type="email" placeholder="' + (Esc (T $lang 'form_email_ph')) + '" required></div>'
+  $h += '<div class="field"><label for="enq-org-' + $lang + '">' + (Esc (T $lang 'form_org')) + ' <span class="detail-sub">' + (Esc (T $lang 'form_org_opt')) + '</span></label><input id="enq-org-' + $lang + '" name="organisation" type="text" placeholder="' + (Esc (T $lang 'form_org_ph')) + '"></div>'
+  $h += '<div class="field"><label for="enq-msg-' + $lang + '">' + (Esc (T $lang 'form_message')) + '</label><textarea id="enq-msg-' + $lang + '" name="message" rows="5" placeholder="' + (Esc (T $lang 'form_message_ph')) + '" required></textarea></div>'
   $h += '<button class="btn btn-primary" type="submit">' + (Esc (T $lang 'form_submit')) + '</button>'
+  $h += '<p class="enquiry-status" id="' + $statusId + '" role="status" aria-live="polite"></p>'
   $h += '</form>'
   $h += '<p class="contact-note">' + (Esc (T $lang 'form_note')) + '</p>'
   $h += '</section>'
@@ -1003,6 +1000,7 @@ Write-Text (Join-Path $distDir 'CNAME') ($siteUrl.Replace('https://', '') + "`n"
 
 Copy-Item -LiteralPath (Join-Path $assetsDir 'styles.css') -Destination (Join-Path $distDir 'styles.css') -Force
 Copy-Item -LiteralPath (Join-Path $assetsDir 'app.js') -Destination (Join-Path $distDir 'app.js') -Force
+Copy-Item -LiteralPath (Join-Path $assetsDir 'enquiry.js') -Destination (Join-Path $distDir 'enquiry.js') -Force
 Copy-Item -LiteralPath (Join-Path $assetsDir 'chat.js') -Destination (Join-Path $distDir 'chat.js') -Force
 Copy-Item -LiteralPath (Join-Path $assetsDir 'logo.png') -Destination (Join-Path $distDir 'logo.png') -Force
 $publicDrugs = $drugs | Select-Object name, slug, category, form, strengths, intro, use, reviewed
