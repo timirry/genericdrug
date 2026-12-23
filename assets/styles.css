@@ -64,8 +64,11 @@ li { margin-bottom: 0.45em; }
 .btn-primary:hover { background: var(--teal-dark); color: #fff; }
 .btn-ghost { background: transparent; border-color: rgba(255,255,255,.5); color: #fff; }
 .btn-ghost:hover { background: rgba(255,255,255,.12); color: #fff; }
-.section .btn-ghost, .contact-card .btn-ghost { border-color: var(--line); color: var(--teal-dark); }
-.section .btn-ghost:hover, .contact-card .btn-ghost:hover { background: var(--teal-soft); }
+.section .btn-ghost { border-color: var(--line); color: var(--teal-dark); }
+.section .btn-ghost:hover { background: var(--teal-soft); }
+.contact-card .btn-ghost { background: transparent; border-color: rgba(255,255,255,.55); color: #fff; }
+.contact-card .btn-ghost:hover, .contact-card .btn-ghost:focus-visible { background: #fff; border-color: #fff; color: var(--teal-dark); }
+.contact-card .btn-ghost:hover { text-decoration: none; }
 .btn-light { background: #fff; color: var(--teal-dark); }
 .btn-light:hover { color: var(--teal-dark); background: #f0fbf9; }
 .btn-block { width: 100%; margin-bottom: 10px; }
