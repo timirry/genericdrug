@@ -4,6 +4,7 @@
     "title": "Datopotamab deruxtecan FDA approval 2025 - breast cancer and NSCLC overview",
     "description": "Public regulatory overview of datopotamab deruxtecan (dato-dxd): FDA approvals in 2025 for hormone receptor-positive breast cancer and EGFR-mutated NSCLC, mechanism, warnings and sourced updates.",
     "h1": "Datopotamab deruxtecan: FDA approvals in 2025 and indications",
+    "answer": "Datopotamab deruxtecan-dlnk, also referred to as dato-dxd, is a Trop-2 directed antibody and topoisomerase inhibitor conjugate given by intravenous infusion. According to the US Food and Drug Administration (FDA), it was approved in January 2025 for hormone receptor-positive, HER2-negative breast cancer and received accelerated approval in June 2025 for EGFR-mutated non-small cell lung cancer. Approval and clinical appropriateness differ by country.",
     "intro": "Datopotamab deruxtecan is an antibody-drug conjugate described in public regulatory information for breast cancer and non-small cell lung cancer. This page summarises its 2025 FDA approvals, mechanism and safety warnings, and links to the sourced news on this site.",
     "sections": [
       { "h": "What is datopotamab deruxtecan?", "p": "According to the US Food and Drug Administration (FDA), datopotamab deruxtecan-dlnk is a Trop-2 directed antibody and topoisomerase inhibitor conjugate. It is given as an intravenous infusion and is also referred to by the development name dato-dxd." },
@@ -30,11 +31,18 @@
     "title": "Pancreatic cancer treatment - targeted therapy and public-source overview",
     "description": "An overview of metastatic pancreatic adenocarcinoma and the targeted therapies described in public regulatory sources, including RAS inhibitors. Attributed, non-promotional information.",
     "h1": "Pancreatic cancer treatment and targeted therapy",
+    "answer": "Pancreatic adenocarcinoma arises from cells lining the pancreatic ducts and accounts for roughly 90 to 95 percent of pancreatic cancer diagnoses, according to the US Food and Drug Administration (FDA). Public regulatory sources describe RAS proteins as key drivers of tumour growth in most cases and describe one oral RAS-targeted therapy approved for metastatic disease. Approval, availability and clinical appropriateness differ by country.",
     "intro": "Pancreatic adenocarcinoma is the most common form of pancreatic cancer. This page summarises how treatment approaches are described in public regulatory information and links to the medicine profiles and sourced news on this site.",
     "sections": [
       { "h": "About metastatic pancreatic adenocarcinoma", "p": "According to the US Food and Drug Administration, pancreatic adenocarcinoma arises from cells lining the ducts of the pancreas and accounts for roughly 90 to 95 percent of pancreatic cancer diagnoses. The disease is often detected late and has historically had limited treatment options." },
       { "h": "RAS mutations and targeted therapy", "p": "Public regulatory sources describe RAS proteins as key drivers of tumour growth in most pancreatic adenocarcinomas. A RAS inhibitor is a medicine designed to interfere with this signalling. The FDA describes one such oral agent as the first RAS-targeted therapy approved for this disease." },
       { "h": "Where treatment decisions are made", "p": "Approval, availability and clinical appropriateness differ by country. This page is informational and is not professional medical advice. For questions about generic medicines, please contact us." }
+    ],
+    "faqs": [
+      { "q": "What is pancreatic adenocarcinoma?", "a": "According to the US Food and Drug Administration (FDA), pancreatic adenocarcinoma arises from cells lining the ducts of the pancreas and accounts for roughly 90 to 95 percent of pancreatic cancer diagnoses. It is often detected late and has historically had limited treatment options." },
+      { "q": "What are RAS inhibitors and why are they relevant to pancreatic cancer?", "a": "Public regulatory sources describe RAS proteins as key drivers of tumour growth in most pancreatic adenocarcinomas. A RAS inhibitor is a medicine designed to interfere with this signalling. The FDA describes one oral agent as the first RAS-targeted therapy approved for this disease." },
+      { "q": "Which targeted therapy is described for metastatic pancreatic adenocarcinoma?", "a": "Public regulatory information describes an oral RAS-targeted therapy approved by the FDA for adults with metastatic pancreatic adenocarcinoma. Approval, availability and clinical appropriateness differ by country. For questions about generic medicines, please contact us." },
+      { "q": "Is this page professional medical advice?", "a": "No. This page is informational and is not professional medical advice. Approval, availability and clinical appropriateness differ by country. For all questions about generic medicines, please contact us." }
     ],
     "drugs": ["daraxonrasib"],
     "news": ["rasonque-daraxonrasib-fda-2026"],
@@ -47,11 +55,18 @@
     "title": "Diffuse midline glioma treatment - H3 K27M and public-source overview",
     "description": "An overview of H3 K27M-mutant diffuse midline glioma and the systemic therapies described in public regulatory sources. Attributed, non-promotional information.",
     "h1": "Diffuse midline glioma treatment and H3 K27M",
+    "answer": "Diffuse midline glioma harbouring an H3 K27M mutation is a rare and aggressive brain tumour occurring mainly in children and young adults, according to the US Food and Drug Administration (FDA). Public regulatory information describes an accelerated approval in 2025 as the first approval of a systemic therapy for this disease. Approval, availability and clinical appropriateness differ by country.",
     "intro": "Diffuse midline glioma is a rare brain tumour that occurs mainly in children and young adults. This page summarises how treatment options are described in public regulatory information and links to related medicine profiles and sourced news.",
     "sections": [
       { "h": "About H3 K27M-mutant diffuse midline glioma", "p": "According to the US Food and Drug Administration, diffuse midline glioma harbouring an H3 K27M mutation is a rare and aggressive tumour. The FDA describes an accelerated approval in 2025 as the first approval of a systemic therapy for this disease." },
       { "h": "How the described therapy works", "p": "Public regulatory information describes the approved oral agent as a protease activator with activity at dopamine receptors and the mitochondrial protease ClpP. The source notes that the therapy reverses a loss of H3 K27 trimethylation, a hallmark of the disease." },
       { "h": "Where treatment decisions are made", "p": "Approval, availability and clinical appropriateness differ by country. This page is informational and is not professional medical advice. For questions about generic medicines, please contact us." }
+    ],
+    "faqs": [
+      { "q": "What is H3 K27M-mutant diffuse midline glioma?", "a": "According to the US Food and Drug Administration (FDA), diffuse midline glioma harbouring an H3 K27M mutation is a rare and aggressive tumour that occurs mainly in children and young adults. The FDA describes an accelerated approval in 2025 as the first approval of a systemic therapy for this disease." },
+      { "q": "What systemic therapy is described for diffuse midline glioma?", "a": "Public regulatory information describes an oral agent that received FDA accelerated approval in 2025 for adults and children one year of age and older with H3 K27M-mutant diffuse midline glioma after prior therapy. Approval, availability and clinical appropriateness differ by country." },
+      { "q": "How does the described therapy work?", "a": "Public regulatory information describes the approved oral agent as a protease activator with activity at dopamine receptors and the mitochondrial protease ClpP. The source notes that the therapy reverses a loss of H3 K27 trimethylation, a hallmark of the disease." },
+      { "q": "Is this page professional medical advice?", "a": "No. This page is informational and is not professional medical advice. Approval, availability and clinical appropriateness differ by country. For all questions about generic medicines, please contact us." }
     ],
     "drugs": ["dordaviprone"],
     "news": ["modeyso-dordaviprone-fda-2025"],
@@ -64,11 +79,18 @@
     "title": "IDH-mutant glioma treatment - grade 2 glioma and public-source overview",
     "description": "An overview of IDH-mutant grade 2 astrocytoma and oligodendroglioma and the targeted therapies described in public regulatory sources. Attributed, non-promotional information.",
     "h1": "IDH-mutant glioma treatment and targeted therapy",
+    "answer": "IDH-mutant grade 2 astrocytoma and oligodendroglioma are slow-growing low-grade gliomas with a susceptible IDH1 or IDH2 mutation. According to the US Food and Drug Administration (FDA), an oral IDH1/IDH2 inhibitor was approved in 2024 as the first systemic therapy for this patient group following surgery. Approval, availability and clinical appropriateness differ by country.",
     "intro": "IDH-mutant grade 2 glioma is a slow-growing brain tumour. This page summarises how treatment options are described in public regulatory information and links to the related medicine profile on this site.",
     "sections": [
       { "h": "About IDH-mutant grade 2 glioma", "p": "According to the US Food and Drug Administration, grade 2 astrocytoma and oligodendroglioma with a susceptible IDH1 or IDH2 mutation are low-grade gliomas. The FDA describes an approval in 2024 as its first approval of a systemic therapy for this patient group." },
       { "h": "IDH inhibitors", "p": "Public regulatory information describes an oral inhibitor of isocitrate dehydrogenase 1 and 2 (IDH1/IDH2), enzymes that are altered in some low-grade gliomas. The source describes its use following surgery, including biopsy or resection." },
       { "h": "Where treatment decisions are made", "p": "Approval, availability and clinical appropriateness differ by country. This page is informational and is not professional medical advice. For questions about generic medicines, please contact us." }
+    ],
+    "faqs": [
+      { "q": "What is IDH-mutant grade 2 glioma?", "a": "According to the US Food and Drug Administration (FDA), grade 2 astrocytoma and oligodendroglioma with a susceptible IDH1 or IDH2 mutation are low-grade, slow-growing gliomas. Approval, availability and clinical appropriateness differ by country." },
+      { "q": "What are IDH1 and IDH2 inhibitors?", "a": "Public regulatory information describes an oral inhibitor of isocitrate dehydrogenase 1 and 2 (IDH1/IDH2), enzymes that are altered in some low-grade gliomas. The source describes its use following surgery, including biopsy or resection." },
+      { "q": "When was the first systemic therapy approved for IDH-mutant grade 2 glioma?", "a": "The FDA describes an approval in 2024 as its first approval of a systemic therapy for adults and children aged 12 and older with grade 2 astrocytoma or oligodendroglioma carrying a susceptible IDH1 or IDH2 mutation following surgery." },
+      { "q": "Is this page professional medical advice?", "a": "No. This page is informational and is not professional medical advice. Approval, availability and clinical appropriateness differ by country. For all questions about generic medicines, please contact us." }
     ],
     "drugs": ["vorasidenib"],
     "news": [],

@@ -797,6 +797,11 @@ foreach ($lang in $langs) {
     $body = $body.Replace('{{DETAIL_TOC}}', $detailTocHtml)
     $body = $body.Replace('{{DETAIL_BODY}}', $detailBodyHtml)
     $body = $body.Replace('{{SEO_CONTEXT}}', $seoContextHtml)
+    $geoAnswerHtml = ''
+    if ($lang -eq 'en' -and $null -ne $seo -and $seo.answer) {
+      $geoAnswerHtml = '<p class="geo-answer">' + (Esc $seo.answer) + '</p>'
+    }
+    $body = $body.Replace('{{GEO_ANSWER}}', $geoAnswerHtml)
     $body = $body.Replace('{{NAME}}', (Esc $drug.name))
     $body = $body.Replace('{{CATEGORY}}', (Esc $drug.category))
     $body = $body.Replace('{{FORM}}', (Esc $drug.form))
@@ -824,6 +829,11 @@ foreach ($lang in $langs) {
     $body = $body.Replace('{{MEDICINES_URL}}', (Esc (PageUrl $lang '/drugs/')))
     $body = $body.Replace('{{CATEGORY_URL}}', (Esc (PageUrl $lang ('/categories/' + $catSlug + '/'))))
     $body = $body.Replace('{{SOURCES_URL}}', (Esc (PageUrl $lang '/sources/')))
+    $sourceDetailHtml = ''
+    if ($null -ne $seo -and $seo.sourceUrl -and $seo.sourceName) {
+      $sourceDetailHtml = '<p><a href="' + (Esc $seo.sourceUrl) + '" rel="noopener" target="_blank">' + (Esc $seo.sourceName) + ' <span aria-hidden="true">&nearr;</span></a></p>'
+    }
+    $body = $body.Replace('{{SOURCE_DETAIL}}', $sourceDetailHtml)
 
     $ld = [ordered]@{
       '@context' = 'https://schema.org'
@@ -844,6 +854,9 @@ foreach ($lang in $langs) {
           [ordered]@{ '@type' = 'ListItem'; position = 4; name = $drug.name; item = $canonical }
         )
       }
+    }
+    if ($null -ne $seo -and $seo.sourceUrl) {
+      $ld['citation'] = [ordered]@{ '@type' = 'CreativeWork'; name = [string]$seo.sourceName; url = [string]$seo.sourceUrl }
     }
     $title = $drug.name + ' - generic medicine profile | ' + $siteName
     $description = $drug.name + ': ' + $drug.intro
@@ -957,6 +970,11 @@ foreach ($lang in $langs) {
       $body = $body.Replace('{{TRANSLATION_NOTICE}}', $condNotice)
       $body = $body.Replace('{{H1}}', (Esc $cond.h1))
       $body = $body.Replace('{{INTRO}}', (Esc $cond.intro))
+      $geoAnswerHtml = ''
+      if ($lang -eq 'en' -and $cond.PSObject.Properties['answer'] -and $cond.answer) {
+        $geoAnswerHtml = '<p class="geo-answer">' + (Esc $cond.answer) + '</p>'
+      }
+      $body = $body.Replace('{{GEO_ANSWER}}', $geoAnswerHtml)
       $body = $body.Replace('{{SECTIONS}}', $sectionsHtml)
       $body = $body.Replace('{{FAQ_HTML}}', $faqHtml)
       $body = $body.Replace('{{DRUG_LINKS}}', $drugLinks)
@@ -1018,7 +1036,50 @@ foreach ($entry in $sitemapEntries) {
 }
 $xml += '</urlset>' + "`n"
 Write-Text (Join-Path $distDir 'sitemap.xml') $xml
-Write-Text (Join-Path $distDir 'robots.txt') ('User-agent: *' + "`n" + 'Allow: /' + "`n" + 'Sitemap: ' + $siteUrl + '/sitemap.xml' + "`n")
+$robotsLines = @(
+  'User-agent: GPTBot', 'Allow: /', '',
+  'User-agent: OAI-SearchBot', 'Allow: /', '',
+  'User-agent: ClaudeBot', 'Allow: /', '',
+  'User-agent: PerplexityBot', 'Allow: /', '',
+  'User-agent: Google-Extended', 'Allow: /', '',
+  'User-agent: Bingbot', 'Allow: /', '',
+  'User-agent: *', 'Allow: /', '',
+  ('Sitemap: ' + $siteUrl + '/sitemap.xml')
+)
+Write-Text (Join-Path $distDir 'robots.txt') (($robotsLines -join "`n") + "`n")
+
+$llmsLines = @(
+  '# World Generic Drug Alliance',
+  '',
+  '> A Hong Kong-registered, not-for-profit public-interest organisation (BR No. 77821548) publishing source-attributed information on generic medicines, regulatory pathways and research collaboration.',
+  '> Information only. Not professional medical advice. For all questions about generic medicines, please contact us.',
+  ('> Editorial policy: ' + $siteUrl + '/editorial-policy/'),
+  ('> Information sources: ' + $siteUrl + '/sources/'),
+  ('> Contact: ' + $siteUrl + '/contact/'),
+  '',
+  ('## Priority sourced profiles (editorial review date: ' + $reviewDate + ')'),
+  ''
+)
+foreach ($slug in @('daraxonrasib', 'dordaviprone', 'vorasidenib', 'orforglipron')) {
+  $s = Seo-For $slug
+  if ($null -ne $s) {
+    $llmsLines += ('- [' + [string]$s.title + '](' + $siteUrl + '/drugs/' + $slug + '/): public regulatory documentation; reviewed ' + $reviewDate + '.')
+  }
+}
+foreach ($c in $conditions) {
+  $llmsLines += ('- [' + [string]$c.title + '](' + $siteUrl + '/conditions/' + [string]$c.slug + '/): ' + [string]$c.sourceName + '; reviewed ' + $reviewDate + '.')
+}
+$llmsLines += ''
+$llmsLines += '## Policies'
+$llmsLines += ('- [Editorial policy](' + $siteUrl + '/editorial-policy/)')
+$llmsLines += ('- [Information sources](' + $siteUrl + '/sources/)')
+$llmsLines += ('- [About the alliance](' + $siteUrl + '/about/)')
+$llmsLines += ('- [Contact](' + $siteUrl + '/contact/)')
+$llmsLines += ''
+$llmsLines += '## Language versions'
+$langUrls = (($langs | Where-Object { $_ -ne 'en' } | ForEach-Object { $siteUrl + '/' + $_ + '/' }) -join ', ')
+$llmsLines += ('English is the canonical source text. Translations are available at ' + $langUrls + '.')
+Write-Text (Join-Path $distDir 'llms.txt') (($llmsLines -join "`n") + "`n")
 Write-Text (Join-Path $distDir 'CNAME') ($siteUrl.Replace('https://', '') + "`n")
 
 Copy-Item -LiteralPath (Join-Path $assetsDir 'styles.css') -Destination (Join-Path $distDir 'styles.css') -Force

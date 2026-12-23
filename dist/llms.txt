@@ -1,0 +1,27 @@
+# World Generic Drug Alliance
+
+> A Hong Kong-registered, not-for-profit public-interest organisation (BR No. 77821548) publishing source-attributed information on generic medicines, regulatory pathways and research collaboration.
+> Information only. Not professional medical advice. For all questions about generic medicines, please contact us.
+> Editorial policy: https://genericdrug.world/editorial-policy/
+> Information sources: https://genericdrug.world/sources/
+> Contact: https://genericdrug.world/contact/
+
+## Priority sourced profiles (editorial review date: 2026-12-11)
+
+- [Daraxonrasib for pancreatic cancer - mechanism and public-source overview](https://genericdrug.world/drugs/daraxonrasib/): public regulatory documentation; reviewed 2026-12-11.
+- [Dordaviprone for H3 K27M glioma - mechanism and public-source overview](https://genericdrug.world/drugs/dordaviprone/): public regulatory documentation; reviewed 2026-12-11.
+- [Vorasidenib for IDH-mutant glioma - mechanism and public-source overview](https://genericdrug.world/drugs/vorasidenib/): public regulatory documentation; reviewed 2026-12-11.
+- [Orforglipron tablets - oral GLP-1 receptor agonist overview](https://genericdrug.world/drugs/orforglipron/): public regulatory documentation; reviewed 2026-12-11.
+- [Datopotamab deruxtecan FDA approval 2025 - breast cancer and NSCLC overview](https://genericdrug.world/conditions/datopotamab-deruxtecan/): US Food and Drug Administration; reviewed 2026-12-11.
+- [Pancreatic cancer treatment - targeted therapy and public-source overview](https://genericdrug.world/conditions/pancreatic-cancer/): US Food and Drug Administration; reviewed 2026-12-11.
+- [Diffuse midline glioma treatment - H3 K27M and public-source overview](https://genericdrug.world/conditions/diffuse-midline-glioma/): US Food and Drug Administration; reviewed 2026-12-11.
+- [IDH-mutant glioma treatment - grade 2 glioma and public-source overview](https://genericdrug.world/conditions/idh-mutant-glioma/): US Food and Drug Administration; reviewed 2026-12-11.
+
+## Policies
+- [Editorial policy](https://genericdrug.world/editorial-policy/)
+- [Information sources](https://genericdrug.world/sources/)
+- [About the alliance](https://genericdrug.world/about/)
+- [Contact](https://genericdrug.world/contact/)
+
+## Language versions
+English is the canonical source text. Translations are available at https://genericdrug.world/es/, https://genericdrug.world/fr/, https://genericdrug.world/zh/, https://genericdrug.world/de/, https://genericdrug.world/pt/, https://genericdrug.world/it/, https://genericdrug.world/ja/, https://genericdrug.world/ar/, https://genericdrug.world/ru/.
