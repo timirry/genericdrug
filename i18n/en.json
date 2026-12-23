@@ -34,7 +34,7 @@
                "stat_profiles":  "INN medicine profiles",
                "stat_areas":  "Therapeutic areas",
                "stat_audiences":  "Audiences served",
-               "panel_foot":  "Every profile links back to its public source and carries a review date.",
+               "panel_foot":  "Every profile records its source type and editorial review date, and links to public regulatory documentation where available.",
                "aud_eyebrow":  "Who this is for",
                "aud_title":  "One resource, two audiences",
                "aud_desc":  "We keep patient education and professional collaboration clearly separated, with the same standards of accuracy and attribution.",

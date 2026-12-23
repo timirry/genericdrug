@@ -151,15 +151,15 @@ function Alt-Links([string]$canonical, $alternates) {
 }
 
 function Lang-Links($alternates, [string]$current) {
-  $out = '<select class="lang-select" aria-label="Language" onchange="if(this.value)window.location.href=this.value">'
+  $label = Esc ([string]$i18n[$current].name)
+  $out = '<details class="lang-dropdown"><summary class="lang-summary">' + $label + '</summary><div class="lang-menu">'
   foreach ($lang in $langs) {
-    $selected = ''
-    if ($lang -eq $current) { $selected = ' selected' }
+    $active = ''
+    if ($lang -eq $current) { $active = ' aria-current="true"' }
     $name = [string]$i18n[$lang].name
-    $out += '<option value="' + (Esc $alternates[$lang]) + '" lang="' + $htmlLang[$lang] + '"' + $selected + '>' + (Esc $name) + '</option>'
+    $out += '<a href="' + (Esc $alternates[$lang]) + '" hreflang="' + $htmlLang[$lang] + '" lang="' + $htmlLang[$lang] + '"' + $active + '>' + (Esc $name) + '</a>'
   }
-  $out += '</select>'
-  return $out
+  return $out + '</div></details>'
 }
 
 function Get-SeoHead() {
@@ -854,7 +854,12 @@ foreach ($lang in $langs) {
       if ($seo.topics) {
         $kw = @($seo.topics | ForEach-Object { [string]$_ })
         $ld['keywords'] = ($kw -join ', ')
-        $ld['about'] = @($kw | ForEach-Object { [ordered]@{ '@type'='MedicalCondition'; name=$_ } })
+        if ($seo.PSObject.Properties['condition'] -and $seo.condition) {
+          $condMatch = @($conditions | Where-Object { $_.slug -eq [string]$seo.condition })
+          if ($condMatch.Count -gt 0) {
+            $ld['about'] = [ordered]@{ '@type' = 'MedicalCondition'; name = [string]$condMatch[0].h1 }
+          }
+        }
       }
     }
     Write-Text (OutPath $lang ('drugs\' + $slug + '\index.html')) (Render-Page $lang $title $description $canonical $alt $body $ld 'page-drug' 'medicines')
@@ -920,6 +925,16 @@ foreach ($lang in $langs) {
       foreach ($sec in $cond.sections) {
         $sectionsHtml += '<section class="prose-card"><h2>' + (Esc $sec.h) + '</h2><p>' + (Esc $sec.p) + '</p></section>'
       }
+      $faqHtml = ''
+      $faqLdItems = New-Object System.Collections.ArrayList
+      if ($cond.PSObject.Properties['faqs'] -and $cond.faqs) {
+        $faqHtml = '<section class="prose-card"><h2>Frequently asked questions</h2>'
+        foreach ($f in $cond.faqs) {
+          $faqHtml += '<div class="faq-item"><h3>' + (Esc $f.q) + '</h3><p>' + (Esc $f.a) + '</p></div>'
+          [void]$faqLdItems.Add([ordered]@{ '@type'='Question'; name=[string]$f.q; acceptedAnswer=[ordered]@{ '@type'='Answer'; text=[string]$f.a } })
+        }
+        $faqHtml += '</section>'
+      }
 
       $drugLinks = ''
       foreach ($dslug in $cond.drugs) {
@@ -943,6 +958,7 @@ foreach ($lang in $langs) {
       $body = $body.Replace('{{H1}}', (Esc $cond.h1))
       $body = $body.Replace('{{INTRO}}', (Esc $cond.intro))
       $body = $body.Replace('{{SECTIONS}}', $sectionsHtml)
+      $body = $body.Replace('{{FAQ_HTML}}', $faqHtml)
       $body = $body.Replace('{{DRUG_LINKS}}', $drugLinks)
       $body = $body.Replace('{{NEWS_CARD}}', $newsCard)
       $body = $body.Replace('{{SOURCE_URL}}', (Esc $cond.sourceUrl))
@@ -952,7 +968,9 @@ foreach ($lang in $langs) {
       $body = $body.Replace('{{WA_HREF}}', (Esc $waGeneral))
       $body = $body.Replace('{{ENQUIRY_URL}}', (Esc ((PageUrl $lang '/contact/') + '#enquiry')))
 
-      $ld = [ordered]@{
+      $entityType = 'MedicalCondition'
+      if ($cond.PSObject.Properties['entityType'] -and $cond.entityType) { $entityType = [string]$cond.entityType }
+      $webPageLd = [ordered]@{
         '@context' = 'https://schema.org'
         '@type' = 'MedicalWebPage'
         name = $cond.h1
@@ -961,11 +979,16 @@ foreach ($lang in $langs) {
         inLanguage = $htmlLang[$lang]
         lastReviewed = $reviewDate
         publisher = [ordered]@{ '@id' = $siteUrl + '#organization' }
-        about = [ordered]@{ '@type' = 'MedicalCondition'; name = $cond.h1 }
+        about = [ordered]@{ '@type' = $entityType; name = $cond.h1 }
       }
       if ($lang -eq 'en' -and $cond.topics) {
         $kw = @($cond.topics | ForEach-Object { [string]$_ })
-        $ld['keywords'] = ($kw -join ', ')
+        $webPageLd['keywords'] = ($kw -join ', ')
+      }
+      $ld = $webPageLd
+      if ($faqLdItems.Count -gt 0) {
+        $faqPage = [ordered]@{ '@type' = 'FAQPage'; mainEntity = @($faqLdItems.ToArray()) }
+        $ld = [ordered]@{ '@context' = 'https://schema.org'; '@graph' = @($webPageLd, $faqPage) }
       }
       $ttl = $cond.title
       if ($lang -eq 'en') { $ttl = $cond.title + ' | ' + $siteName }
