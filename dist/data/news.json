@@ -473,8 +473,8 @@
         "date":  "2026-08-26",
         "category":  "Oncology",
         "summary":  "FDA США одобрила daraxonrasib при метастатическом раке поджелудочной железы.",
-        "sourceName":  "FDA",
-        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
     },
     {
         "title":  "FDA одобрила Orzeyful при нарколепсии 1 типа",
@@ -599,8 +599,8 @@
         "date":  "2026-04-01",
         "category":  "Metabolism",
         "summary":  "FDA США одобрила пероральный orforglipron — агонист рецептора GLP-1 — для долгосрочного контроля массы тела у взрослых с ожирением или избыточной массой тела и сопутствующими заболеваниями.",
-        "sourceName":  "FDA",
-        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
     },
     {
         "title":  "FDA одобрила Awiqli — базальный инсулин с еженедельным введением",
@@ -797,8 +797,8 @@
         "date":  "2025-08-06",
         "category":  "Oncology",
         "summary":  "FDA США одобрила dordaviprone при диффузной глиоме средней линии с мутацией H3 K27M после прогрессирования на предшествующей терапии.",
-        "sourceName":  "FDA",
-        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
     },
     {
         "title":  "FDA одобрила Anzupgo при хронической экземе кистей",
@@ -896,7 +896,7 @@
         "date":  "2025-01-17",
         "category":  "Oncology",
         "summary":  "FDA США одобрила datopotamab deruxtecan-dlnk при неоперабельном или метастатическом раке молочной железы с HR-положительным, HER2-отрицательным статусом после эндокринной терапии и химиотерапии.",
-        "sourceName":  "FDA",
+        "sourceName":  "US Food and Drug Administration",
         "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
     }
 ]

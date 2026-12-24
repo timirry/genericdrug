@@ -123,7 +123,9 @@
           {"q": "How is daraxonrasib taken?", "a": "Once daily by mouth at the same time each day, with or without food; tablets are swallowed whole."},
           {"q": "What is the standard dose?", "a": "300 mg once daily until disease progression or unacceptable toxicity."},
           {"q": "What is a RAS inhibitor?", "a": "It is a medicine that interferes with signalling by RAS proteins, which are involved in cell growth and are commonly altered in pancreatic adenocarcinoma."},
-          {"q": "What side effects should be reported urgently?", "a": "Severe or persistent abdominal pain, signs of gastrointestinal perforation, and new or worsening cough, shortness of breath or wheezing."}
+          {"q": "What side effects should be reported urgently?", "a": "Severe or persistent abdominal pain, signs of gastrointestinal perforation, and new or worsening cough, shortness of breath or wheezing."},
+          {"q": "When did the FDA approve daraxonrasib?", "a": "According to the US Food and Drug Administration (FDA), daraxonrasib was approved in August 2026 for adults with metastatic pancreatic adenocarcinoma after at least one prior systemic therapy or when multiagent systemic therapy is not appropriate. Approval and clinical appropriateness differ by country."},
+          {"q": "How does daraxonrasib work?", "a": "The US prescribing information describes daraxonrasib as an inhibitor of the RAS GTPase family. It binds to cyclophilin A to form a tri-complex with the active, GTP-bound state of RAS, blocking interactions with downstream signalling proteins and promoting GTP hydrolysis."}
         ]
       },
       {
@@ -264,7 +266,9 @@
           {"q": "How is dordaviprone taken?", "a": "Once weekly by mouth on an empty stomach, at least one hour before or three hours after food."},
           {"q": "What is the adult dose?", "a": "625 mg once weekly for patients weighing at least 52.5 kg, continuing until disease progression or unacceptable toxicity."},
           {"q": "Why is it called accelerated approval?", "a": "The FDA granted approval based on overall response rate and duration of response. Continued approval may depend on confirmation of benefit in a confirmatory trial."},
-          {"q": "Can dordaviprone be taken with other medicines?", "a": "Strong or moderate CYP3A4 inhibitors and inducers, and QT-prolonging products, should generally be avoided. Discuss all medicines with a healthcare provider."}
+          {"q": "Can dordaviprone be taken with other medicines?", "a": "Strong or moderate CYP3A4 inhibitors and inducers, and QT-prolonging products, should generally be avoided. Discuss all medicines with a healthcare provider."},
+          {"q": "When did the FDA approve dordaviprone and for whom?", "a": "According to the US Food and Drug Administration (FDA), dordaviprone received accelerated approval in August 2025 for adults and children one year of age and older with H3 K27M-mutant diffuse midline glioma after prior therapy. Approval and clinical appropriateness differ by country."},
+          {"q": "What warnings are listed in the prescribing information?", "a": "The US prescribing information lists warnings for hypersensitivity reactions, QTc interval prolongation and embryo-fetal toxicity. Severe hypersensitivity or anaphylaxis requires immediate interruption of treatment and medical care, and ECGs and electrolytes should be monitored."}
         ]
       },
       {
@@ -404,7 +408,9 @@
           {"q": "How is vorasidenib taken?", "a": "Once daily by mouth, swallowed whole with water, with or without food."},
           {"q": "What is the adult dose?", "a": "40 mg once daily until disease progression or unacceptable toxicity."},
           {"q": "Why are liver tests needed?", "a": "Vorasidenib can raise liver enzymes and, rarely, cause serious liver injury, so regular monitoring is required."},
-          {"q": "Can hormonal birth control be used?", "a": "Vorasidenib can make hormonal contraceptives less effective; nonhormonal methods are advised."}
+          {"q": "Can hormonal birth control be used?", "a": "Vorasidenib can make hormonal contraceptives less effective; nonhormonal methods are advised."},
+          {"q": "When did the FDA approve vorasidenib?", "a": "According to the US Food and Drug Administration (FDA), vorasidenib was approved in August 2024 for adults and children aged 12 and older with grade 2 astrocytoma or oligodendroglioma carrying a susceptible IDH1 or IDH2 mutation following surgery. Approval and clinical appropriateness differ by country."},
+          {"q": "How does vorasidenib work?", "a": "The US prescribing information describes vorasidenib as an inhibitor of IDH1 and IDH2 enzymes. In laboratory and clinical studies it reduced production of the oncometabolite 2-hydroxyglutarate (2-HG) and partially restored cellular differentiation."}
         ]
       },
       {

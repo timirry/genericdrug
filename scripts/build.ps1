@@ -354,6 +354,21 @@ function Seo-For([string]$slug) {
   if ($null -ne $p) { return $p.Value }
   return $null
 }
+
+function Answer-For($obj, [string]$lang) {
+  if ($null -eq $obj) { return '' }
+  if ($lang -ne 'en' -and $obj.PSObject.Properties['answer_i18n']) {
+    $p = $obj.answer_i18n.PSObject.Properties[$lang]
+    if ($null -ne $p -and $p.Value) { return [string]$p.Value }
+  }
+  if ($obj.PSObject.Properties['answer']) { return [string]$obj.answer }
+  return ''
+}
+
+function Section-Source([string]$lang, [string]$sourceName, [string]$sourceUrl) {
+  if (-not $sourceUrl) { return '' }
+  return '<p class="attribution">' + (Esc (T $lang 'news_source')) + ': <a href="' + (Esc $sourceUrl) + '" rel="noopener" target="_blank">' + (Esc $sourceName) + ' <span aria-hidden="true">&nearr;</span></a></p>'
+}
 $i18n = @{}
 foreach ($lang in $langs) {
   $i18n[$lang] = Read-Text (Join-Path $i18nDir ($lang + '.json')) | ConvertFrom-Json
@@ -639,6 +654,8 @@ foreach ($lang in $langs) {
       articleSection = $item.category
       isAccessibleForFree = $true
       about = $about
+      citation = [ordered]@{ '@type' = 'CreativeWork'; name = [string]$item.sourceName; url = [string]$item.sourceUrl }
+      isBasedOn = [string]$item.sourceUrl
       breadcrumb = [ordered]@{
         '@type' = 'BreadcrumbList'
         itemListElement = @(
@@ -766,7 +783,14 @@ foreach ($lang in $langs) {
           }
           $inner += '</ul>'
         } else {
-          foreach ($p in $mod.paragraphs) { $inner += '<p>' + (Esc $p) + '</p>' }
+          $pIdx = 0
+          foreach ($p in $mod.paragraphs) {
+            $inner += '<p>' + (Esc $p) + '</p>'
+            if ($pIdx -eq 0 -and $null -ne $seo -and $seo.sourceUrl) {
+              $inner += Section-Source $lang ([string]$seo.sourceName) ([string]$seo.sourceUrl)
+            }
+            $pIdx++
+          }
           if ($mod.PSObject.Properties['facts']) {
             $inner += '<dl class="fact-list">'
             foreach ($fact in $mod.facts) { $inner += '<div><dt>' + (Esc $fact.k) + '</dt><dd>' + (Esc $fact.v) + '</dd></div>' }
@@ -798,9 +822,8 @@ foreach ($lang in $langs) {
     $body = $body.Replace('{{DETAIL_BODY}}', $detailBodyHtml)
     $body = $body.Replace('{{SEO_CONTEXT}}', $seoContextHtml)
     $geoAnswerHtml = ''
-    if ($lang -eq 'en' -and $null -ne $seo -and $seo.answer) {
-      $geoAnswerHtml = '<p class="geo-answer">' + (Esc $seo.answer) + '</p>'
-    }
+    $ansText = Answer-For $seo $lang
+    if ($ansText) { $geoAnswerHtml = '<p class="geo-answer">' + (Esc $ansText) + '</p>' }
     $body = $body.Replace('{{GEO_ANSWER}}', $geoAnswerHtml)
     $body = $body.Replace('{{NAME}}', (Esc $drug.name))
     $body = $body.Replace('{{CATEGORY}}', (Esc $drug.category))
@@ -856,7 +879,10 @@ foreach ($lang in $langs) {
       }
     }
     if ($null -ne $seo -and $seo.sourceUrl) {
-      $ld['citation'] = [ordered]@{ '@type' = 'CreativeWork'; name = [string]$seo.sourceName; url = [string]$seo.sourceUrl }
+      $srcCite = [ordered]@{ '@type' = 'CreativeWork'; name = [string]$seo.sourceName; url = [string]$seo.sourceUrl }
+      $ld['citation'] = $srcCite
+      $ld['isBasedOn'] = [string]$seo.sourceUrl
+      $ld['mainEntity']['citation'] = $srcCite
     }
     $title = $drug.name + ' - generic medicine profile | ' + $siteName
     $description = $drug.name + ': ' + $drug.intro
@@ -875,6 +901,19 @@ foreach ($lang in $langs) {
         }
       }
     }
+    $seoFaqHtml = ''
+    if ($null -eq $detail -and $null -ne $seo -and $seo.PSObject.Properties['faqs'] -and $seo.faqs) {
+      $seoFaqItems = New-Object System.Collections.ArrayList
+      $seoFaqHtml = '<section class="prose-card"><h2>' + (Esc (T $lang 'faq_title')) + '</h2>'
+      foreach ($f in $seo.faqs) {
+        $seoFaqHtml += '<div class="faq-item"><h3>' + (Esc $f.q) + '</h3><p>' + (Esc $f.a) + '</p></div>'
+        [void]$seoFaqItems.Add([ordered]@{ '@type'='Question'; name=[string]$f.q; acceptedAnswer=[ordered]@{ '@type'='Answer'; text=[string]$f.a } })
+      }
+      $seoFaqHtml += '</section>'
+      $faqPage = [ordered]@{ '@type'='FAQPage'; mainEntity=$seoFaqItems.ToArray() }
+      $ld = [ordered]@{ '@context'='https://schema.org'; '@graph'=@($ld, $faqPage) }
+    }
+    $body = $body.Replace('{{SEO_FAQ}}', $seoFaqHtml)
     Write-Text (OutPath $lang ('drugs\' + $slug + '\index.html')) (Render-Page $lang $title $description $canonical $alt $body $ld 'page-drug' 'medicines')
     Add-Sitemap $canonical $drug.reviewed
   }
@@ -936,12 +975,14 @@ foreach ($lang in $langs) {
 
       $sectionsHtml = ''
       foreach ($sec in $cond.sections) {
-        $sectionsHtml += '<section class="prose-card"><h2>' + (Esc $sec.h) + '</h2><p>' + (Esc $sec.p) + '</p></section>'
+        $sectionsHtml += '<section class="prose-card"><h2>' + (Esc $sec.h) + '</h2><p>' + (Esc $sec.p) + '</p>'
+        $sectionsHtml += Section-Source $lang ([string]$cond.sourceName) ([string]$cond.sourceUrl)
+        $sectionsHtml += '</section>'
       }
       $faqHtml = ''
       $faqLdItems = New-Object System.Collections.ArrayList
       if ($cond.PSObject.Properties['faqs'] -and $cond.faqs) {
-        $faqHtml = '<section class="prose-card"><h2>Frequently asked questions</h2>'
+        $faqHtml = '<section class="prose-card"><h2>' + (Esc (T $lang 'faq_title')) + '</h2>'
         foreach ($f in $cond.faqs) {
           $faqHtml += '<div class="faq-item"><h3>' + (Esc $f.q) + '</h3><p>' + (Esc $f.a) + '</p></div>'
           [void]$faqLdItems.Add([ordered]@{ '@type'='Question'; name=[string]$f.q; acceptedAnswer=[ordered]@{ '@type'='Answer'; text=[string]$f.a } })
@@ -971,9 +1012,8 @@ foreach ($lang in $langs) {
       $body = $body.Replace('{{H1}}', (Esc $cond.h1))
       $body = $body.Replace('{{INTRO}}', (Esc $cond.intro))
       $geoAnswerHtml = ''
-      if ($lang -eq 'en' -and $cond.PSObject.Properties['answer'] -and $cond.answer) {
-        $geoAnswerHtml = '<p class="geo-answer">' + (Esc $cond.answer) + '</p>'
-      }
+      $condAnswer = Answer-For $cond $lang
+      if ($condAnswer) { $geoAnswerHtml = '<p class="geo-answer">' + (Esc $condAnswer) + '</p>' }
       $body = $body.Replace('{{GEO_ANSWER}}', $geoAnswerHtml)
       $body = $body.Replace('{{SECTIONS}}', $sectionsHtml)
       $body = $body.Replace('{{FAQ_HTML}}', $faqHtml)
@@ -981,6 +1021,7 @@ foreach ($lang in $langs) {
       $body = $body.Replace('{{NEWS_CARD}}', $newsCard)
       $body = $body.Replace('{{SOURCE_URL}}', (Esc $cond.sourceUrl))
       $body = $body.Replace('{{SOURCE_NAME}}', (Esc $cond.sourceName))
+      $body = $body.Replace('{{HOME_URL}}', (Esc (PageUrl $lang '/')))
       $body = $body.Replace('{{CONDITIONS_URL}}', (Esc $conditionsUrl))
       $body = $body.Replace('{{EMAIL_HREF}}', (Esc $emailHref))
       $body = $body.Replace('{{WA_HREF}}', (Esc $waGeneral))
@@ -998,6 +1039,8 @@ foreach ($lang in $langs) {
         lastReviewed = $reviewDate
         publisher = [ordered]@{ '@id' = $siteUrl + '#organization' }
         about = [ordered]@{ '@type' = $entityType; name = $cond.h1 }
+        citation = [ordered]@{ '@type' = 'CreativeWork'; name = [string]$cond.sourceName; url = [string]$cond.sourceUrl }
+        isBasedOn = [string]$cond.sourceUrl
       }
       if ($lang -eq 'en' -and $cond.topics) {
         $kw = @($cond.topics | ForEach-Object { [string]$_ })
