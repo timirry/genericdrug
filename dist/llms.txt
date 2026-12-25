@@ -20,14 +20,14 @@
 - [Nephrology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/nephrology/): European Medicines Agency (CHMP); reviewed 2026-12-11.
 - [Neurology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/neurology/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Cardiology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/cardiology/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Gynecology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/gynecology/): ; reviewed 2026-12-11.
+- [Gynecology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/gynecology/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Rare disease INN medicine profiles - public-source overview](https://genericdrug.world/conditions/rare-disease/): European Medicines Agency (CHMP); reviewed 2026-12-11.
-- [Urology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/urology/): ; reviewed 2026-12-11.
+- [Urology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/urology/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Hepatology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/hepatology/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Metabolism INN medicine profiles - public-source overview](https://genericdrug.world/conditions/metabolism/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Supportive care INN medicine profiles - public-source overview](https://genericdrug.world/conditions/supportive-care/): ; reviewed 2026-12-11.
+- [Supportive care INN medicine profiles - public-source overview](https://genericdrug.world/conditions/supportive-care/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Immunology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/immunology/): European Medicines Agency (CHMP); reviewed 2026-12-11.
-- [Gastroenterology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/gastroenterology/): ; reviewed 2026-12-11.
+- [Gastroenterology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/gastroenterology/): US Food and Drug Administration; reviewed 2026-12-11.
 
 ## Policies
 - [Editorial policy](https://genericdrug.world/editorial-policy/)

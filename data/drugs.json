@@ -8,6 +8,9 @@
     "intro": "A fixed-dose oral combination of an integrase strand transfer inhibitor and two nucleoside reverse transcriptase inhibitors used in HIV-1 treatment regimens.",
     "use": "The source manufacturer's public catalogue lists this combination as part of a complete regimen for adults and paediatric patients weighing at least 14 kg.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -19,6 +22,9 @@
     "intro": "An orally administered small-molecule glucagon-like peptide-1 receptor agonist described in public manufacturer materials for weight management.",
     "use": "The source catalogue describes orforglipron for use alongside reduced-calorie diet and increased physical activity in adults with obesity or overweight.",
     "source": "https://www.laoslucius.com/",
+    "tier": "A",
+    "sourceType": "regulatory document",
+    "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program",
     "reviewed": "2026-12-11"
   },
   {
@@ -30,6 +36,9 @@
     "intro": "An oral small-molecule Ras inhibitor described in the source catalogue as a development candidate for pancreatic cancer.",
     "use": "The manufacturer's public information includes daraxonrasib in its recently introduced oncology range; local approval status varies by jurisdiction.",
     "source": "https://www.laoslucius.com/",
+    "tier": "A",
+    "sourceType": "regulatory document",
+    "sourceUrl": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma",
     "reviewed": "2026-12-11"
   },
   {
@@ -41,6 +50,9 @@
     "intro": "An oral small-molecule dopamine receptor agonist and ClpP activator explored in brain tumour research.",
     "use": "The source catalogue includes dordaviprone in its recently added oncology range; regulatory status should be checked against the local label.",
     "source": "https://www.laoslucius.com/",
+    "tier": "A",
+    "sourceType": "regulatory document",
+    "sourceUrl": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma",
     "reviewed": "2026-12-11"
   },
   {
@@ -52,6 +64,9 @@
     "intro": "An oral, selective KRAS G12C inhibitor used in precision oncology.",
     "use": "The source manufacturer's catalogue lists sotorasib for certain non-small cell lung cancer and metastatic colorectal cancer settings where a KRAS G12C mutation is present.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -63,6 +78,9 @@
     "intro": "An oral tyrosine kinase inhibitor designed around EGFR exon 20 insertion alterations.",
     "use": "Public manufacturer information describes mobocertinib for non-small cell lung cancer associated with EGFR exon 20 insertion mutations.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -74,6 +92,9 @@
     "intro": "An oral MEK1/2 inhibitor used in the management of neurofibromatosis type 1.",
     "use": "The source catalogue lists selumetinib for adult and paediatric patients with neurofibromatosis type 1.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -85,6 +106,9 @@
     "intro": "An oral antiseizure medicine used as adjunctive therapy in Dravet syndrome.",
     "use": "The source manufacturer describes stiripentol for seizure episodes associated with Dravet syndrome in patients from six months of age who are also taking clobazam.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -96,6 +120,9 @@
     "intro": "A narrow-spectrum oral macrolide antibiotic active against Clostridioides difficile.",
     "use": "The source catalogue lists fidaxomicin for diarrhoea caused by Clostridioides difficile infection.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -107,6 +134,9 @@
     "intro": "An oral GABA transaminase inhibitor used as adjunctive treatment for refractory seizures.",
     "use": "Public manufacturer information describes vigabatrin for refractory complex partial seizures and for infantile spasms in the stated age groups.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -118,6 +148,9 @@
     "intro": "An oral TRK and ROS1 inhibitor used in tumours with specific gene alterations.",
     "use": "The source catalogue lists entrectinib for certain lung cancers and other solid tumours with the relevant gene alterations.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -129,6 +162,9 @@
     "intro": "An oral selective JAK1 inhibitor used in several inflammatory conditions.",
     "use": "The source manufacturer lists upadacitinib for active polyarticular juvenile idiopathic arthritis and psoriatic arthritis in the stated age groups.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -140,6 +176,9 @@
     "intro": "An oral pan-FGFR tyrosine kinase inhibitor used in urothelial cancer.",
     "use": "The source catalogue describes erdafitinib for adult patients with locally advanced or metastatic urothelial carcinoma.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -151,6 +190,9 @@
     "intro": "An oral PI3K-alpha inhibitor used in PIK3CA-altered breast cancer and related overgrowth spectrum.",
     "use": "Public manufacturer information lists alpelisib for certain advanced or metastatic breast cancers and for PIK3CA-related overgrowth spectrum.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -162,6 +204,9 @@
     "intro": "An oral ghrelin receptor agonist investigated for cancer cachexia.",
     "use": "The source catalogue lists anamorelin for adult patients with cancer cachexia associated with several solid tumours.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -173,6 +218,9 @@
     "intro": "An oral adrenolytic agent used in adrenocortical carcinoma.",
     "use": "The source manufacturer describes mitotane for unresectable, functional or non-functional adrenocortical carcinoma.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -184,6 +232,9 @@
     "intro": "An oral MET inhibitor used in non-small cell lung cancer with MET exon 14 skipping.",
     "use": "The source catalogue lists capmatinib for patients whose tumours carry MET exon 14 skipping mutations.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -195,6 +246,9 @@
     "intro": "An oral BCL-2 inhibitor used in certain blood cancers.",
     "use": "Public manufacturer information describes venetoclax for adult patients with chronic lymphocytic leukaemia or small lymphocytic lymphoma.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -206,6 +260,9 @@
     "intro": "An oral FGFR1-3 inhibitor used in cholangiocarcinoma with FGFR2 alterations.",
     "use": "The source catalogue lists pemigatinib for previously treated, unresectable locally advanced or metastatic disease with FGFR2 alterations.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -217,6 +274,9 @@
     "intro": "An oral highly selective RET inhibitor used in RET-altered tumours.",
     "use": "The source manufacturer lists selpercatinib for RET-positive advanced non-small cell lung cancer and thyroid cancer.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -228,6 +288,9 @@
     "intro": "An oral hypoxia-inducible factor-2 alpha inhibitor used in renal cell carcinoma and related syndromes.",
     "use": "Public manufacturer materials describe belzutifan for certain renal cell carcinoma settings and von Hippel-Lindau disease-associated tumours.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -239,6 +302,9 @@
     "intro": "An oral BRAF inhibitor used with a MEK inhibitor in BRAF-mutant cancers.",
     "use": "The source catalogue lists encorafenib for BRAF V600-mutant metastatic colorectal cancer and melanoma regimens.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -250,6 +316,9 @@
     "intro": "An oral menin inhibitor investigated in acute leukaemias with KMT2A rearrangements.",
     "use": "The source manufacturer includes revumenib in its recently added oncology range; local approval status varies by jurisdiction.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -261,6 +330,9 @@
     "intro": "An oral dual IDH1/2 inhibitor used in IDH-mutant glioma.",
     "use": "Public manufacturer information describes vorasidenib for IDH-mutant diffuse glioma in the settings listed by the source.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "A",
+    "sourceType": "regulatory document",
+    "sourceUrl": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation",
     "reviewed": "2026-12-11"
   },
   {
@@ -272,6 +344,9 @@
     "intro": "An oral EZH2 inhibitor used in epithelioid sarcoma and follicular lymphoma.",
     "use": "The source catalogue lists tazemetostat for EZH2-altered or relapsed disease settings as described by the manufacturer.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -283,6 +358,9 @@
     "intro": "An oral MEK1/2 inhibitor used in combination for BRAF-mutant melanoma.",
     "use": "The source manufacturer describes binimetinib as part of combination regimens for certain BRAF-mutant cancers.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -294,6 +372,9 @@
     "intro": "An oral JAK1/2 and ACVR1 inhibitor used in myelofibrosis.",
     "use": "Public manufacturer information lists momelotinib for myelofibrosis with anaemia in the settings described by the source.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -305,6 +386,9 @@
     "intro": "An oral selective oestrogen receptor degrader used in ER-positive breast cancer.",
     "use": "The source catalogue lists elacestrant for ER-positive, HER2-negative advanced breast cancer after prior endocrine therapy.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -316,6 +400,9 @@
     "intro": "An oral dual endothelin and angiotensin receptor antagonist used in proteinuric kidney disease.",
     "use": "The source manufacturer describes sparsentan for immunoglobulin A nephropathy and focal segmental glomerulosclerosis in the listed settings.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -327,6 +414,9 @@
     "intro": "An oral pan-AKT inhibitor used with endocrine therapy in HR-positive breast cancer.",
     "use": "Public manufacturer information lists capivasertib for certain HR-positive, HER2-negative breast cancers with PIK3CA, AKT1 or PTEN alterations.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -338,6 +428,9 @@
     "intro": "An oral JAK2/FLT3 inhibitor used in myelofibrosis with thrombocytopenia.",
     "use": "The source catalogue describes pacritinib for adult patients with myelofibrosis and low platelet counts.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -349,6 +442,9 @@
     "intro": "An oral factor B inhibitor of the complement alternative pathway.",
     "use": "The source manufacturer lists iptacopan for complement-mediated kidney diseases such as paroxysmal nocturnal haemoglobinuria and IgA nephropathy.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -360,6 +456,9 @@
     "intro": "An oral PARP inhibitor used in BRCA-altered breast cancer.",
     "use": "Public manufacturer information describes talazoparib for germline BRCA-mutated, HER2-negative advanced breast cancer.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -371,6 +470,9 @@
     "intro": "An oral covalent Bruton tyrosine kinase inhibitor used in B-cell malignancies.",
     "use": "The source catalogue lists ibrutinib for chronic lymphocytic leukaemia and other B-cell cancers in the settings described by the manufacturer.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -382,6 +484,9 @@
     "intro": "An oral sphingosine-1-phosphate receptor modulator used in ulcerative colitis.",
     "use": "The source manufacturer describes etrasimod for moderately to severely active ulcerative colitis in adults.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -393,6 +498,9 @@
     "intro": "An oral PI3K-alpha inhibitor used in PIK3CA-mutated breast cancer.",
     "use": "Public manufacturer information lists inavolisib for certain PIK3CA-mutated, HR-positive breast cancer settings.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -404,6 +512,9 @@
     "intro": "An oral transthyretin stabiliser used in transthyretin amyloid cardiomyopathy.",
     "use": "The source catalogue describes acoramidis for adults with transthyretin amyloid cardiomyopathy.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -415,6 +526,9 @@
     "intro": "A long-acting capsid inhibitor used in HIV-1 treatment.",
     "use": "The source manufacturer lists a lenacapavir injection in its antiretroviral range; formulation details should be checked against the local label.",
     "source": "https://lucius-pharmaceuticals.com/department/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -426,6 +540,9 @@
     "intro": "An analogue of C-type natriuretic peptide used in achondroplasia.",
     "use": "Public manufacturer information describes vosoritide for children with achondroplasia in the settings listed by the source.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -437,6 +554,9 @@
     "intro": "An oral multi-kinase inhibitor targeting VEGFR, MET and AXL pathways.",
     "use": "The source catalogue lists cabozantinib for renal cell carcinoma and hepatocellular carcinoma in the stated settings.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -448,6 +568,9 @@
     "intro": "An oral hypoxia-inducible factor prolyl hydroxylase inhibitor used for anaemia in chronic kidney disease.",
     "use": "The source manufacturer describes vadadustat for anaemia associated with chronic kidney disease in the settings listed by the source.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -459,6 +582,9 @@
     "intro": "An oral orexin receptor antagonist used for insomnia.",
     "use": "Public manufacturer information describes lemborexant for adult patients with insomnia in the stated doses.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -470,6 +596,9 @@
     "intro": "An oral gonadotropin-releasing hormone receptor antagonist used in endometriosis-associated pain.",
     "use": "The source catalogue lists elagolix for endometriosis-associated pain in premenopausal women.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -481,6 +610,9 @@
     "intro": "An oral ATP citrate lyase inhibitor used to lower LDL cholesterol.",
     "use": "The source manufacturer describes bempedoic acid for adults with elevated LDL cholesterol in the settings listed by the source.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -492,6 +624,9 @@
     "intro": "An oral cap-dependent endonuclease inhibitor used in influenza.",
     "use": "Public manufacturer information lists baloxavir marboxil for influenza A and B in the settings described by the source.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -503,6 +638,9 @@
     "intro": "An oral immunomodulatory agent used in multiple myeloma.",
     "use": "The source catalogue describes pomalidomide for relapsed or refractory multiple myeloma in the listed regimens.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -514,6 +652,9 @@
     "intro": "An oral JAK1/JAK2 inhibitor used in myeloproliferative neoplasms.",
     "use": "Public manufacturer information describes ruxolitinib for myelofibrosis and polycythaemia vera in the settings listed by the source.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -525,6 +666,9 @@
     "intro": "An oral cytomegalovirus terminase inhibitor used for prophylaxis in transplant recipients.",
     "use": "The source catalogue lists letermovir for cytomegalovirus prophylaxis in the transplant settings described by the manufacturer.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -536,6 +680,9 @@
     "intro": "An oral antimycobacterial agent used in multidrug-resistant tuberculosis regimens.",
     "use": "The source manufacturer describes pretomanid as part of combination therapy for extensively drug-resistant or treatment-intolerant tuberculosis.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -547,6 +694,9 @@
     "intro": "An oral selective PPAR-delta agonist investigated in primary biliary cholangitis.",
     "use": "Public manufacturer information lists seladelpar for primary biliary cholangitis in the settings described by the source.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -558,6 +708,9 @@
     "intro": "An oral tyrosine kinase inhibitor targeting RET, VEGFR and EGFR.",
     "use": "The source catalogue describes vandetanib for medullary thyroid carcinoma in the listed settings.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -569,6 +722,9 @@
     "intro": "An oral nucleotide reverse transcriptase inhibitor used in HIV and hepatitis B regimens.",
     "use": "The source manufacturer lists tenofovir disoproxil in its antiviral range; consult local labels for approved combinations.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -580,6 +736,9 @@
     "intro": "An oral multi-kinase inhibitor used in hepatocellular and renal cell carcinoma.",
     "use": "Public manufacturer information describes sorafenib for advanced hepatocellular carcinoma and renal cell carcinoma.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -591,6 +750,9 @@
     "intro": "An oral multi-kinase inhibitor used in metastatic colorectal cancer and gastrointestinal stromal tumours.",
     "use": "The source manufacturer describes regorafenib for previously treated metastatic colorectal cancer and gastrointestinal stromal tumours.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -602,6 +764,9 @@
     "intro": "An oral CDK4/6 inhibitor used with endocrine therapy in HR-positive breast cancer.",
     "use": "Public manufacturer information lists ribociclib for HR-positive, HER2-negative advanced or metastatic breast cancer.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -613,6 +778,9 @@
     "intro": "An oral beta-3 adrenergic agonist used for overactive bladder.",
     "use": "The source catalogue describes vibegron for overactive bladder symptoms in adults.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -624,6 +792,9 @@
     "intro": "An oral nonsteroidal androgen receptor inhibitor used in prostate cancer.",
     "use": "The source manufacturer lists apalutamide for non-metastatic castration-resistant and metastatic castration-sensitive prostate cancer.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -635,6 +806,9 @@
     "intro": "An oral Src/Abl tyrosine kinase inhibitor used in Philadelphia chromosome-positive leukaemias.",
     "use": "Public manufacturer information describes dasatinib for chronic myeloid leukaemia and acute lymphoblastic leukaemia in the stated settings.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -646,6 +820,9 @@
     "intro": "An oral mTOR inhibitor used in several tumours and in transplant medicine.",
     "use": "The source catalogue lists everolimus for certain neuroendocrine tumours, renal cell carcinoma and breast cancer settings.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   },
   {
@@ -657,6 +834,9 @@
     "intro": "An oral selective KIT and PDGFRA inhibitor used in gastrointestinal stromal tumours.",
     "use": "The source manufacturer describes avapritinib for PDGFRA exon 18-mutant gastrointestinal stromal tumours and advanced systemic mastocytosis.",
     "source": "https://www.laoslucius.com/",
+    "tier": "C",
+    "sourceType": "manufacturer catalogue",
+    "sourceUrl": "",
     "reviewed": "2026-12-11"
   }
 ]

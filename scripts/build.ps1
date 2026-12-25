@@ -523,6 +523,9 @@ foreach ($lang in $langs) {
       intro = (Drug-Text $lang $_ 'intro')
       use = (Drug-Text $lang $_ 'use')
       source = $_.source
+      tier = if ($_.PSObject.Properties['tier']) { [string]$_.tier } else { 'C' }
+      sourceType = if ($_.PSObject.Properties['sourceType']) { [string]$_.sourceType } else { 'manufacturer catalogue' }
+      sourceUrl = if ($_.PSObject.Properties['sourceUrl']) { [string]$_.sourceUrl } else { '' }
       reviewed = $_.reviewed
     }
     $t
@@ -603,17 +606,21 @@ foreach ($lang in $langs) {
     $tagHtml += '<span class="tag tag-plain">' + (Esc (Cat-Label $lang $item.category)) + '</span>'
 
     $mappedCategory = [string]$newsToDrugCategory[$item.category]
-    $areaDrugs = @()
-    if ($mappedCategory) { $areaDrugs = @($drugs | Where-Object { $_.category -eq $mappedCategory }) }
-    $areaSlugs = @($areaDrugs | ForEach-Object { $_.slug })
-    if ($areaDrugs.Count -lt 3) {
-      $fallback = @($drugs | Where-Object { $areaSlugs -notcontains $_.slug } | Select-Object -First (3 - $areaDrugs.Count))
-      $areaDrugs = @($areaDrugs) + @($fallback)
+    $exploreMode = ($matched.Count -eq 0)
+    $sideDrugs = @()
+    if ($exploreMode -and $mappedCategory) {
+      $sideDrugs = @($drugs | Where-Object { $_.category -eq $mappedCategory } | Select-Object -First 3)
+    } elseif (-not $exploreMode) {
+      $sideDrugs = @($matched | Select-Object -First 3)
     }
     $medicineLinks = ''
-    foreach ($drug in ($areaDrugs | Select-Object -First 3)) {
+    foreach ($drug in $sideDrugs) {
       $medicineLinks += '<li><a href="' + (Esc (DrugUrl $drug $lang)) + '">' + (Esc $drug.name) + '</a></li>'
     }
+    if (-not $medicineLinks) {
+      $medicineLinks = '<li><a href="' + (Esc (PageUrl $lang '/drugs/')) + '">' + (Esc (T $lang 'footer_medicine_index')) + '</a></li>'
+    }
+    $sideHeading = if ($exploreMode) { (T $lang 'news_explore_profiles') } else { (T $lang 'news_medicines') }
 
     $relatedNews = @($news | Where-Object { $_.category -eq $item.category -and $_.slug -ne $item.slug } | Select-Object -First 4)
     if ($relatedNews.Count -lt 4) {
@@ -637,6 +644,8 @@ foreach ($lang in $langs) {
     $body = $body.Replace('{{SOURCE_URL}}', (Esc $item.sourceUrl))
     $body = $body.Replace('{{NEWS_TAGS}}', $tagHtml)
     $body = $body.Replace('{{MEDICINE_LINKS}}', $medicineLinks)
+    $body = $body.Replace('{{T_news_medicines}}', (Esc $sideHeading))
+    $body = $body.Replace('{{T_news_side_eyebrow}}', (Esc $(if ($exploreMode) { (T $lang 'footer_explore') } else { (T $lang 'news_explore') })))
     $body = $body.Replace('{{RELATED_NEWS}}', $relatedNewsHtml)
     $body = $body.Replace('{{TRANSLATION_NOTICE}}', $notice)
     $body = $body.Replace('{{NEWS_INDEX_URL}}', (Esc (PageUrl $lang '/news/')))
@@ -644,6 +653,9 @@ foreach ($lang in $langs) {
     $about = @()
     foreach ($drug in $matched) {
       $about += [ordered]@{ '@type' = 'MedicalEntity'; name = $drug.name; description = $drug.intro; url = (DrugUrl $drug $lang) }
+    }
+    if ($about.Count -eq 0) {
+      $about += [ordered]@{ '@type' = 'MedicalEntity'; name = (Cat-Label $lang $item.category); url = (PageUrl $lang ('/categories/' + (Category-Slug $item.category) + '/')) }
     }
     $ldArticle = [ordered]@{
       '@context' = 'https://schema.org'
@@ -726,6 +738,23 @@ foreach ($lang in $langs) {
     $ld = [ordered]@{ '@context' = 'https://schema.org'; '@type' = 'CollectionPage'; name = $category; url = (PageUrl $lang $path); description = $desc }
     Write-Text (OutPath $lang ('categories\' + $slug + '\index.html')) (Render-Page $lang ($category + ' | ' + $siteName) $desc (PageUrl $lang $path) $alt $body $ld 'page-category' 'categories')
     Add-Sitemap (PageUrl $lang $path) $buildDate
+  }
+
+  function Source-Type-Label([string]$lang, $drug) {
+    $tier = if ($drug.PSObject.Properties['tier']) { [string]$drug.tier } else { 'C' }
+    if ($tier -eq 'A') { return (T $lang 'source_type_tier_a') }
+    if ($tier -eq 'B') { return (T $lang 'source_type_tier_b') }
+    return (T $lang 'source_type_tier_c')
+  }
+
+  function Drug-Quick-Answer($drug, $lang, $seo) {
+    if ($null -ne $seo) {
+      $sourced = Answer-For $seo $lang
+      if ($sourced) { return $sourced }
+    }
+    $tpl = (T $lang 'inn_quick_answer')
+    $strengthsText = (@($drug.strengths) | ForEach-Object { [string]$_ }) -join ', '
+    return $tpl.Replace('{name}', [string]$drug.name).Replace('{category}', [string]$drug.category).Replace('{form}', [string]$drug.form).Replace('{strengths}', $strengthsText)
   }
 
   # Medicine detail pages on per-drug hostnames
@@ -854,10 +883,32 @@ foreach ($lang in $langs) {
     $body = $body.Replace('{{DETAIL_BODY}}', $detailBodyHtml)
     $body = $body.Replace('{{SEO_CONTEXT}}', $seoContextHtml)
     $body = $body.Replace('{{CONDITION_LINKS}}', $conditionLinksHtml)
-    $geoAnswerHtml = ''
-    $ansText = Answer-For $seo $lang
-    if ($ansText) { $geoAnswerHtml = '<p class="geo-answer">' + (Esc $ansText) + '</p>' }
+    $ansText = Drug-Quick-Answer $drug $lang $seo
+    $geoAnswerHtml = '<div class="geo-answer"><p class="eyebrow">' + (Esc (T $lang 'quick_answer_heading')) + '</p><p>' + (Esc $ansText) + '</p><p class="body-notice">' + (Esc (T $lang 'footer_notice_text')) + '</p></div>'
     $body = $body.Replace('{{GEO_ANSWER}}', $geoAnswerHtml)
+
+    $sourceTypeText = Source-Type-Label $lang $drug
+    $drugTierAUrl = ''
+    if ($drug.PSObject.Properties['tier'] -and [string]$drug.tier -eq 'A' -and $drug.PSObject.Properties['sourceUrl'] -and $drug.sourceUrl) {
+      $drugTierAUrl = [string]$drug.sourceUrl
+    }
+    $sourceTypeCell = (Esc $sourceTypeText)
+    if ($drugTierAUrl) {
+      $sourceTypeCell = '<a href="' + (Esc $drugTierAUrl) + '" rel="noopener" target="_blank">' + (Esc $sourceTypeText) + ' <span aria-hidden="true">&nearr;</span></a>'
+    }
+    $strengthsPlain = (@($drug.strengths) | ForEach-Object { [string]$_ }) -join ', '
+    $keyRows = @(
+      @{ K = (T $lang 'active_ingredient'); V = (Esc ([string]$drug.name)) },
+      @{ K = (T $lang 'dosage_form'); V = (Esc ([string]$drug.form)) },
+      @{ K = (T $lang 'strengths'); V = (Esc $strengthsPlain) },
+      @{ K = (T $lang 'therapeutic_area'); V = (Esc ([string]$drug.category)) },
+      @{ K = (T $lang 'last_reviewed'); V = '<time datetime="' + (Esc ([string]$drug.reviewed)) + '">' + (Esc ([string]$drug.reviewed)) + '</time>' },
+      @{ K = (T $lang 'source_type'); V = $sourceTypeCell }
+    )
+    $keyTbody = ''
+    foreach ($row in $keyRows) { $keyTbody += '<tr><th scope="row">' + (Esc $row.K) + '</th><td>' + $row.V + '</td></tr>' }
+    $keyFactsHtml = '<section aria-labelledby="key-facts-title"><h2 id="key-facts-title">' + (Esc (T $lang 'key_facts_heading')) + '</h2><div class="table-wrap"><table><tbody>' + $keyTbody + '</tbody></table></div></section>'
+    $body = $body.Replace('{{KEY_FACTS}}', $keyFactsHtml)
     $body = $body.Replace('{{NAME}}', (Esc $drug.name))
     $body = $body.Replace('{{CATEGORY}}', (Esc $drug.category))
     $body = $body.Replace('{{FORM}}', (Esc $drug.form))
@@ -911,11 +962,25 @@ foreach ($lang in $langs) {
         )
       }
     }
-    if ($null -ne $seo -and $seo.sourceUrl) {
-      $srcCite = [ordered]@{ '@type' = 'CreativeWork'; name = [string]$seo.sourceName; url = [string]$seo.sourceUrl }
+    if ($drugTierAUrl -and $null -ne $seo -and $seo.sourceName) {
+      $srcCite = [ordered]@{ '@type' = 'CreativeWork'; name = [string]$seo.sourceName; url = $drugTierAUrl }
       $ld['citation'] = $srcCite
-      $ld['isBasedOn'] = [string]$seo.sourceUrl
+      $ld['isBasedOn'] = $drugTierAUrl
       $ld['mainEntity']['citation'] = $srcCite
+    }
+    $aboutCond = $null
+    if ($null -ne $seo -and $seo.PSObject.Properties['condition'] -and $seo.condition) {
+      $condMatch = @($conditions | Where-Object { $_.slug -eq [string]$seo.condition })
+      if ($condMatch.Count -gt 0) { $aboutCond = $condMatch[0] }
+    }
+    if ($null -ne $aboutCond) {
+      $ld['about'] = [ordered]@{ '@type' = 'MedicalCondition'; name = [string]$aboutCond.h1; url = (PageUrl $lang ('/conditions/' + [string]$aboutCond.slug + '/')) }
+    } else {
+      $aboutUrl = (PageUrl $lang ('/categories/' + $catSlug + '/'))
+      if (@($conditions | Where-Object { $_.slug -eq $catSlug }).Count -gt 0) {
+        $aboutUrl = (PageUrl $lang ('/conditions/' + $catSlug + '/'))
+      }
+      $ld['about'] = [ordered]@{ '@type' = 'MedicalEntity'; name = (Cat-Label $lang $drug.category); url = $aboutUrl }
     }
     $title = $drug.name + ' - generic medicine profile | ' + $siteName
     $description = $drug.name + ': ' + $drug.intro
@@ -928,8 +993,8 @@ foreach ($lang in $langs) {
         $ld['keywords'] = ($kw -join ', ')
         if ($seo.PSObject.Properties['condition'] -and $seo.condition) {
           $condMatch = @($conditions | Where-Object { $_.slug -eq [string]$seo.condition })
-          if ($condMatch.Count -gt 0) {
-            $ld['about'] = [ordered]@{ '@type' = 'MedicalCondition'; name = [string]$condMatch[0].h1 }
+          if ($condMatch.Count -gt 0 -and -not $ld.Contains('about')) {
+            $ld['about'] = [ordered]@{ '@type' = 'MedicalCondition'; name = [string]$condMatch[0].h1; url = (PageUrl $lang ('/conditions/' + [string]$condMatch[0].slug + '/')) }
           }
         }
       }
@@ -986,7 +1051,7 @@ foreach ($lang in $langs) {
   }
 
   # Condition / decision pages - GEO answer units covering all 13 therapeutic areas.
-  $tierADomain = '^https://(www\.fda\.gov|www\.ema\.europa\.eu|extranet\.who\.int|www\.who\.int|www\.nmpa\.gov\.cn|da\.jiangsu\.gov\.cn|ypjgj\.qinghai\.gov\.cn)'
+  $tierADomain = '^https://(www\.fda\.gov|www\.accessdata\.fda\.gov|www\.ema\.europa\.eu|extranet\.who\.int|www\.who\.int|www\.nmpa\.gov\.cn|da\.jiangsu\.gov\.cn|ypjgj\.qinghai\.gov\.cn)'
   if ($conditions.Count -gt 0) {
     $conditionsUrl = (BasePath $lang) + '/conditions/'
     $alt = Alts-For '/conditions/'
