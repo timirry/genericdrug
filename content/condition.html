@@ -1,7 +1,7 @@
 <section class="page-hero">
   <div class="shell">
     <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{HOME_URL}}">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><a href="{{CONDITIONS_URL}}">{{T_conditions_breadcrumb}}</a><span aria-hidden="true">/</span><span aria-current="page">{{H1}}</span></nav>
-    <p class="eyebrow">{{T_conditions_eyebrow}}</p>
+    <p class="eyebrow">{{T_legal_strip}}</p>
     <h1>{{H1}}</h1>
     <p class="page-lede">{{INTRO}}</p>
     {{GEO_ANSWER}}
@@ -13,12 +13,10 @@
     <article class="drug-main">
       {{TRANSLATION_NOTICE}}
       {{SECTIONS}}
-      {{FAQ_HTML}}
-      <section class="prose-card" aria-labelledby="source-title">
-        <h2 id="source-title">{{T_source_title}}</h2>
-        <p>{{T_source_text}} <a href="{{SOURCE_URL}}" rel="noopener" target="_blank">{{SOURCE_NAME}} <span aria-hidden="true">&nearr;</span></a>.</p>
-        <p class="attribution">{{T_conditions_disclaimer}}</p>
-      </section>
+      {{INN_TABLE}}
+      {{DECISION_BLOCK}}
+      {{SOURCE_BLOCK}}
+      {{NEWS_BLOCK}}
     </article>
     <aside class="drug-side">
       <div class="related-card">
@@ -26,7 +24,11 @@
         <h2>{{T_conditions_medicines}}</h2>
         <ul>{{DRUG_LINKS}}</ul>
       </div>
-      {{NEWS_CARD}}
+      <div class="related-card">
+        <p class="eyebrow">{{T_news_area}}</p>
+        <h2>{{T_conditions_title}}</h2>
+        <ul>{{SIBLING_LINKS}}</ul>
+      </div>
       <div class="contact-card">
         <p class="eyebrow">{{T_contact_eyebrow}}</p>
         <h2>{{T_contact_title}}</h2>

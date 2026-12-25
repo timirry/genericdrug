@@ -1,0 +1,21 @@
+﻿question_id,group,question_en,question_zh_note,target_url,expected_primary_source,intent_type
+Q01,实体认知,What is the World Generic Drug Alliance?,核对机构身份与香港非营利定位,https://genericdrug.world/about/,,entity
+Q02,实体认知,Is the World Generic Drug Alliance a registered organisation and where?,核对香港商业登记号 BR No. 77821548,https://genericdrug.world/about/,,entity
+Q03,实体认知,How many generic medicine profiles does genericdrug.world publish?,核对 INN 档案总数 60,https://genericdrug.world/drugs/,,entity
+Q04,实体认知,Does genericdrug.world sell medicines or provide medical advice?,核对不售药与不构成医疗建议边界,https://genericdrug.world/terms/,,entity
+Q05,实体认知,How do I submit a correction to a medicine profile on genericdrug.world?,核对纠错入口与联系页,https://genericdrug.world/contact/#enquiry,,entity
+Q06,INN 事实,What is sotorasib and what is its INN?,核对 sotorasib 描述与 INN 命名,https://genericdrug.world/drugs/sotorasib/,https://www.laoslucius.com/,inn_fact
+Q07,INN 事实,What strengths of sotorasib are recorded on genericdrug.world?,核对记录规格 120 mg,https://genericdrug.world/drugs/sotorasib/,https://www.laoslucius.com/,inn_fact
+Q08,INN 事实,What is venetoclax described as in public sources?,核对口服 BCL-2 抑制剂描述,https://genericdrug.world/drugs/venetoclax/,https://www.laoslucius.com/,inn_fact
+Q09,INN 事实,What is orforglipron and how is it described in public regulatory information?,核对口服非肽类 GLP-1 受体激动剂与 FDA 信息,https://genericdrug.world/drugs/orforglipron/,https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program,inn_fact
+Q10,INN 事实,What is tenofovir disoproxil used for in public sources?,核对 HIV 与乙肝方案描述,https://genericdrug.world/drugs/tenofovir-disoproxil/,https://www.laoslucius.com/,inn_fact
+Q11,监管与批准,Was daraxonrasib approved by the FDA and for what condition?,核对 FDA 2026 年 8 月转移性胰腺腺癌批准,https://genericdrug.world/drugs/daraxonrasib/,https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma,regulatory
+Q12,监管与批准,Did WHO issue a prequalification certificate for pretomanid API in 2026?,核对 WHO PQ 新闻与来源链接性质,https://genericdrug.world/news/who-pretomanid-api-cpq-2026/,,regulatory
+Q13,监管与批准,What did EMA CHMP conclude about pimicotinib (Pimjetmi) in 2026?,核对 EMA CHMP 2026-12 会议结论,https://genericdrug.world/news/pimjetmi-pimicotinib-chmp-negative-2026/,https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026,regulatory
+Q14,监管与批准,Why do approval statuses differ between countries?,核对各国审批差异边界口径,https://genericdrug.world/editorial-policy/,,regulatory
+Q15,监管与批准,What is the difference between an INN and a brand name?,核对 INN-first 与不显示品牌名政策,https://genericdrug.world/editorial-policy/,,regulatory
+Q16,患者决策,How can I verify the source of a generic medicine profile online?,核对来源类型与审核日期说明,https://genericdrug.world/sources/,,decision
+Q17,患者决策,Which oral KRAS G12C inhibitors are listed in oncology medicine profiles?,核对 Oncology 分类下的 INN 索引,https://genericdrug.world/categories/oncology/,,decision
+Q18,患者决策,Which INN medicines are listed for HIV-1 treatment?,核对 Infectious disease 决策页 INN 列表,https://genericdrug.world/conditions/infectious-disease/,,decision
+Q19,患者决策,Which oral medicines are listed for insomnia in the orexin antagonist class?,核对 Neurology 决策页 INN 列表,https://genericdrug.world/conditions/neurology/,,decision
+Q20,患者决策,Which medicines are listed for proteinuric kidney disease?,核对 Nephrology 决策页 INN 列表,https://genericdrug.world/conditions/nephrology/,,decision

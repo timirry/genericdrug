@@ -1,6 +1,8 @@
 [
   {
     "slug": "datopotamab-deruxtecan",
+    "area": "Oncology",
+    "pageKind": "inn-overview",
     "title": "Datopotamab deruxtecan FDA approval 2025 - breast cancer and NSCLC overview",
     "description": "Public regulatory overview of datopotamab deruxtecan (dato-dxd): FDA approvals in 2025 for hormone receptor-positive breast cancer and EGFR-mutated NSCLC, mechanism, warnings and sourced updates.",
     "h1": "Datopotamab deruxtecan: FDA approvals in 2025 and indications",
@@ -41,6 +43,8 @@
   },
   {
     "slug": "pancreatic-cancer",
+    "area": "Oncology",
+    "pageKind": "disease",
     "title": "Pancreatic cancer treatment - targeted therapy and public-source overview",
     "description": "An overview of metastatic pancreatic adenocarcinoma and the targeted therapies described in public regulatory sources, including RAS inhibitors. Attributed, non-promotional information.",
     "h1": "Pancreatic cancer treatment and targeted therapy",
@@ -79,6 +83,8 @@
   },
   {
     "slug": "diffuse-midline-glioma",
+    "area": "Oncology",
+    "pageKind": "disease",
     "title": "Diffuse midline glioma treatment - H3 K27M and public-source overview",
     "description": "An overview of H3 K27M-mutant diffuse midline glioma and the systemic therapies described in public regulatory sources. Attributed, non-promotional information.",
     "h1": "Diffuse midline glioma treatment and H3 K27M",
@@ -117,6 +123,8 @@
   },
   {
     "slug": "idh-mutant-glioma",
+    "area": "Oncology",
+    "pageKind": "disease",
     "title": "IDH-mutant glioma treatment - grade 2 glioma and public-source overview",
     "description": "An overview of IDH-mutant grade 2 astrocytoma and oligodendroglioma and the targeted therapies described in public regulatory sources. Attributed, non-promotional information.",
     "h1": "IDH-mutant glioma treatment and targeted therapy",
@@ -152,5 +160,322 @@
     "sourceName": "US Food and Drug Administration",
     "sourceUrl": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation",
     "topics": ["IDH mutant glioma treatment", "idh-mutant glioma", "grade 2 glioma treatment", "low grade glioma targeted therapy", "IDH1 IDH2 inhibitor", "astrocytoma treatment"]
-  }
+  },
+
+    {
+        "slug":  "infectious-disease",
+        "area":  "Infectious disease",
+        "pageKind":  "area-overview",
+        "entityType":  "MedicalCondition",
+        "title":  "Infectious disease INN medicine profiles - public-source overview",
+        "description":  "An index of INN medicine profiles recorded under Infectious disease, with dosage forms, recorded strengths, source types and matched regulatory news.",
+        "h1":  "Infectious disease: INN profiles and public-source overview",
+        "intro":  "This page indexes the INN medicine profiles recorded under Infectious disease on genericdrug.world, together with editorial review dates and matched public regulatory news.",
+        "sections":  [
+
+                     ],
+        "drugs":  [
+
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "infectious disease INN profiles",
+                       "antiviral INN list",
+                       "public-source medicine profiles"
+                   ]
+    },
+    {
+        "slug":  "nephrology",
+        "area":  "Nephrology",
+        "pageKind":  "area-overview",
+        "entityType":  "MedicalCondition",
+        "title":  "Nephrology INN medicine profiles - public-source overview",
+        "description":  "An index of INN medicine profiles recorded under Nephrology, with dosage forms, recorded strengths, source types and matched regulatory news.",
+        "h1":  "Nephrology: INN profiles and public-source overview",
+        "intro":  "This page indexes the INN medicine profiles recorded under Nephrology on genericdrug.world, together with editorial review dates and matched public regulatory news.",
+        "sections":  [
+
+                     ],
+        "drugs":  [
+
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "European Medicines Agency (CHMP)",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "nephrology INN profiles",
+                       "proteinuric kidney disease INN",
+                       "public-source medicine profiles"
+                   ]
+    },
+    {
+        "slug":  "neurology",
+        "area":  "Neurology",
+        "pageKind":  "area-overview",
+        "entityType":  "MedicalCondition",
+        "title":  "Neurology INN medicine profiles - public-source overview",
+        "description":  "An index of INN medicine profiles recorded under Neurology, with dosage forms, recorded strengths, source types and matched regulatory news.",
+        "h1":  "Neurology: INN profiles and public-source overview",
+        "intro":  "This page indexes the INN medicine profiles recorded under Neurology on genericdrug.world, together with editorial review dates and matched public regulatory news.",
+        "sections":  [
+
+                     ],
+        "drugs":  [
+
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "neurology INN profiles",
+                       "insomnia orexin antagonist INN",
+                       "public-source medicine profiles"
+                   ]
+    },
+    {
+        "slug":  "cardiology",
+        "area":  "Cardiology",
+        "pageKind":  "area-overview",
+        "entityType":  "MedicalCondition",
+        "title":  "Cardiology INN medicine profiles - public-source overview",
+        "description":  "An index of INN medicine profiles recorded under Cardiology, with dosage forms, recorded strengths, source types and matched regulatory news.",
+        "h1":  "Cardiology: INN profiles and public-source overview",
+        "intro":  "This page indexes the INN medicine profiles recorded under Cardiology on genericdrug.world, together with editorial review dates and matched public regulatory news.",
+        "sections":  [
+
+                     ],
+        "drugs":  [
+
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "cardiology INN profiles",
+                       "public-source medicine profiles"
+                   ]
+    },
+    {
+        "slug":  "gynecology",
+        "area":  "Gynecology",
+        "pageKind":  "area-overview",
+        "entityType":  "MedicalCondition",
+        "title":  "Gynecology INN medicine profiles - public-source overview",
+        "description":  "An index of INN medicine profiles recorded under Gynecology, with dosage forms, recorded strengths, source types and matched regulatory news.",
+        "h1":  "Gynecology: INN profiles and public-source overview",
+        "intro":  "This page indexes the INN medicine profiles recorded under Gynecology on genericdrug.world, together with editorial review dates and matched public regulatory news.",
+        "sections":  [
+
+                     ],
+        "drugs":  [
+
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "",
+        "sourceUrl":  "",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "gynecology INN profiles",
+                       "public-source medicine profiles"
+                   ]
+    },
+    {
+        "slug":  "rare-disease",
+        "area":  "Rare disease",
+        "pageKind":  "area-overview",
+        "entityType":  "MedicalCondition",
+        "title":  "Rare disease INN medicine profiles - public-source overview",
+        "description":  "An index of INN medicine profiles recorded under Rare disease, with dosage forms, recorded strengths, source types and matched regulatory news.",
+        "h1":  "Rare disease: INN profiles and public-source overview",
+        "intro":  "This page indexes the INN medicine profiles recorded under Rare disease on genericdrug.world, together with editorial review dates and matched public regulatory news.",
+        "sections":  [
+
+                     ],
+        "drugs":  [
+
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "European Medicines Agency (CHMP)",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/first-medicine-eu-fibrodysplasia-ossificans-progressiva",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "rare disease INN profiles",
+                       "public-source medicine profiles"
+                   ]
+    },
+    {
+        "slug":  "urology",
+        "area":  "Urology",
+        "pageKind":  "area-overview",
+        "entityType":  "MedicalCondition",
+        "title":  "Urology INN medicine profiles - public-source overview",
+        "description":  "An index of INN medicine profiles recorded under Urology, with dosage forms, recorded strengths, source types and matched regulatory news.",
+        "h1":  "Urology: INN profiles and public-source overview",
+        "intro":  "This page indexes the INN medicine profiles recorded under Urology on genericdrug.world, together with editorial review dates and matched public regulatory news.",
+        "sections":  [
+
+                     ],
+        "drugs":  [
+
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "",
+        "sourceUrl":  "",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "urology INN profiles",
+                       "public-source medicine profiles"
+                   ]
+    },
+    {
+        "slug":  "hepatology",
+        "area":  "Hepatology",
+        "pageKind":  "area-overview",
+        "entityType":  "MedicalCondition",
+        "title":  "Hepatology INN medicine profiles - public-source overview",
+        "description":  "An index of INN medicine profiles recorded under Hepatology, with dosage forms, recorded strengths, source types and matched regulatory news.",
+        "h1":  "Hepatology: INN profiles and public-source overview",
+        "intro":  "This page indexes the INN medicine profiles recorded under Hepatology on genericdrug.world, together with editorial review dates and matched public regulatory news.",
+        "sections":  [
+
+                     ],
+        "drugs":  [
+
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "hepatology INN profiles",
+                       "public-source medicine profiles"
+                   ]
+    },
+    {
+        "slug":  "metabolism",
+        "area":  "Metabolism",
+        "pageKind":  "area-overview",
+        "entityType":  "MedicalCondition",
+        "title":  "Metabolism INN medicine profiles - public-source overview",
+        "description":  "An index of INN medicine profiles recorded under Metabolism, with dosage forms, recorded strengths, source types and matched regulatory news.",
+        "h1":  "Metabolism: INN profiles and public-source overview",
+        "intro":  "This page indexes the INN medicine profiles recorded under Metabolism on genericdrug.world, together with editorial review dates and matched public regulatory news.",
+        "sections":  [
+
+                     ],
+        "drugs":  [
+
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "metabolism INN profiles",
+                       "oral GLP-1 INN",
+                       "public-source medicine profiles"
+                   ]
+    },
+    {
+        "slug":  "supportive-care",
+        "area":  "Supportive care",
+        "pageKind":  "area-overview",
+        "entityType":  "MedicalCondition",
+        "title":  "Supportive care INN medicine profiles - public-source overview",
+        "description":  "An index of INN medicine profiles recorded under Supportive care, with dosage forms, recorded strengths, source types and matched regulatory news.",
+        "h1":  "Supportive care: INN profiles and public-source overview",
+        "intro":  "This page indexes the INN medicine profiles recorded under Supportive care on genericdrug.world, together with editorial review dates and matched public regulatory news.",
+        "sections":  [
+
+                     ],
+        "drugs":  [
+
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "",
+        "sourceUrl":  "",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "supportive care INN profiles",
+                       "public-source medicine profiles"
+                   ]
+    },
+    {
+        "slug":  "immunology",
+        "area":  "Immunology",
+        "pageKind":  "area-overview",
+        "entityType":  "MedicalCondition",
+        "title":  "Immunology INN medicine profiles - public-source overview",
+        "description":  "An index of INN medicine profiles recorded under Immunology, with dosage forms, recorded strengths, source types and matched regulatory news.",
+        "h1":  "Immunology: INN profiles and public-source overview",
+        "intro":  "This page indexes the INN medicine profiles recorded under Immunology on genericdrug.world, together with editorial review dates and matched public regulatory news.",
+        "sections":  [
+
+                     ],
+        "drugs":  [
+
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "European Medicines Agency (CHMP)",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/ema-recommends-extending-gazyvaros-use-systemic-lupus-erythematosus",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "immunology INN profiles",
+                       "public-source medicine profiles"
+                   ]
+    },
+    {
+        "slug":  "gastroenterology",
+        "area":  "Gastroenterology",
+        "pageKind":  "area-overview",
+        "entityType":  "MedicalCondition",
+        "title":  "Gastroenterology INN medicine profiles - public-source overview",
+        "description":  "An index of INN medicine profiles recorded under Gastroenterology, with dosage forms, recorded strengths, source types and matched regulatory news.",
+        "h1":  "Gastroenterology: INN profiles and public-source overview",
+        "intro":  "This page indexes the INN medicine profiles recorded under Gastroenterology on genericdrug.world, together with editorial review dates and matched public regulatory news.",
+        "sections":  [
+
+                     ],
+        "drugs":  [
+
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "",
+        "sourceUrl":  "",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "gastroenterology INN profiles",
+                       "public-source medicine profiles"
+                   ]
+    }
 ]

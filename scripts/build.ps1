@@ -14,6 +14,7 @@ $email = 'timirry@foxmail.com'
 $whatsappHandle = 'timirry'
 $whatsappNumber = ''
 $reviewDate = '2026-12-11'
+$buildDate = (Get-Date -Format 'yyyy-MM-dd')
 $year = '2026'
 $langs = @('en', 'es', 'fr', 'zh', 'de', 'pt', 'it', 'ja', 'ar', 'ru')
 
@@ -545,7 +546,7 @@ foreach ($lang in $langs) {
   }
   $homeBody = $homeTemplate.Replace('{{CATEGORY_CARDS}}', $categoryCards).Replace('{{FEATURED}}', $featuredHtml)
   Write-Text (OutPath $lang 'index.html') (Render-Page $lang ('Generic medicines information worldwide | ' + $siteName) (T $lang 'hero_lede') (PageUrl $lang '/') $alt $homeBody $homeLd 'page-home' 'home')
-  Add-Sitemap (PageUrl $lang '/') $reviewDate
+  Add-Sitemap (PageUrl $lang '/') $buildDate
 
   # Medicine index
   $alt = Alts-For '/drugs/'
@@ -557,7 +558,7 @@ foreach ($lang in $langs) {
   foreach ($drug in $drugs) { $allCards += Drug-Card $drug $lang }
   $indexBody = $indexTemplate.Replace('{{CHIPS}}', $chips).Replace('{{COUNT}}', [string]$drugs.Count).Replace('{{CARDS}}', $allCards)
   Write-Text (OutPath $lang 'drugs\index.html') (Render-Page $lang ((T $lang 'idx_title') + ' | ' + $siteName) (T $lang 'idx_lede') (PageUrl $lang '/drugs/') $alt $indexBody $null 'page-index' 'medicines')
-  Add-Sitemap (PageUrl $lang '/drugs/') $reviewDate
+  Add-Sitemap (PageUrl $lang '/drugs/') $buildDate
 
   # News index
   $alt = Alts-For '/news/'
@@ -581,7 +582,7 @@ foreach ($lang in $langs) {
   $newsIndexBody = $newsIndexTemplate.Replace('{{NEWS_CHIPS}}', $newsChips).Replace('{{NEWS_CARDS}}', $newsCards).Replace('__COUNT__', [string]$news.Count)
   $newsIndexLd = [ordered]@{ '@context' = 'https://schema.org'; '@type' = 'CollectionPage'; name = (T $lang 'news_title'); url = (PageUrl $lang '/news/'); description = (T $lang 'news_lede'); publisher = [ordered]@{ '@id' = $siteUrl + '#organization' } }
   Write-Text (OutPath $lang 'news\index.html') (Render-Page $lang ((T $lang 'news_title') + ' | ' + $siteName) (T $lang 'news_lede') (PageUrl $lang '/news/') $alt $newsIndexBody $newsIndexLd 'page-news-index' 'news')
-  Add-Sitemap (PageUrl $lang '/news/') $reviewDate
+  Add-Sitemap (PageUrl $lang '/news/') $buildDate
 
   # News detail pages
   foreach ($item in $news) {
@@ -675,7 +676,7 @@ foreach ($lang in $langs) {
     $title = $item.title
     if ($item.title.Length -le 45) { $title = $item.title + ' | ' + $siteName }
     Write-Text (OutPath $lang ('news\' + $item.slug + '\index.html')) (Render-Page $lang $title $item.summary $canonical $alt $body $ldArticle 'page-news-detail' 'news' 'article' $articleImageUrl $extraMeta)
-    Add-Sitemap $canonical $item.date
+    Add-Sitemap $canonical $buildDate
   }
 
   # Categories overview
@@ -693,7 +694,7 @@ foreach ($lang in $langs) {
 '@
   $overviewBody = $overviewBody.Replace('{{CARDS}}', $overviewCards)
   Write-Text (OutPath $lang 'categories\index.html') (Render-Page $lang ((T $lang 'cov_title') + ' | ' + $siteName) (T $lang 'cov_lede') (PageUrl $lang '/categories/') $alt $overviewBody $null 'page-categories' 'categories')
-  Add-Sitemap (PageUrl $lang '/categories/') $reviewDate
+  Add-Sitemap (PageUrl $lang '/categories/') $buildDate
 
   # Category pages
   foreach ($category in $categories) {
@@ -705,13 +706,21 @@ foreach ($lang in $langs) {
     foreach ($item in $items) { $cards += Drug-Card $item $lang }
     $desc = $categoryDesc[$category]
     if (-not $desc) { $desc = 'Public-source medicine profiles.' }
+    $condLinks = ''
+    foreach ($citem in @($conditions | Where-Object { $_.PSObject.Properties['area'] -and $_.area -eq $category })) {
+      $condLinks += '<li><a href="' + (Esc (PageUrl $lang ('/conditions/' + $citem.slug + '/'))) + '">' + (Esc $citem.h1) + ' <span aria-hidden="true">&rarr;</span></a></li>'
+    }
+    $condBlock = ''
+    if ($condLinks) {
+      $condBlock = '<section class="prose-card"><h2>' + (Esc (T $lang 'conditions_title')) + '</h2><ul>' + $condLinks + '</ul></section>'
+    }
     $body = @'
-<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><a href="{{BASE}}/categories/">{{T_breadcrumb_categories}}</a><span aria-hidden="true">/</span><span aria-current="page">__CAT__</span></nav><p class="eyebrow">{{T_cat_breadcrumb}}</p><h1>__CAT__</h1><p class="page-lede">__DESC__</p></div></section><section class="section section-compact"><div class="shell"><p class="result-count">__COUNT__ __T_COUNT__</p><div class="card-grid">__CARDS__</div><p class="scope-note">{{T_cat_scope}}</p></div></section>
+<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><a href="{{BASE}}/categories/">{{T_breadcrumb_categories}}</a><span aria-hidden="true">/</span><span aria-current="page">__CAT__</span></nav><p class="eyebrow">{{T_cat_breadcrumb}}</p><h1>__CAT__</h1><p class="page-lede">__DESC__</p></div></section><section class="section section-compact"><div class="shell"><p class="result-count">__COUNT__ __T_COUNT__</p><div class="card-grid">__CARDS__</div>__COND_BLOCK__<p class="scope-note">{{T_cat_scope}}</p></div></section>
 '@
-    $body = $body.Replace('__CAT__', (Esc (Cat-Label $lang $category))).Replace('__DESC__', (Esc $desc)).Replace('__COUNT__', [string]$items.Count).Replace('__T_COUNT__', (Esc (T $lang 'cat_count'))).Replace('__CARDS__', $cards)
+    $body = $body.Replace('__CAT__', (Esc (Cat-Label $lang $category))).Replace('__DESC__', (Esc $desc)).Replace('__COUNT__', [string]$items.Count).Replace('__T_COUNT__', (Esc (T $lang 'cat_count'))).Replace('__CARDS__', $cards).Replace('__COND_BLOCK__', $condBlock)
     $ld = [ordered]@{ '@context' = 'https://schema.org'; '@type' = 'CollectionPage'; name = $category; url = (PageUrl $lang $path); description = $desc }
     Write-Text (OutPath $lang ('categories\' + $slug + '\index.html')) (Render-Page $lang ($category + ' | ' + $siteName) $desc (PageUrl $lang $path) $alt $body $ld 'page-category' 'categories')
-    Add-Sitemap (PageUrl $lang $path) $reviewDate
+    Add-Sitemap (PageUrl $lang $path) $buildDate
   }
 
   # Medicine detail pages on per-drug hostnames
@@ -754,6 +763,24 @@ foreach ($lang in $langs) {
         }
       }
       $seoContextHtml = '<section class="prose-card" aria-labelledby="context-title"><h2 id="context-title">' + (Esc (T $lang 'context_title')) + '</h2><p>' + (Esc $seo.context) + '</p><p class="attribution">' + (Esc (T $lang 'context_attribution')) + ' ' + $src + '.</p>' + $condLink + '</section>'
+    }
+
+    # Bidirectional links: INN profile -> therapeutic-area / disease decision pages.
+    $conditionLinksHtml = ''
+    $linkedCondSlugs = @()
+    $areaCondSlug = Category-Slug $drug.category
+    if (@($conditions | Where-Object { $_.slug -eq $areaCondSlug }).Count -gt 0) { $linkedCondSlugs += $areaCondSlug }
+    if ($null -ne $seo -and $seo.PSObject.Properties['condition'] -and $seo.condition) {
+      $dslug = [string]$seo.condition
+      if ($linkedCondSlugs -notcontains $dslug -and @($conditions | Where-Object { $_.slug -eq $dslug }).Count -gt 0) { $linkedCondSlugs += $dslug }
+    }
+    if ($linkedCondSlugs.Count -gt 0) {
+      $clHtml = ''
+      foreach ($cslug in $linkedCondSlugs) {
+        $cm = @($conditions | Where-Object { $_.slug -eq $cslug })[0]
+        $clHtml += '<li><a href="' + (Esc (PageUrl $lang ('/conditions/' + $cslug + '/'))) + '">' + (Esc $cm.h1) + '</a></li>'
+      }
+      $conditionLinksHtml = '<section class="prose-card"><h2>' + (Esc (T $lang 'conditions_title')) + '</h2><ul>' + $clHtml + '</ul></section>'
     }
 
     # Deep-dive detail modules (11 sections) for selected medicines, from public regulatory labels.
@@ -821,6 +848,7 @@ foreach ($lang in $langs) {
     $body = $body.Replace('{{DETAIL_TOC}}', $detailTocHtml)
     $body = $body.Replace('{{DETAIL_BODY}}', $detailBodyHtml)
     $body = $body.Replace('{{SEO_CONTEXT}}', $seoContextHtml)
+    $body = $body.Replace('{{CONDITION_LINKS}}', $conditionLinksHtml)
     $geoAnswerHtml = ''
     $ansText = Answer-For $seo $lang
     if ($ansText) { $geoAnswerHtml = '<p class="geo-answer">' + (Esc $ansText) + '</p>' }
@@ -915,7 +943,7 @@ foreach ($lang in $langs) {
     }
     $body = $body.Replace('{{SEO_FAQ}}', $seoFaqHtml)
     Write-Text (OutPath $lang ('drugs\' + $slug + '\index.html')) (Render-Page $lang $title $description $canonical $alt $body $ld 'page-drug' 'medicines')
-    Add-Sitemap $canonical $drug.reviewed
+    Add-Sitemap $canonical $buildDate
   }
 
   # Static pages
@@ -949,83 +977,151 @@ foreach ($lang in $langs) {
     $desc = T $lang 'footer_intro'
     $alt = Alts-For $page.Path
     Write-Text (OutPath $lang ($key + '\index.html')) (Render-Page $lang $title $desc (PageUrl $lang $page.Path) $alt $pageBody $null 'page-static' $page.Active)
-    Add-Sitemap (PageUrl $lang $page.Path) $reviewDate
+    Add-Sitemap (PageUrl $lang $page.Path) $buildDate
   }
 
-  # Condition (disease) pages - disease-focused SEO hubs with internal links to medicines/news.
+  # Condition / decision pages - GEO answer units covering all 13 therapeutic areas.
+  $tierADomain = '^https://(www\.fda\.gov|www\.ema\.europa\.eu|extranet\.who\.int|www\.who\.int|www\.nmpa\.gov\.cn|da\.jiangsu\.gov\.cn|ypjgj\.qinghai\.gov\.cn)'
   if ($conditions.Count -gt 0) {
     $conditionsUrl = (BasePath $lang) + '/conditions/'
     $alt = Alts-For '/conditions/'
-    $idxCards = ''
-    foreach ($cond in $conditions) {
-      $cu = PageUrl $lang ('/conditions/' + $cond.slug + '/')
-      $idxCards += '<article class="audience-card"><h3><a href="' + (Esc $cu) + '">' + (Esc $cond.h1) + ' <span aria-hidden="true">&rarr;</span></a></h3><p>' + (Esc $cond.intro) + '</p></article>'
+    $idxGroups = ''
+    foreach ($area in $categories) {
+      $areaDrugsAll = @($drugs | Where-Object { $_.category -eq $area })
+      $areaConditions = @($conditions | Where-Object { $_.PSObject.Properties['area'] -and $_.area -eq $area })
+      $areaSlugEn = Category-Slug $area
+      $areaUrl = PageUrl $lang ('/categories/' + $areaSlugEn + '/')
+      $cards = ''
+      foreach ($cond in $areaConditions) {
+        $cu = PageUrl $lang ('/conditions/' + $cond.slug + '/')
+        $rev = if ($cond.PSObject.Properties['reviewed'] -and $cond.reviewed) { [string]$cond.reviewed } else { $reviewDate }
+        $cards += '<li><a href="' + (Esc $cu) + '">' + (Esc $cond.h1) + '</a> <span class="detail-sub"><time datetime="' + (Esc $rev) + '">' + (Esc $rev) + '</time></span></li>'
+      }
+      $idxGroups += '<section class="prose-card"><h2><a href="' + (Esc $areaUrl) + '">' + (Esc (Cat-Label $lang $area)) + ' <span aria-hidden="true">&rarr;</span></a> <span class="tag">' + $areaDrugsAll.Count + ' INN</span></h2><ul>' + $cards + '</ul></section>'
     }
     $idxBody = @'
-<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><span aria-current="page">{{T_conditions_breadcrumb}}</span></nav><p class="eyebrow">{{T_conditions_eyebrow}}</p><h1>{{T_conditions_title}}</h1><p class="page-lede">{{T_conditions_lede}}</p></div></section><section class="section section-compact"><div class="shell"><div class="audience-grid">{{CARDS}}</div></div></section>
+<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><span aria-current="page">{{T_conditions_breadcrumb}}</span></nav><p class="eyebrow">{{T_legal_strip}}</p><h1>{{T_conditions_title}}</h1><p class="page-lede">{{T_conditions_lede}}</p></div></section><section class="section section-compact"><div class="shell">{{GROUPS}}</div></section>
 '@
-    $idxBody = $idxBody.Replace('{{CARDS}}', $idxCards)
+    $idxBody = $idxBody.Replace('{{GROUPS}}', $idxGroups)
     Write-Text (OutPath $lang 'conditions\index.html') (Render-Page $lang ((T $lang 'conditions_title') + ' | ' + $siteName) (T $lang 'conditions_lede') (PageUrl $lang '/conditions/') $alt $idxBody $null 'page-static' 'conditions')
-    Add-Sitemap (PageUrl $lang '/conditions/') $reviewDate
+    Add-Sitemap (PageUrl $lang '/conditions/') $buildDate
 
     foreach ($cond in $conditions) {
       $path = '/conditions/' + $cond.slug + '/'
       $canonical = PageUrl $lang $path
       $alt = Alts-For $path
+      $area = if ($cond.PSObject.Properties['area'] -and $cond.area) { [string]$cond.area } else { 'Oncology' }
+      $pageKind = if ($cond.PSObject.Properties['pageKind'] -and $cond.pageKind) { [string]$cond.pageKind } else { 'disease' }
+      $condReviewed = if ($cond.PSObject.Properties['reviewed'] -and $cond.reviewed) { [string]$cond.reviewed } else { $reviewDate }
+      $condSourceUrl = if ($cond.PSObject.Properties['sourceUrl'] -and $cond.sourceUrl) { [string]$cond.sourceUrl } else { '' }
+      $condSourceName = if ($cond.PSObject.Properties['sourceName'] -and $cond.sourceName) { [string]$cond.sourceName } else { '' }
+      $tierAUrl = if ($condSourceUrl -match $tierADomain) { $condSourceUrl } else { '' }
+      $contactUrl = (PageUrl $lang '/contact/') + '#enquiry'
+      $sourcesUrl = PageUrl $lang '/sources/'
+
+      # INN list generated from data/drugs.json (information index only).
+      if ($pageKind -eq 'area-overview') {
+        $condDrugs = @($drugs | Where-Object { $_.category -eq $area })
+      } else {
+        $condDrugs = @()
+        foreach ($dslug in @($cond.drugs)) {
+          $dmatch = @($drugs | Where-Object { $_.slug -eq $dslug })
+          if ($dmatch.Count -gt 0) { $condDrugs += $dmatch[0] }
+        }
+      }
+
+      # Related regulatory news matched by area or explicit slug list.
+      if ($pageKind -eq 'area-overview') {
+        $condNews = @($news | Where-Object { $newsToDrugCategory[$_.category] -eq $area } | Select-Object -First 8)
+      } else {
+        $condNews = @()
+        foreach ($nslug in @($cond.news)) {
+          $nmatch = @($news | Where-Object { $_.slug -eq $nslug })
+          if ($nmatch.Count -gt 0) { $condNews += $nmatch[0] }
+        }
+      }
 
       $sectionsHtml = ''
-      foreach ($sec in $cond.sections) {
-        $sectionsHtml += '<section class="prose-card"><h2>' + (Esc $sec.h) + '</h2><p>' + (Esc $sec.p) + '</p>'
-        $sectionsHtml += Section-Source $lang ([string]$cond.sourceName) ([string]$cond.sourceUrl)
-        $sectionsHtml += '</section>'
-      }
-      $faqHtml = ''
-      $faqLdItems = New-Object System.Collections.ArrayList
-      if ($cond.PSObject.Properties['faqs'] -and $cond.faqs) {
-        $faqHtml = '<section class="prose-card"><h2>' + (Esc (T $lang 'faq_title')) + '</h2>'
-        foreach ($f in $cond.faqs) {
-          $faqHtml += '<div class="faq-item"><h3>' + (Esc $f.q) + '</h3><p>' + (Esc $f.a) + '</p></div>'
-          [void]$faqLdItems.Add([ordered]@{ '@type'='Question'; name=[string]$f.q; acceptedAnswer=[ordered]@{ '@type'='Answer'; text=[string]$f.a } })
+      if ($pageKind -ne 'area-overview') {
+        foreach ($sec in $cond.sections) {
+          $sectionsHtml += '<section class="prose-card"><h2>' + (Esc $sec.h) + '</h2><p>' + (Esc $sec.p) + '</p>'
+          if ($tierAUrl) { $sectionsHtml += Section-Source $lang $condSourceName $tierAUrl }
+          $sectionsHtml += '</section>'
         }
-        $faqHtml += '</section>'
       }
 
-      $drugLinks = ''
-      foreach ($dslug in $cond.drugs) {
-        $dmatch = @($drugs | Where-Object { $_.slug -eq $dslug })
-        if ($dmatch.Count -gt 0) { $drugLinks += '<li><a href="' + (Esc (DrugUrl $dmatch[0] $lang)) + '">' + (Esc $dmatch[0].name) + '</a></li>' }
+      $innRows = ''
+      foreach ($d in $condDrugs) {
+        $innRows += '<tr><td>' + (Esc $d.name) + '</td><td>' + (Esc $d.form) + '</td><td>' + (Esc ($d.strengths -join ', ')) + '</td><td><a href="' + (Esc (DrugUrl $d $lang)) + '">' + (Esc (T $lang 'news_profile')) + ' <span aria-hidden="true">&rarr;</span></a></td></tr>'
       }
+      $innTableHtml = '<section class="prose-card"><h2>' + (Esc (T $lang 'cond_inn_index_title')) + '</h2><div class="table-wrap"><table><thead><tr><th>' + (Esc (T $lang 'active_ingredient')) + '</th><th>' + (Esc (T $lang 'dosage_form')) + '</th><th>' + (Esc (T $lang 'strengths')) + '</th><th>' + (Esc (T $lang 'cond_inn_col_link')) + '</th></tr></thead><tbody>' + $innRows + '</tbody></table></div></section>'
+
+      $decisionPairs = @(
+        @('cond_decision_q1', 'cond_decision_a1'),
+        @('cond_decision_q2', 'cond_decision_a2'),
+        @('cond_decision_q3', 'cond_decision_a3'),
+        @('cond_decision_q4', 'cond_decision_a4')
+      )
+      $decisionHtml = '<section class="prose-card"><h2>' + (Esc (T $lang 'cond_decision_title')) + '</h2>'
+      $dIdx = 0
+      foreach ($pair in $decisionPairs) {
+        $evidenceLink = if ($dIdx -eq 2 -and $tierAUrl) { $tierAUrl } else { $sourcesUrl }
+        $evidenceName = if ($dIdx -eq 2 -and $tierAUrl) { $condSourceName } else { (T $lang 'source_link') }
+        $decisionHtml += '<div class="decision-item"><h3>' + (Esc (T $lang $pair[0])) + '</h3><p>' + (Esc (T $lang $pair[1])) + '</p>'
+        $decisionHtml += '<p class="attribution">' + (Esc (T $lang 'cond_evidence')) + ': <a href="' + (Esc $evidenceLink) + '" rel="noopener" target="_blank">' + (Esc $evidenceName) + ' <span aria-hidden="true">&nearr;</span></a></p></div>'
+        $dIdx++
+      }
+      $decisionHtml += '</section>'
+
+      if ($tierAUrl) {
+        $sourceHtml = '<section class="prose-card" aria-labelledby="source-title"><h2 id="source-title">' + (Esc (T $lang 'source_title')) + '</h2>'
+        $sourceHtml += '<p>' + (Esc (T $lang 'source_text')) + ' <a href="' + (Esc $tierAUrl) + '" rel="noopener" target="_blank">' + (Esc $condSourceName) + ' <span aria-hidden="true">&nearr;</span></a>.</p>'
+      } else {
+        $sourceHtml = '<section class="prose-card" aria-labelledby="source-title"><h2 id="source-title">' + (Esc (T $lang 'source_title')) + '</h2>'
+        $sourceHtml += '<p>' + (Esc (T $lang 'cond_source_file')) + '. ' + (Esc (T $lang 'source_text')) + '</p>'
+      }
+      $sourceHtml += '<p class="attribution">' + (Esc (T $lang 'source_review')) + ' <time datetime="' + (Esc $condReviewed) + '">' + (Esc $condReviewed) + '</time>. ' + (Esc (T $lang 'corrections')) + ' <a href="' + (Esc $contactUrl) + '">' + (Esc (T $lang 'nav_contact')) + '</a>.</p></section>'
+
       $newsHtml = ''
-      foreach ($nslug in $cond.news) {
-        $nmatch = @($news | Where-Object { $_.slug -eq $nslug })
-        if ($nmatch.Count -gt 0) { $newsHtml += '<li><time datetime="' + (Esc $nmatch[0].date) + '">' + (Esc $nmatch[0].date) + '</time><a href="' + (Esc (PageUrl $lang ('/news/' + $nslug + '/'))) + '">' + (Esc $nmatch[0].title) + '</a></li>' }
+      foreach ($nitem in $condNews) {
+        $newsHtml += '<li><time datetime="' + (Esc $nitem.date) + '">' + (Esc $nitem.date) + '</time><a href="' + (Esc (PageUrl $lang ('/news/' + $nitem.slug + '/'))) + '">' + (Esc (News-Text $lang $nitem 'title')) + '</a></li>'
       }
-      $newsCard = ''
-      if ($newsHtml) { $newsCard = '<div class="related-card"><p class="eyebrow">' + (Esc (T $lang 'news_eyebrow')) + '</p><h2>' + (Esc (T $lang 'news_related')) + '</h2><ul>' + $newsHtml + '</ul></div>' }
+      $newsBlockHtml = ''
+      if ($newsHtml) { $newsBlockHtml = '<section class="prose-card"><h2>' + (Esc (T $lang 'news_related')) + '</h2><ul>' + $newsHtml + '</ul></section>' }
+
+      $drugLinks = ''
+      foreach ($d in ($condDrugs | Select-Object -First 8)) {
+        $drugLinks += '<li><a href="' + (Esc (DrugUrl $d $lang)) + '">' + (Esc $d.name) + '</a></li>'
+      }
+      $siblingHtml = '<li><a href="' + (Esc (PageUrl $lang ('/categories/' + (Category-Slug $area) + '/'))) + '">' + (Esc (Cat-Label $lang $area)) + ' <span aria-hidden="true">&rarr;</span></a></li>'
+      foreach ($sib in @($conditions | Where-Object { $_.slug -ne $cond.slug -and $_.PSObject.Properties['area'] -and $_.area -eq $area } | Select-Object -First 6)) {
+        $siblingHtml += '<li><a href="' + (Esc (PageUrl $lang ('/conditions/' + $sib.slug + '/'))) + '">' + (Esc $sib.h1) + '</a></li>'
+      }
 
       $waGeneral = Get-WhatsappLink ('Hello ' + $whatsappHandle + ', I have a general question about the information on genericdrug.world.')
       $emailHref = Get-EmailLink ('Information request - ' + $cond.h1) ('Hello,' + "`n`n" + 'I have a general question about the information on genericdrug.world.' + "`n`n" + 'Regards,' + "`n")
       $condNotice = ''
       if ($lang -ne 'en') { $condNotice = '<p class="translation-notice">' + (Esc (T $lang 'news_translation_notice')) + '</p>' }
+      $condAnswer = if ($pageKind -eq 'area-overview') { (T $lang 'cond_quick_answer').Replace('{count}', [string]$condDrugs.Count) } else { Answer-For $cond $lang }
+      $geoAnswerHtml = '<div class="geo-answer"><p>' + (Esc $condAnswer) + '</p><p class="body-notice">' + (Esc (T $lang 'footer_notice_text')) + '</p></div>'
+
       $body = $conditionTemplate
       $body = $body.Replace('{{TRANSLATION_NOTICE}}', $condNotice)
       $body = $body.Replace('{{H1}}', (Esc $cond.h1))
       $body = $body.Replace('{{INTRO}}', (Esc $cond.intro))
-      $geoAnswerHtml = ''
-      $condAnswer = Answer-For $cond $lang
-      if ($condAnswer) { $geoAnswerHtml = '<p class="geo-answer">' + (Esc $condAnswer) + '</p>' }
       $body = $body.Replace('{{GEO_ANSWER}}', $geoAnswerHtml)
       $body = $body.Replace('{{SECTIONS}}', $sectionsHtml)
-      $body = $body.Replace('{{FAQ_HTML}}', $faqHtml)
+      $body = $body.Replace('{{INN_TABLE}}', $innTableHtml)
+      $body = $body.Replace('{{DECISION_BLOCK}}', $decisionHtml)
+      $body = $body.Replace('{{SOURCE_BLOCK}}', $sourceHtml)
+      $body = $body.Replace('{{NEWS_BLOCK}}', $newsBlockHtml)
       $body = $body.Replace('{{DRUG_LINKS}}', $drugLinks)
-      $body = $body.Replace('{{NEWS_CARD}}', $newsCard)
-      $body = $body.Replace('{{SOURCE_URL}}', (Esc $cond.sourceUrl))
-      $body = $body.Replace('{{SOURCE_NAME}}', (Esc $cond.sourceName))
+      $body = $body.Replace('{{SIBLING_LINKS}}', $siblingHtml)
       $body = $body.Replace('{{HOME_URL}}', (Esc (PageUrl $lang '/')))
       $body = $body.Replace('{{CONDITIONS_URL}}', (Esc $conditionsUrl))
       $body = $body.Replace('{{EMAIL_HREF}}', (Esc $emailHref))
       $body = $body.Replace('{{WA_HREF}}', (Esc $waGeneral))
-      $body = $body.Replace('{{ENQUIRY_URL}}', (Esc ((PageUrl $lang '/contact/') + '#enquiry')))
+      $body = $body.Replace('{{ENQUIRY_URL}}', (Esc $contactUrl))
 
       $entityType = 'MedicalCondition'
       if ($cond.PSObject.Properties['entityType'] -and $cond.entityType) { $entityType = [string]$cond.entityType }
@@ -1036,26 +1132,32 @@ foreach ($lang in $langs) {
         description = $cond.description
         url = $canonical
         inLanguage = $htmlLang[$lang]
-        lastReviewed = $reviewDate
+        lastReviewed = $condReviewed
         publisher = [ordered]@{ '@id' = $siteUrl + '#organization' }
         about = [ordered]@{ '@type' = $entityType; name = $cond.h1 }
-        citation = [ordered]@{ '@type' = 'CreativeWork'; name = [string]$cond.sourceName; url = [string]$cond.sourceUrl }
-        isBasedOn = [string]$cond.sourceUrl
+        breadcrumb = [ordered]@{
+          '@type' = 'BreadcrumbList'
+          itemListElement = @(
+            [ordered]@{ '@type' = 'ListItem'; position = 1; name = 'Home'; item = (PageUrl $lang '/') },
+            [ordered]@{ '@type' = 'ListItem'; position = 2; name = (T $lang 'conditions_title'); item = (PageUrl $lang '/conditions/') },
+            [ordered]@{ '@type' = 'ListItem'; position = 3; name = $cond.h1; item = $canonical }
+          )
+        }
+      }
+      if ($tierAUrl) {
+        $webPageLd['citation'] = [ordered]@{ '@type' = 'CreativeWork'; name = $condSourceName; url = $tierAUrl }
+        $webPageLd['isBasedOn'] = $tierAUrl
       }
       if ($lang -eq 'en' -and $cond.topics) {
         $kw = @($cond.topics | ForEach-Object { [string]$_ })
         $webPageLd['keywords'] = ($kw -join ', ')
       }
       $ld = $webPageLd
-      if ($faqLdItems.Count -gt 0) {
-        $faqPage = [ordered]@{ '@type' = 'FAQPage'; mainEntity = @($faqLdItems.ToArray()) }
-        $ld = [ordered]@{ '@context' = 'https://schema.org'; '@graph' = @($webPageLd, $faqPage) }
-      }
       $ttl = $cond.title
       if ($lang -eq 'en') { $ttl = $cond.title + ' | ' + $siteName }
       else { $ttl = $cond.h1 + ' | ' + $siteName }
       Write-Text (OutPath $lang ('conditions\' + $cond.slug + '\index.html')) (Render-Page $lang $ttl $cond.description $canonical $alt $body $ld 'page-static' 'conditions')
-      Add-Sitemap $canonical $reviewDate
+      Add-Sitemap $canonical $buildDate
     }
   }
 
