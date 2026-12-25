@@ -21,7 +21,7 @@ $langs = @('en', 'es', 'fr', 'zh', 'de', 'pt', 'it', 'ja', 'ar', 'ru')
 # Google SEO integration.
 # Search Console verification uses a DNS TXT record at the Cloudflare zone (no meta tag needed).
 # $gtmId is the Google Tag Manager container ID; leave empty to omit the GTM snippet.
-$gtmId = 'GTM-P7XP3VFS'
+$gtmId = 'GTM-KBPC5J7W'
 $htmlLang = @{ en='en'; zh='zh-Hans'; es='es'; fr='fr'; de='de'; pt='pt'; it='it'; ja='ja'; ar='ar'; ru='ru' }
 $langLabel = @{
   en='EN'; es='ES'; fr='FR'; de='DE'; pt='PT'; it='IT'; ja='JP'; ar='AR'; ru='RU'
@@ -164,17 +164,21 @@ function Lang-Links($alternates, [string]$current) {
 }
 
 function Get-SeoHead() {
-  $out = ''
-  if ($gtmId) {
-    $safeId = Esc $gtmId
-    $out += '<script async src="https://www.googletagmanager.com/gtm.js?id=' + $safeId + '"></script>' + "`n"
-    $out += '<script>' + "`n"
-    $out += '  window.dataLayer = window.dataLayer || [];' + "`n"
-    $out += '  function gtag(){dataLayer.push(arguments);}' + "`n"
-    $out += '  gtag(''js'', new Date());' + "`n"
-    $out += '</script>' + "`n"
-  }
-  return $out
+  if (-not $gtmId) { return '' }
+  $safeId = Esc $gtmId
+  return @"
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','$safeId');</script>
+"@
+}
+
+function Get-GtmNoscript() {
+  if (-not $gtmId) { return '' }
+  $safeId = Esc $gtmId
+  return '<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=' + $safeId + '" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>'
 }
 
 function Get-ChatConfig([string]$lang) {
@@ -212,6 +216,7 @@ function Render-Page([string]$lang, [string]$title, [string]$description, [strin
   $out = $out.Replace('{{OG_IMAGE}}', (Esc $ogImage))
   $out = $out.Replace('{{EXTRA_META}}', $extraMeta)
   $out = $out.Replace('{{SEO_HEAD}}', (Get-SeoHead))
+  $out = $out.Replace('{{GTM_NOSCRIPT}}', (Get-GtmNoscript))
 
   $current = @{ home = ''; medicines = ''; categories = ''; conditions = ''; news = ''; about = ''; contact = '' }
   if ($active -and $current.ContainsKey($active)) { $current[$active] = ' aria-current="page"' }
