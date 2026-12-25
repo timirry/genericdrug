@@ -808,6 +808,13 @@ foreach ($lang in $langs) {
       $dslug = [string]$seo.condition
       if ($linkedCondSlugs -notcontains $dslug -and @($conditions | Where-Object { $_.slug -eq $dslug }).Count -gt 0) { $linkedCondSlugs += $dslug }
     }
+    $topicClusters = @($conditions | Where-Object {
+      $_.PSObject.Properties['pageKind'] -and [string]$_.pageKind -eq 'topic-cluster' -and
+      $_.PSObject.Properties['drugs'] -and @($_.drugs) -contains $slug
+    } | Select-Object -First 2)
+    foreach ($tc in $topicClusters) {
+      if ($linkedCondSlugs -notcontains [string]$tc.slug) { $linkedCondSlugs += [string]$tc.slug }
+    }
     if ($linkedCondSlugs.Count -gt 0) {
       $clHtml = ''
       foreach ($cslug in $linkedCondSlugs) {
@@ -1124,7 +1131,10 @@ foreach ($lang in $langs) {
       foreach ($d in $condDrugs) {
         $innRows += '<tr><td>' + (Esc $d.name) + '</td><td>' + (Esc $d.form) + '</td><td>' + (Esc ($d.strengths -join ', ')) + '</td><td><a href="' + (Esc (DrugUrl $d $lang)) + '">' + (Esc (T $lang 'news_profile')) + ' <span aria-hidden="true">&rarr;</span></a></td></tr>'
       }
-      $innTableHtml = '<section class="prose-card"><h2>' + (Esc (T $lang 'cond_inn_index_title')) + '</h2><div class="table-wrap"><table><thead><tr><th>' + (Esc (T $lang 'active_ingredient')) + '</th><th>' + (Esc (T $lang 'dosage_form')) + '</th><th>' + (Esc (T $lang 'strengths')) + '</th><th>' + (Esc (T $lang 'cond_inn_col_link')) + '</th></tr></thead><tbody>' + $innRows + '</tbody></table></div></section>'
+      $innTableHtml = ''
+      if ($innRows) {
+        $innTableHtml = '<section class="prose-card"><h2>' + (Esc (T $lang 'cond_inn_index_title')) + '</h2><div class="table-wrap"><table><thead><tr><th>' + (Esc (T $lang 'active_ingredient')) + '</th><th>' + (Esc (T $lang 'dosage_form')) + '</th><th>' + (Esc (T $lang 'strengths')) + '</th><th>' + (Esc (T $lang 'cond_inn_col_link')) + '</th></tr></thead><tbody>' + $innRows + '</tbody></table></div></section>'
+      }
 
       $decisionPairs = @(
         @('cond_decision_q1', 'cond_decision_a1'),
@@ -1172,7 +1182,13 @@ foreach ($lang in $langs) {
       $emailHref = Get-EmailLink ('Information request - ' + $cond.h1) ('Hello,' + "`n`n" + 'I have a general question about the information on genericdrug.world.' + "`n`n" + 'Regards,' + "`n")
       $condNotice = ''
       if ($lang -ne 'en') { $condNotice = '<p class="translation-notice">' + (Esc (T $lang 'news_translation_notice')) + '</p>' }
-      $condAnswer = if ($pageKind -eq 'area-overview') { (T $lang 'cond_quick_answer').Replace('{count}', [string]$condDrugs.Count) } else { Answer-For $cond $lang }
+      $condAnswer = if ($pageKind -eq 'area-overview') {
+        (T $lang 'cond_quick_answer').Replace('{count}', [string]$condDrugs.Count)
+      } elseif ($pageKind -eq 'topic-cluster' -and $lang -ne 'en') {
+        (T $lang 'topic_quick_answer').Replace('{topic}', [string]$cond.h1).Replace('{count}', [string]$condDrugs.Count).Replace('{news}', [string]$condNews.Count)
+      } else {
+        Answer-For $cond $lang
+      }
       $geoAnswerHtml = '<div class="geo-answer"><p>' + (Esc $condAnswer) + '</p><p class="body-notice">' + (Esc (T $lang 'footer_notice_text')) + '</p></div>'
 
       $body = $conditionTemplate

@@ -201,6 +201,7 @@
                "quick_answer_heading":  "Quick answer",
                "inn_quick_answer":  "{name} is an INN medicine profile recorded under {category}. The recorded dosage form is {form} and the recorded strengths are {strengths}. The profile records the public source type and the date of editorial review, linking directly to a public regulatory document when available.",
                "source_type_tier_b":  "Public label / medication guide",
-               "source_type":  "Source type"
+               "source_type":  "Source type",
+               "topic_quick_answer":  "This page records public-source information on {topic}: {count} INN profiles and {news} matched regulatory news items. Sources are attributed with editorial review dates; approval and clinical appropriateness differ by country."
            }
 }

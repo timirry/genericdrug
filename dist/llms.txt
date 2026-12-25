@@ -28,6 +28,11 @@
 - [Supportive care INN medicine profiles - public-source overview](https://genericdrug.world/conditions/supportive-care/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Immunology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/immunology/): European Medicines Agency (CHMP); reviewed 2026-12-11.
 - [Gastroenterology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/gastroenterology/): US Food and Drug Administration; reviewed 2026-12-11.
+- [RAS inhibitors for pancreatic cancer - public-source overview](https://genericdrug.world/conditions/ras-inhibitors-pancreatic-cancer/): US Food and Drug Administration; reviewed 2026-12-11.
+- [H3 K27M diffuse midline glioma treatments - public-source overview](https://genericdrug.world/conditions/h3-k27m-diffuse-midline-glioma/): US Food and Drug Administration; reviewed 2026-12-11.
+- [IDH-mutant grade 2 glioma treatments - public-source overview](https://genericdrug.world/conditions/idh-mutant-grade-2-glioma/): US Food and Drug Administration; reviewed 2026-12-11.
+- [Oral GLP-1 receptor agonists - public-source overview](https://genericdrug.world/conditions/oral-glp-1-receptor-agonists/): US Food and Drug Administration; reviewed 2026-12-11.
+- [Datopotamab deruxtecan for NSCLC and breast cancer - public-source overview](https://genericdrug.world/conditions/datopotamab-deruxtecan-nsclc-breast-cancer/): US Food and Drug Administration; reviewed 2026-12-11.
 
 ## Policies
 - [Editorial policy](https://genericdrug.world/editorial-policy/)
