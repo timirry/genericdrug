@@ -828,5 +828,42 @@
                        "Trop2 ADC NSCLC",
                        "datopotamab deruxtecan safety warnings"
                    ]
+    },
+    {
+        "slug":  "kras-g12c-inhibitors-oncology",
+        "area":  "Oncology",
+        "pageKind":  "topic-cluster",
+        "entityType":  "MedicalEntity",
+        "title":  "KRAS G12C inhibitors in oncology - public-source overview",
+        "description":  "A public-source overview of KRAS G12C inhibitors in oncology, including sotorasib mechanism, FDA approval context and source links.",
+        "h1":  "KRAS G12C inhibitors in oncology: mechanism and public-source overview",
+        "intro":  "This page indexes public-source information on KRAS G12C inhibitors described in oncology, with recorded INN profiles, approval context and source links.",
+        "answer":  "KRAS G12C inhibitors target a mutant form of the RAS GTPase. According to the US Food and Drug Administration (FDA) approval package, sotorasib is described for KRAS G12C-mutated locally advanced or metastatic non-small cell lung cancer after at least one prior systemic therapy, and with panitumumab for KRAS G12C-mutated metastatic colorectal cancer after prior chemotherapy. Approval and clinical appropriateness differ by country.",
+        "sections":  [
+                         {
+                             "h":  "What are KRAS G12C inhibitors and how are they described in public sources?",
+                             "p":  "Sotorasib is described in the site INN profile as an oral, selective KRAS G12C inhibitor used in precision oncology. The FDA approval package describes sotorasib as an inhibitor of the RAS GTPase family that targets KRAS G12C, with patient selection based on an FDA-approved test."
+                         },
+                         {
+                             "h":  "Which approval context is described in public regulatory sources?",
+                             "p":  "According to the FDA approval package dated 16 January 2025, sotorasib is described as a single agent for adults with KRAS G12C-mutated locally advanced or metastatic non-small cell lung cancer after at least one prior systemic therapy, and in combination with panitumumab for KRAS G12C-mutated metastatic colorectal cancer after prior chemotherapy. Approval status and clinical appropriateness differ by country."
+                         }
+                     ],
+        "drugs":  [
+                      "sotorasib"
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/214665Orig1s009.pdf",
+        "reviewed":  "2026-12-25",
+        "topics":  [
+                       "KRAS G12C inhibitors for cancer",
+                       "oral KRAS G12C inhibitor non-small cell lung cancer",
+                       "sotorasib KRAS G12C mechanism of action",
+                       "KRAS G12C mutated metastatic colorectal cancer treatment",
+                       "FDA approved KRAS G12C inhibitor overview"
+                   ]
     }
 ]

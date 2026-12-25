@@ -33,6 +33,7 @@
 - [IDH-mutant grade 2 glioma treatments - public-source overview](https://genericdrug.world/conditions/idh-mutant-grade-2-glioma/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Oral GLP-1 receptor agonists - public-source overview](https://genericdrug.world/conditions/oral-glp-1-receptor-agonists/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Datopotamab deruxtecan for NSCLC and breast cancer - public-source overview](https://genericdrug.world/conditions/datopotamab-deruxtecan-nsclc-breast-cancer/): US Food and Drug Administration; reviewed 2026-12-11.
+- [KRAS G12C inhibitors in oncology - public-source overview](https://genericdrug.world/conditions/kras-g12c-inhibitors-oncology/): US Food and Drug Administration; reviewed 2026-12-11.
 
 ## Policies
 - [Editorial policy](https://genericdrug.world/editorial-policy/)

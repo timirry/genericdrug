@@ -25,11 +25,20 @@
 | `oral-glp-1-receptor-agonists` | oral GLP-1 receptor agonist tablet / non-peptide GLP-1 receptor agonist / orforglipron tablet FDA approval | orforglipron | FDA orforglipron |
 | `datopotamab-deruxtecan-nsclc-breast-cancer` | datopotamab deruxtecan NSCLC approval / dato dxd mechanism / Trop2 ADC NSCLC | — | FDA 2025 novel approvals |
 
-## Day 2–20 主题日历（每天 1 个集群 × 10 语种）
+## Day 2（已完成，2026-12-25）
+
+新增 1 个集群 × 10 语种 = 10 个 URL，sitemap 2060 → 2070：
+
+| Slug | 目标长尾词簇 | 关联 INN | Tier A 来源 |
+|---|---|---|---|
+| `kras-g12c-inhibitors-oncology` | KRAS G12C inhibitors for cancer / oral KRAS G12C inhibitor non-small cell lung cancer / sotorasib KRAS G12C mechanism of action / KRAS G12C mutated metastatic colorectal cancer treatment / FDA approved KRAS G12C inhibitor overview | sotorasib | FDA NDA 214665/S-009 approval package (2025-01-16) |
+
+验证：10 语种 Quick answer、INN 表、Tier A 直链与 JSON-LD `citation` 均 10/10，占位符 0，`badLD=0`，`sitemap=2070`。
+
+## Day 3–20 主题日历（每天 1 个集群 × 10 语种）
 
 | 天 | 建议 slug | 目标长尾词方向 | 数据依据（`data/drugs.json`） |
 |---|---|---|---|
-| 2 | `kras-g12c-inhibitors-oncology` | KRAS G12C inhibitor / oral precision oncology | sotorasib |
 | 3 | `bcl-2-inhibitors-blood-cancers` | BCL-2 inhibitor / blood cancers | venetoclax |
 | 4 | `hiv-1-capsid-inhibitors` | HIV-1 capsid inhibitor / long-acting antiretroviral | lenacapavir |
 | 5 | `proteinuric-kidney-disease-inn` | proteinuric kidney disease INN / dual endothelin angiotensin antagonist | sparsentan, iptacopan, vadadustat |
