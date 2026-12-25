@@ -10,7 +10,7 @@
 
 1. 按当日主题在 `data/conditions.json` 追加 1 条 `topic-cluster`（5 个 `topics` 长尾词、2 个章节、Tier A `sourceUrl`、真实 `drugs` / `news` slug）
 2. 运行 `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\build.ps1`，检查 `Build complete`、占位符 0、`badLD=0`
-3. 将当日 5 个长尾词加入 GrowMind 词表；在 GSC / Bing「URL 检查」提交当日英文页
+3. 提交推送必须到 `main` 分支（`git push origin HEAD:main`；Cloudflare Pages 监听 `main`，推送到 `master` 不会触发部署）；将当日 5 个长尾词加入 GrowMind 词表；在 GSC / Bing「URL 检查」提交当日英文页
 4. 记录当日页面 URL 与 GSC 次日展示/点击变化
 
 ## Day 1（已完成，2026-12-25）
