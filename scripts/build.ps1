@@ -131,6 +131,41 @@ function T([string]$lang, [string]$key) {
   return $key
 }
 
+function Fmt([string]$tpl, $map) {
+  $t = $tpl
+  foreach ($k in @($map.Keys)) { $t = $t.Replace('{' + $k + '}', [string]$map[$k]) }
+  return $t
+}
+
+function Faq-Items([string]$lang, $pairs) {
+  $html = '<section class="prose-card"><h2>' + (Esc (T $lang 'faq_title')) + '</h2>'
+  $entities = New-Object System.Collections.ArrayList
+  foreach ($pair in $pairs) {
+    $q = [string]$pair.q
+    $a = [string]$pair.a
+    $html += '<div class="faq-item"><h3>' + (Esc $q) + '</h3><p>' + (Esc $a) + '</p></div>'
+    [void]$entities.Add([ordered]@{ '@type'='Question'; name=$q; acceptedAnswer=[ordered]@{ '@type'='Answer'; text=$a } })
+  }
+  $html += '</section>'
+  return [pscustomobject]@{ Html = $html; Entities = $entities.ToArray() }
+}
+
+function With-FaqLd($ld, $entities) {
+  if ($null -eq $entities -or $entities.Count -eq 0) { return $ld }
+  $faqPage = [ordered]@{ '@type'='FAQPage'; mainEntity = $entities }
+  $graphProp = if ($null -ne $ld) { $ld.PSObject.Properties['@graph'] } else { $null }
+  if ($null -ne $graphProp) {
+    $copy = [ordered]@{}
+    foreach ($p in $ld.PSObject.Properties) { $copy[$p.Name] = $p.Value }
+    $g = @()
+    foreach ($x in $graphProp.Value) { $g += $x }
+    $g += $faqPage
+    $copy['@graph'] = $g
+    return $copy
+  }
+  return [ordered]@{ '@context'='https://schema.org'; '@graph'=@($ld, $faqPage) }
+}
+
 function Find-NewsDrugs($item) {
   $text = ($item.title + ' ' + $item.summary).ToLower()
   $found = @()
@@ -218,13 +253,14 @@ function Render-Page([string]$lang, [string]$title, [string]$description, [strin
   $out = $out.Replace('{{SEO_HEAD}}', (Get-SeoHead))
   $out = $out.Replace('{{GTM_NOSCRIPT}}', (Get-GtmNoscript))
 
-  $current = @{ home = ''; medicines = ''; categories = ''; conditions = ''; news = ''; about = ''; contact = '' }
+  $current = @{ home = ''; medicines = ''; categories = ''; conditions = ''; news = ''; faq = ''; about = ''; contact = '' }
   if ($active -and $current.ContainsKey($active)) { $current[$active] = ' aria-current="page"' }
   $out = $out.Replace('{{NAV_HOME}}', $current['home'])
   $out = $out.Replace('{{NAV_MEDICINES}}', $current['medicines'])
   $out = $out.Replace('{{NAV_CATEGORIES}}', $current['categories'])
   $out = $out.Replace('{{NAV_CONDITIONS}}', $current['conditions'])
   $out = $out.Replace('{{NAV_NEWS}}', $current['news'])
+  $out = $out.Replace('{{NAV_FAQ}}', $current['faq'])
   $out = $out.Replace('{{NAV_ABOUT}}', $current['about'])
   $out = $out.Replace('{{NAV_CONTACT}}', $current['contact'])
 
@@ -552,8 +588,16 @@ foreach ($lang in $langs) {
     $match = @($drugs | Where-Object { $_.slug -eq $slug })
     if ($match.Count -gt 0) { $featuredHtml += Drug-Card $match[0] $lang }
   }
-  $homeBody = $homeTemplate.Replace('{{CATEGORY_CARDS}}', $categoryCards).Replace('{{FEATURED}}', $featuredHtml)
-  Write-Text (OutPath $lang 'index.html') (Render-Page $lang ('Generic medicines information worldwide | ' + $siteName) (T $lang 'hero_lede') (PageUrl $lang '/') $alt $homeBody $homeLd 'page-home' 'home')
+  $homePairs = @(
+    [ordered]@{ q = (T $lang 'fq1_q'); a = (T $lang 'fq1_a') },
+    [ordered]@{ q = (T $lang 'fq2_q'); a = (T $lang 'fq2_a') },
+    [ordered]@{ q = (T $lang 'fq3_q'); a = (T $lang 'fq3_a') },
+    [ordered]@{ q = (T $lang 'fq4_q'); a = (T $lang 'fq4_a') }
+  )
+  $homeFaq = Faq-Items $lang $homePairs
+  $homeBody = $homeTemplate.Replace('{{CATEGORY_CARDS}}', $categoryCards).Replace('{{FEATURED}}', $featuredHtml).Replace('{{HOME_FAQ}}', $homeFaq.Html)
+  $homeLdForLang = With-FaqLd $homeLd $homeFaq.Entities
+  Write-Text (OutPath $lang 'index.html') (Render-Page $lang ('Generic medicines information worldwide | ' + $siteName) (T $lang 'hero_lede') (PageUrl $lang '/') $alt $homeBody $homeLdForLang 'page-home' 'home')
   Add-Sitemap (PageUrl $lang '/') $buildDate
 
   # Medicine index
@@ -635,7 +679,25 @@ foreach ($lang in $langs) {
     $notice = ''
     if ($lang -ne 'en') { $notice = '<p class="translation-notice">' + (Esc (T $lang 'news_translation_notice')) + '</p>' }
 
+    $newsCtxMap = @{ date = $item.date; area = (Cat-Label $lang $item.category); source = [string]$item.sourceName }
+    $newsCtxHtml = '<section class="prose-card"><h2>' + (Esc (T $lang 'news_ctx_title')) + '</h2><p>' + (Esc (Fmt (T $lang 'news_ctx_text') $newsCtxMap)) + '</p>'
+    if ($matched.Count -gt 0) {
+      $newsCtxHtml += '<p>' + (Esc (T $lang 'news_medicines')) + ': '
+      $ctxLinks = @()
+      foreach ($d in $matched | Select-Object -First 6) {
+        $ctxLinks += '<a href="' + (Esc (DrugUrl $d $lang)) + '">' + (Esc $d.name) + '</a>'
+      }
+      $newsCtxHtml += ($ctxLinks -join ', ') + '.</p>'
+    }
+    $newsCtxHtml += '</section>'
+    $newsFaq = Faq-Items $lang @(
+      [ordered]@{ q = (T $lang 'fq3_q'); a = (Fmt (T $lang 'news_fq_a') $newsCtxMap) },
+      [ordered]@{ q = (T $lang 'fq4_q'); a = (T $lang 'fq4_a') }
+    )
+
     $body = $newsDetailTemplate
+    $body = $body.Replace('{{NEWS_CONTEXT}}', $newsCtxHtml)
+    $body = $body.Replace('{{NEWS_FAQ}}', $newsFaq.Html)
     $body = $body.Replace('{{NEWS_TITLE}}', (Esc $item.title))
     $body = $body.Replace('{{NEWS_DATE}}', (Esc $item.date))
     $body = $body.Replace('{{NEWS_CATEGORY}}', (Esc (Cat-Label $lang $item.category)))
@@ -692,7 +754,8 @@ foreach ($lang in $langs) {
 
     $title = $item.title
     if ($item.title.Length -le 45) { $title = $item.title + ' | ' + $siteName }
-    Write-Text (OutPath $lang ('news\' + $item.slug + '\index.html')) (Render-Page $lang $title $item.summary $canonical $alt $body $ldArticle 'page-news-detail' 'news' 'article' $articleImageUrl $extraMeta)
+    $ldArticleOut = With-FaqLd $ldArticle $newsFaq.Entities
+    Write-Text (OutPath $lang ('news\' + $item.slug + '\index.html')) (Render-Page $lang $title $item.summary $canonical $alt $body $ldArticleOut 'page-news-detail' 'news' 'article' $articleImageUrl $extraMeta)
     Add-Sitemap $canonical $buildDate
   }
 
@@ -731,12 +794,30 @@ foreach ($lang in $langs) {
     if ($condLinks) {
       $condBlock = '<section class="prose-card"><h2>' + (Esc (T $lang 'conditions_title')) + '</h2><ul>' + $condLinks + '</ul></section>'
     }
+    $condCount = @($conditions | Where-Object { $_.PSObject.Properties['area'] -and $_.area -eq $category }).Count
+    $catNews = @($news | Where-Object { $_.category -eq $category } | Select-Object -First 3)
+    $catCtxMap = @{ area = (Cat-Label $lang $category); count = $items.Count; cond_count = $condCount; news_count = $catNews.Count }
+    $catCtxHtml = '<section class="prose-card"><h2>' + (Esc (T $lang 'cat_ctx_title')) + '</h2><p>' + (Esc (Fmt (T $lang 'cat_ctx_text') $catCtxMap)) + '</p>'
+    if ($catNews.Count -gt 0) {
+      $catCtxHtml += '<h3>' + (Esc (T $lang 'news_related')) + '</h3><ul>'
+      foreach ($nitem in $catNews) {
+        $catCtxHtml += '<li><time datetime="' + (Esc $nitem.date) + '">' + (Esc $nitem.date) + '</time><a href="' + (Esc (PageUrl $lang ('/news/' + $nitem.slug + '/'))) + '">' + (Esc (News-Text $lang $nitem 'title')) + '</a></li>'
+      }
+      $catCtxHtml += '</ul>'
+    }
+    $catCtxHtml += '<p><a href="' + (Esc (PageUrl $lang '/faq/')) + '">' + (Esc (T $lang 'faq_hub_title')) + ' <span aria-hidden="true">&rarr;</span></a></p></section>'
+    $catFaq = Faq-Items $lang @(
+      [ordered]@{ q = (T $lang 'cat_fq1_q'); a = (Fmt (T $lang 'cat_fq1_a') $catCtxMap) },
+      [ordered]@{ q = (T $lang 'fq3_q'); a = (T $lang 'fq3_a') },
+      [ordered]@{ q = (T $lang 'fq4_q'); a = (T $lang 'fq4_a') }
+    )
     $body = @'
-<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><a href="{{BASE}}/categories/">{{T_breadcrumb_categories}}</a><span aria-hidden="true">/</span><span aria-current="page">__CAT__</span></nav><p class="eyebrow">{{T_cat_breadcrumb}}</p><h1>__CAT__</h1><p class="page-lede">__DESC__</p></div></section><section class="section section-compact"><div class="shell"><p class="result-count">__COUNT__ __T_COUNT__</p><div class="card-grid">__CARDS__</div>__COND_BLOCK__<p class="scope-note">{{T_cat_scope}}</p></div></section>
+<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><a href="{{BASE}}/categories/">{{T_breadcrumb_categories}}</a><span aria-hidden="true">/</span><span aria-current="page">__CAT__</span></nav><p class="eyebrow">{{T_cat_breadcrumb}}</p><h1>__CAT__</h1><p class="page-lede">__DESC__</p></div></section><section class="section section-compact"><div class="shell"><p class="result-count">__COUNT__ __T_COUNT__</p><div class="card-grid">__CARDS__</div>__CTX_BLOCK____COND_BLOCK____FAQ_BLOCK__<p class="scope-note">{{T_cat_scope}}</p></div></section>
 '@
-    $body = $body.Replace('__CAT__', (Esc (Cat-Label $lang $category))).Replace('__DESC__', (Esc $desc)).Replace('__COUNT__', [string]$items.Count).Replace('__T_COUNT__', (Esc (T $lang 'cat_count'))).Replace('__CARDS__', $cards).Replace('__COND_BLOCK__', $condBlock)
+    $body = $body.Replace('__CAT__', (Esc (Cat-Label $lang $category))).Replace('__DESC__', (Esc $desc)).Replace('__COUNT__', [string]$items.Count).Replace('__T_COUNT__', (Esc (T $lang 'cat_count'))).Replace('__CARDS__', $cards).Replace('__CTX_BLOCK__', $catCtxHtml).Replace('__COND_BLOCK__', $condBlock).Replace('__FAQ_BLOCK__', $catFaq.Html)
     $ld = [ordered]@{ '@context' = 'https://schema.org'; '@type' = 'CollectionPage'; name = $category; url = (PageUrl $lang $path); description = $desc }
-    Write-Text (OutPath $lang ('categories\' + $slug + '\index.html')) (Render-Page $lang ($category + ' | ' + $siteName) $desc (PageUrl $lang $path) $alt $body $ld 'page-category' 'categories')
+    $ldOut = With-FaqLd $ld $catFaq.Entities
+    Write-Text (OutPath $lang ('categories\' + $slug + '\index.html')) (Render-Page $lang ($category + ' | ' + $siteName) $desc (PageUrl $lang $path) $alt $body $ldOut 'page-category' 'categories')
     Add-Sitemap (PageUrl $lang $path) $buildDate
   }
 
@@ -1190,6 +1271,12 @@ foreach ($lang in $langs) {
         Answer-For $cond $lang
       }
       $geoAnswerHtml = '<div class="geo-answer"><p>' + (Esc $condAnswer) + '</p><p class="body-notice">' + (Esc (T $lang 'footer_notice_text')) + '</p></div>'
+      $condFaqMap = @{ area = (Cat-Label $lang $area); count = $condDrugs.Count }
+      $condFaq = Faq-Items $lang @(
+        [ordered]@{ q = (T $lang 'cond_fq1_q'); a = (Fmt (T $lang 'cond_fq1_a') $condFaqMap) },
+        [ordered]@{ q = (T $lang 'fq3_q'); a = (T $lang 'fq3_a') },
+        [ordered]@{ q = (T $lang 'fq4_q'); a = (T $lang 'fq4_a') }
+      )
 
       $body = $conditionTemplate
       $body = $body.Replace('{{TRANSLATION_NOTICE}}', $condNotice)
@@ -1201,6 +1288,7 @@ foreach ($lang in $langs) {
       $body = $body.Replace('{{DECISION_BLOCK}}', $decisionHtml)
       $body = $body.Replace('{{SOURCE_BLOCK}}', $sourceHtml)
       $body = $body.Replace('{{NEWS_BLOCK}}', $newsBlockHtml)
+      $body = $body.Replace('{{COND_FAQ}}', $condFaq.Html)
       $body = $body.Replace('{{DRUG_LINKS}}', $drugLinks)
       $body = $body.Replace('{{SIBLING_LINKS}}', $siblingHtml)
       $body = $body.Replace('{{HOME_URL}}', (Esc (PageUrl $lang '/')))
@@ -1238,7 +1326,7 @@ foreach ($lang in $langs) {
         $kw = @($cond.topics | ForEach-Object { [string]$_ })
         $webPageLd['keywords'] = ($kw -join ', ')
       }
-      $ld = $webPageLd
+      $ld = With-FaqLd $webPageLd $condFaq.Entities
       $ttl = $cond.title
       if ($lang -eq 'en') { $ttl = $cond.title + ' | ' + $siteName }
       else { $ttl = $cond.h1 + ' | ' + $siteName }
@@ -1246,6 +1334,46 @@ foreach ($lang in $langs) {
       Add-Sitemap $canonical $buildDate
     }
   }
+
+  # FAQ hub
+  $alt = Alts-For '/faq/'
+  $faqCanonical = PageUrl $lang '/faq/'
+  $faqGeneral = Faq-Items $lang @(
+    [ordered]@{ q = (T $lang 'fq1_q'); a = (T $lang 'fq1_a') },
+    [ordered]@{ q = (T $lang 'fq2_q'); a = (T $lang 'fq2_a') }
+  )
+  $faqSources = Faq-Items $lang @(
+    [ordered]@{ q = (T $lang 'fq3_q'); a = (T $lang 'fq3_a') }
+  )
+  $faqRegulatory = Faq-Items $lang @(
+    [ordered]@{ q = (T $lang 'fq4_q'); a = (T $lang 'fq4_a') }
+  )
+  $topicLinks = ''
+  foreach ($citem in @($conditions | Select-Object -First 8)) {
+    $topicLinks += '<li><a href="' + (Esc (PageUrl $lang ('/conditions/' + $citem.slug + '/'))) + '">' + (Esc $citem.h1) + '</a></li>'
+  }
+  foreach ($dslug in @('daraxonrasib', 'dordaviprone', 'vorasidenib')) {
+    $dm = @($drugs | Where-Object { $_.slug -eq $dslug })
+    if ($dm.Count -gt 0) { $topicLinks += '<li><a href="' + (Esc (DrugUrl $dm[0] $lang)) + '">' + (Esc $dm[0].name) + '</a></li>' }
+  }
+  $faqBody = '<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><span aria-current="page">' + (Esc (T $lang 'nav_faq')) + '</span></nav><p class="eyebrow">{{T_faq_group_general}}</p><h1>' + (Esc (T $lang 'faq_hub_title')) + '</h1><p class="page-lede">' + (Esc (T $lang 'faq_hub_lede')) + '</p></div></section>'
+  $faqBody += '<section class="section section-compact"><div class="shell">'
+  $faqBody += '<section class="prose-card"><h2>' + (Esc (T $lang 'faq_group_general')) + '</h2>'
+  $faqBody += '<div class="faq-item"><h3>' + (Esc (T $lang 'fq1_q')) + '</h3><p>' + (Esc (T $lang 'fq1_a')) + '</p></div>'
+  $faqBody += '<div class="faq-item"><h3>' + (Esc (T $lang 'fq2_q')) + '</h3><p>' + (Esc (T $lang 'fq2_a')) + '</p></div></section>'
+  $faqBody += '<section class="prose-card"><h2>' + (Esc (T $lang 'faq_group_sources')) + '</h2>'
+  $faqBody += '<div class="faq-item"><h3>' + (Esc (T $lang 'fq3_q')) + '</h3><p>' + (Esc (T $lang 'fq3_a')) + '</p></div>'
+  $faqBody += '<p><a href="' + (Esc (PageUrl $lang '/sources/')) + '">' + (Esc (T $lang 'source_link')) + ' <span aria-hidden="true">&rarr;</span></a> &middot; <a href="' + (Esc (PageUrl $lang '/editorial-policy/')) + '">' + (Esc (T $lang 'footer_editorial')) + ' <span aria-hidden="true">&rarr;</span></a></p></section>'
+  $faqBody += '<section class="prose-card"><h2>' + (Esc (T $lang 'faq_group_regulatory')) + '</h2>'
+  $faqBody += '<div class="faq-item"><h3>' + (Esc (T $lang 'fq4_q')) + '</h3><p>' + (Esc (T $lang 'fq4_a')) + '</p></div></section>'
+  $faqBody += '<section class="prose-card"><h2>' + (Esc (T $lang 'faq_group_topics')) + '</h2><ul>' + $topicLinks + '</ul>'
+  $faqBody += '<p><a href="' + (Esc (PageUrl $lang '/drugs/')) + '">' + (Esc (T $lang 'nav_medicines')) + '</a> &middot; <a href="' + (Esc (PageUrl $lang '/categories/')) + '">' + (Esc (T $lang 'nav_categories')) + '</a> &middot; <a href="' + (Esc (PageUrl $lang '/news/')) + '">' + (Esc (T $lang 'nav_news')) + '</a> &middot; <a href="' + (Esc ((PageUrl $lang '/contact/') + '#enquiry')) + '">' + (Esc (T $lang 'nav_contact')) + '</a></p></section>'
+  $faqBody += '<p class="body-notice">' + (Esc (T $lang 'faq_hub_note')) + '</p></div></section>'
+  $faqEntities = @($faqGeneral.Entities) + @($faqSources.Entities) + @($faqRegulatory.Entities)
+  $faqLd = [ordered]@{ '@context'='https://schema.org'; '@type'='FAQPage'; name = (T $lang 'faq_hub_title'); url = $faqCanonical; inLanguage = $htmlLang[$lang]; mainEntity = $faqEntities }
+  $faqTitle = if ($lang -eq 'en') { (T $lang 'faq_hub_title') + ' | ' + $siteName } else { (T $lang 'nav_faq') + ' | ' + $siteName }
+  Write-Text (OutPath $lang 'faq\index.html') (Render-Page $lang $faqTitle (T $lang 'faq_hub_lede') $faqCanonical $alt $faqBody $faqLd 'page-static' 'faq')
+  Add-Sitemap $faqCanonical $buildDate
 
   # 404
   $alt = Alts-For '/404/'
@@ -1302,6 +1430,7 @@ foreach ($c in $conditions) {
 }
 $llmsLines += ''
 $llmsLines += '## Policies'
+$llmsLines += ('- [Frequently asked questions](' + $siteUrl + '/faq/)')
 $llmsLines += ('- [Editorial policy](' + $siteUrl + '/editorial-policy/)')
 $llmsLines += ('- [Information sources](' + $siteUrl + '/sources/)')
 $llmsLines += ('- [About the alliance](' + $siteUrl + '/about/)')
