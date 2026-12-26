@@ -85,7 +85,47 @@
                        "datopotamab deruxtecan nsclc approval 2025",
                        "fda approval datopotamab deruxtecan breast cancer 2025",
                        "dato dxd"
-                   ]
+                   ],
+        "i18n":  {
+                     "zh":  {
+                                "sections":  [
+                                                 {
+                                                     "h":  "什么是 datopotamab deruxtecan？",
+                                                     "p":  "根据美国食品药品监督管理局（FDA）信息，datopotamab deruxtecan-dlnk 是一种靶向 Trop-2 的抗体与拓扑异构酶抑制剂偶联药物，通过静脉输注给药，研发代号为 dato-dxd。"
+                                                 },
+                                                 {
+                                                     "h":  "2025 年 FDA 批准与适应症",
+                                                     "p":  "FDA 于 2025 年 1 月批准其用于既往接受过内分泌治疗和化疗的不可切除或转移性 HR 阳性、HER2 阴性乳腺癌成人患者；2025 年 6 月加速批准用于既往接受过 EGFR 靶向治疗和含铂化疗的局部晚期或转移性 EGFR 突变非小细胞肺癌成人患者。"
+                                                 },
+                                                 {
+                                                     "h":  "NSCLC 加速批准与证据基础",
+                                                     "p":  "公开监管资料指出，肺癌适应症基于客观缓解率与缓解持续时间获得加速批准。批准状态与临床适用性因国家/地区而异。"
+                                                 },
+                                                 {
+                                                     "h":  "作用机制与安全警示",
+                                                     "p":  "公开监管资料将其描述为靶向 Trop-2 并递送拓扑异构酶抑制剂；处方信息包含间质性肺病或肺炎、眼部不良反应、口腔炎及胚胎-胎儿毒性等警示。批准状态与临床适用性因国家/地区而异。"
+                                                 }
+                                             ],
+                                "description":  "Datopotamab deruxtecan（dato-dxd）公开监管概览：2025 年 FDA 批准用于 HR 阳性乳腺癌与 EGFR 突变 NSCLC，以及机制、警示与来源更新。",
+                                "intro":  "Datopotamab deruxtecan 是公开监管资料中用于乳腺癌和非小细胞肺癌的抗体偶联药物。本页汇总其 2025 年 FDA 批准、作用机制与安全警示，并链接本站标注来源的新闻。",
+                                "h1":  "Datopotamab deruxtecan：2025 年 FDA 批准与适应症"
+                            },
+                     "es":  {
+                                "description":  "Resumen regulatorio público de datopotamab deruxtecan (dato-dxd): aprobaciones de la FDA en 2025, mecanismo, advertencias y actualizaciones con fuente.",
+                                "intro":  "Datopotamab deruxtecan es un conjugado anticuerpo-fármaco descrito en información regulatoria pública para cáncer de mama y cáncer de pulmón de células no pequeñas.",
+                                "h1":  "Datopotamab deruxtecan: aprobaciones de la FDA en 2025 e indicaciones"
+                            },
+                     "fr":  {
+                                "description":  "Aperçu réglementaire public du datopotamab deruxtecan (dato-dxd) : autorisations de la FDA en 2025, mécanisme, avertissements et actualités sourcées.",
+                                "intro":  "Le datopotamab deruxtecan est un conjugué anticorps-médicament décrit dans les informations réglementaires publiques pour le cancer du sein et le cancer du poumon non à petites cellules.",
+                                "h1":  "Datopotamab deruxtecan : autorisations de la FDA en 2025 et indications"
+                            },
+                     "de":  {
+                                "description":  "Öffentliche Zulassungsübersicht zu Datopotamab deruxtecan (dato-dxd): FDA-Zulassungen 2025, Wirkmechanismus, Warnhinweise und quellenbasierte Aktualisierungen.",
+                                "intro":  "Datopotamab deruxtecan ist ein Antikörper-Wirkstoff-Konjugat, das in öffentlichen Zulassungsinformationen für Brustkrebs und nicht-kleinzelligen Lungenkrebs beschrieben wird.",
+                                "h1":  "Datopotamab deruxtecan: FDA-Zulassungen 2025 und Indikationen"
+                            }
+                 }
     },
     {
         "slug":  "pancreatic-cancer",
@@ -165,7 +205,43 @@
                        "RAS inhibitor pancreatic cancer",
                        "pancreatic cancer targeted therapy",
                        "new pancreatic cancer drug"
-                   ]
+                   ],
+        "i18n":  {
+                     "zh":  {
+                                "sections":  [
+                                                 {
+                                                     "h":  "关于转移性胰腺腺癌",
+                                                     "p":  "根据美国食品药品监督管理局（FDA）信息，胰腺腺癌起源于胰腺导管内壁细胞，约占胰腺癌诊断的 90% 至 95%。该病常在晚期发现，既往治疗选择有限。"
+                                                 },
+                                                 {
+                                                     "h":  "RAS 突变与靶向治疗",
+                                                     "p":  "公开监管资料将 RAS 蛋白描述为多数胰腺腺癌肿瘤生长的关键驱动因素。RAS 抑制剂旨在干扰这一信号通路；FDA 将一种口服药物描述为该病首个获批的 RAS 靶向疗法。"
+                                                 },
+                                                 {
+                                                     "h":  "治疗决策在哪里作出",
+                                                     "p":  "批准状态、可及性及临床适用性因国家/地区而异。本页仅供信息参考，不构成专业医疗建议；如有仿制药相关问题，请联系我们。"
+                                                 }
+                                             ],
+                                "description":  "转移性胰腺腺癌与公开监管资料所述靶向治疗（含 RAS 抑制剂）概览。仅提供标注来源的信息，不含推广内容。",
+                                "intro":  "胰腺腺癌是胰腺癌最常见的类型。本页汇总公开监管资料中对治疗方式的描述，并链接本站药品档案与标注来源的新闻。",
+                                "h1":  "胰腺癌治疗与靶向治疗"
+                            },
+                     "es":  {
+                                "description":  "Resumen del adenocarcinoma metastásico de páncreas y las terapias dirigidas descritas en fuentes regulatorias públicas, incluidos los inhibidores de RAS.",
+                                "intro":  "El adenocarcinoma de páncreas es la forma más frecuente de cáncer de páncreas. Esta página resume cómo se describen los enfoques de tratamiento en fuentes regulatorias públicas.",
+                                "h1":  "Tratamiento del cáncer de páncreas y terapia dirigida"
+                            },
+                     "fr":  {
+                                "description":  "Aperçu de l\u0027adénocarcinome pancréatique métastatique et des thérapies ciblées décrites dans les sources réglementaires publiques, dont les inhibiteurs de RAS.",
+                                "intro":  "L\u0027adénocarcinome du pancréas est la forme la plus fréquente de cancer du pancréas. Cette page résume les approches thérapeutiques décrites dans les sources réglementaires publiques.",
+                                "h1":  "Traitement du cancer du pancréas et thérapie ciblée"
+                            },
+                     "de":  {
+                                "description":  "Übersicht zum metastasierten Pankreasadenokarzinom und zu den in öffentlichen Zulassungsquellen beschriebenen zielgerichteten Therapien, einschließlich RAS-Inhibitoren.",
+                                "intro":  "Das Pankreasadenokarzinom ist die häufigste Form von Bauchspeicheldrüsenkrebs. Diese Seite fasst zusammen, wie Behandlungsansätze in öffentlichen Zulassungsquellen beschrieben werden.",
+                                "h1":  "Behandlung von Bauchspeicheldrüsenkrebs und zielgerichtete Therapie"
+                            }
+                 }
     },
     {
         "slug":  "diffuse-midline-glioma",
@@ -245,7 +321,43 @@
                        "brain stem glioma treatment",
                        "DIPG treatment",
                        "rare brain tumour therapy"
-                   ]
+                   ],
+        "i18n":  {
+                     "zh":  {
+                                "sections":  [
+                                                 {
+                                                     "h":  "关于 H3 K27M 突变弥漫性中线胶质瘤",
+                                                     "p":  "根据美国食品药品监督管理局（FDA）信息，携带 H3 K27M 突变的弥漫性中线胶质瘤是一种罕见且侵袭性强的肿瘤。FDA 将 2025 年的一项加速批准描述为该病首个系统治疗获批。"
+                                                 },
+                                                 {
+                                                     "h":  "所述疗法的作用方式",
+                                                     "p":  "公开监管资料将获批口服药物描述为蛋白酶激活剂，作用于多巴胺受体与线粒体蛋白酶 ClpP；来源指出该疗法可逆转 H3 K27 三甲基化缺失这一疾病特征。"
+                                                 },
+                                                 {
+                                                     "h":  "治疗决策在哪里作出",
+                                                     "p":  "批准状态、可及性及临床适用性因国家/地区而异。本页仅供信息参考，不构成专业医疗建议；如有仿制药相关问题，请联系我们。"
+                                                 }
+                                             ],
+                                "description":  "H3 K27M 突变弥漫性中线胶质瘤及公开监管资料所述系统治疗概览。仅提供标注来源的信息，不含推广内容。",
+                                "intro":  "弥漫性中线胶质瘤是一种主要发生于儿童和青少年的罕见脑肿瘤。本页汇总公开监管资料中对治疗选择的描述，并链接相关药品档案与标注来源的新闻。",
+                                "h1":  "弥漫性中线胶质瘤治疗与 H3 K27M"
+                            },
+                     "es":  {
+                                "description":  "Resumen del glioma difuso de línea media con mutación H3 K27M y las terapias sistémicas descritas en fuentes regulatorias públicas.",
+                                "intro":  "El glioma difuso de línea media es un tumor cerebral raro que afecta principalmente a niños y adultos jóvenes. Esta página resume la información regulatoria pública sobre sus opciones de tratamiento.",
+                                "h1":  "Tratamiento del glioma difuso de línea media y H3 K27M"
+                            },
+                     "fr":  {
+                                "description":  "Aperçu du gliome diffus de la ligne médiane avec mutation H3 K27M et des thérapies systémiques décrites dans les sources réglementaires publiques.",
+                                "intro":  "Le gliome diffus de la ligne médiane est une tumeur cérébrale rare touchant principalement les enfants et les jeunes adultes. Cette page résume les informations réglementaires publiques sur les options de traitement.",
+                                "h1":  "Traitement du gliome diffus de la ligne médiane et H3 K27M"
+                            },
+                     "de":  {
+                                "description":  "Übersicht zum H3-K27M-mutierten diffusen Mittellinien-Gliom und zu den in öffentlichen Zulassungsquellen beschriebenen systemischen Therapien.",
+                                "intro":  "Das diffuse Mittellinien-Gliom ist ein seltener Hirntumor, der vor allem bei Kindern und jungen Erwachsenen auftritt. Diese Seite fasst öffentliche Zulassungsinformationen zu Behandlungsoptionen zusammen.",
+                                "h1":  "Behandlung des diffusen Mittellinien-Glioms und H3 K27M"
+                            }
+                 }
     },
     {
         "slug":  "idh-mutant-glioma",
@@ -326,7 +438,43 @@
                        "low grade glioma targeted therapy",
                        "IDH1 IDH2 inhibitor",
                        "astrocytoma treatment"
-                   ]
+                   ],
+        "i18n":  {
+                     "zh":  {
+                                "sections":  [
+                                                 {
+                                                     "h":  "关于 IDH 突变 2 级胶质瘤",
+                                                     "p":  "根据美国食品药品监督管理局（FDA）信息，携带易感 IDH1 或 IDH2 突变的 2 级星形细胞瘤与少突胶质细胞瘤属于低级别胶质瘤。FDA 将 2024 年的一项批准描述为该患者群体首个系统治疗获批。"
+                                                 },
+                                                 {
+                                                     "h":  "IDH 抑制剂",
+                                                     "p":  "公开监管资料描述了一种口服异柠檬酸脱氢酶 1 和 2（IDH1/IDH2）抑制剂；这些酶在部分低级别胶质瘤中发生改变。来源描述其用于手术（包括活检或切除）之后。"
+                                                 },
+                                                 {
+                                                     "h":  "治疗决策在哪里作出",
+                                                     "p":  "批准状态、可及性及临床适用性因国家/地区而异。本页仅供信息参考，不构成专业医疗建议；如有仿制药相关问题，请联系我们。"
+                                                 }
+                                             ],
+                                "description":  "IDH 突变 2 级星形细胞瘤与少突胶质细胞瘤及公开监管资料所述靶向治疗概览。仅提供标注来源的信息，不含推广内容。",
+                                "intro":  "IDH 突变 2 级胶质瘤是一种生长缓慢的脑肿瘤。本页汇总公开监管资料中对治疗选择的描述，并链接本站相关药品档案。",
+                                "h1":  "IDH 突变胶质瘤治疗与靶向治疗"
+                            },
+                     "es":  {
+                                "description":  "Resumen del astrocitoma y oligodendroglioma de grado 2 con mutación IDH y las terapias dirigidas descritas en fuentes regulatorias públicas.",
+                                "intro":  "El glioma de grado 2 con mutación IDH es un tumor cerebral de crecimiento lento. Esta página resume las opciones de tratamiento descritas en fuentes regulatorias públicas.",
+                                "h1":  "Tratamiento del glioma con mutación IDH y terapia dirigida"
+                            },
+                     "fr":  {
+                                "description":  "Aperçu de l\u0027astrocytome et de l\u0027oligodendrogliome de grade 2 avec mutation IDH et des thérapies ciblées décrites dans les sources réglementaires publiques.",
+                                "intro":  "Le gliome de grade 2 avec mutation IDH est une tumeur cérébrale à croissance lente. Cette page résume les options de traitement décrites dans les sources réglementaires publiques.",
+                                "h1":  "Traitement du gliome avec mutation IDH et thérapie ciblée"
+                            },
+                     "de":  {
+                                "description":  "Übersicht zum IDH-mutierten Astrozytom und Oligodendrogliom Grad 2 sowie zu den in öffentlichen Zulassungsquellen beschriebenen zielgerichteten Therapien.",
+                                "intro":  "Das IDH-mutierte Gliom Grad 2 ist ein langsam wachsender Hirntumor. Diese Seite fasst die in öffentlichen Zulassungsquellen beschriebenen Behandlungsoptionen zusammen.",
+                                "h1":  "Behandlung von IDH-mutierten Gliomen und zielgerichtete Therapie"
+                            }
+                 }
     },
     {
         "slug":  "infectious-disease",
@@ -864,6 +1012,46 @@
                        "sotorasib KRAS G12C mechanism of action",
                        "KRAS G12C mutated metastatic colorectal cancer treatment",
                        "FDA approved KRAS G12C inhibitor overview"
+                   ]
+    },
+    {
+        "slug":  "bcl-2-inhibitors-blood-cancers",
+        "area":  "Oncology",
+        "pageKind":  "topic-cluster",
+        "locales":  [
+                        "en"
+                    ],
+        "entityType":  "MedicalEntity",
+        "title":  "BCL-2 inhibitors in blood cancers - public-source overview",
+        "description":  "A public-source overview of BCL-2 inhibitors in blood cancers, including venetoclax, FDA approval context and source links.",
+        "h1":  "BCL-2 inhibitors in blood cancers: mechanism and public-source overview",
+        "intro":  "This page indexes public-source information on BCL-2 inhibitors described in blood cancers, with recorded INN profiles, approval context and source links.",
+        "answer":  "BCL-2 inhibitors target an anti-apoptotic protein involved in blood cancers. According to the US Food and Drug Administration (FDA) approval package, venetoclax is described in combination with obinutuzumab for previously untreated adults with chronic lymphocytic leukaemia or small lymphocytic lymphoma. Approval and clinical appropriateness differ by country.",
+        "sections":  [
+                         {
+                             "h":  "What are BCL-2 inhibitors and how are they described in public sources?",
+                             "p":  "Venetoclax is described in the site INN profile as an oral BCL-2 inhibitor used in certain blood cancers. The FDA approval package describes venetoclax tablets in combination with obinutuzumab for previously untreated chronic lymphocytic leukaemia or small lymphocytic lymphoma."
+                         },
+                         {
+                             "h":  "Which approval context is described in public regulatory sources?",
+                             "p":  "According to the FDA approval package dated 15 May 2019, venetoclax in combination with obinutuzumab was approved for previously untreated patients with chronic lymphocytic leukaemia or small lymphocytic lymphoma. Approval status and clinical appropriateness differ by country."
+                         }
+                     ],
+        "drugs":  [
+                      "venetoclax"
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/208573Orig1s013Approv.pdf",
+        "reviewed":  "2026-12-26",
+        "topics":  [
+                       "BCL-2 inhibitors for blood cancer",
+                       "venetoclax BCL-2 inhibitor chronic lymphocytic leukaemia",
+                       "BCL-2 inhibitor small lymphocytic lymphoma",
+                       "oral BCL-2 inhibitor mechanism of action",
+                       "FDA approved BCL-2 inhibitor overview"
                    ]
     }
 ]

@@ -1,646 +1,661 @@
 {
-  "news": {
-    "zycubo-menkes-disease-fda-2026": {
-      "title": "La FDA aprueba Zycubo para la enfermedad de Menkes",
-      "summary": "La FDA de EE. UU. aprobó el histidinato de cobre para la enfermedad de Menkes, el primer tratamiento aprobado para este trastorno raro del metabolismo del cobre."
-    },
-    "adquey-atopic-dermatitis-fda-2026": {
-      "title": "La FDA aprueba Adquey para la dermatitis atópica",
-      "summary": "La FDA de EE. UU. aprobó el difamilast tópico, un inhibidor de PDE4, para la dermatitis atópica leve a moderada."
-    },
-    "bysanti-milsaperidone-fda-2026": {
-      "title": "La FDA aprueba Bysanti para la esquizofrenia y el trastorno bipolar I",
-      "summary": "La FDA de EE. UU. aprobó la milsaperidona para la esquizofrenia y para los episodios maníacos o mixtos asociados al trastorno bipolar I."
-    },
-    "loargys-arginase-1-deficiency-fda-2026": {
-      "title": "La FDA aprueba Loargys para la deficiencia de arginasa 1",
-      "summary": "La FDA de EE. UU. aprobó la pegzilarginasa-nbln para la hiperargininemia causada por deficiencia de arginasa 1, junto con una dieta baja en proteínas."
-    },
-    "yuviwel-achondroplasia-fda-2026": {
-      "title": "La FDA aprueba Yuviwel para la acondroplasia",
-      "summary": "La FDA de EE. UU. aprobó la navepegritida para el crecimiento lineal en niños de dos años o más con acondroplasia y cartílagos de crecimiento aún abiertos."
-    },
-    "icotyde-plaque-psoriasis-fda-2026": {
-      "title": "La FDA aprueba Icotyde para la psoriasis en placas",
-      "summary": "La FDA de EE. UU. aprobó el icotrokinra oral, un péptido antagonista del receptor de IL-23, para la psoriasis en placas de moderada a grave en pacientes de 12 años o más."
-    },
-    "lynavoy-pbc-pruritus-fda-2026": {
-      "title": "La FDA aprueba Lynavoy para el prurito relacionado con PBC",
-      "summary": "La FDA de EE. UU. aprobó el linerixibat para el prurito colestático asociado a la colangitis biliar primaria."
-    },
-    "avlayah-hunter-syndrome-fda-2026": {
-      "title": "La FDA aprueba Avlayah para el síndrome de Hunter",
-      "summary": "La FDA de EE. UU. aprobó la tividenofusp alfa-eknm, una terapia de sustitución enzimática, para la mucopolisacaridosis II (síndrome de Hunter)."
-    },
-    "lifyorli-ovarian-cancer-fda-2026": {
-      "title": "La FDA aprueba Lifyorli para el cáncer de ovario resistente al platino",
-      "summary": "La FDA de EE. UU. aprobó el relacorilant para el cáncer de ovario, de trompa de Falopio o peritoneal primario resistente al platino, tras una a tres líneas previas que incluían bevacizumab."
-    },
-    "awiqli-insulin-icodec-fda-2026": {
-      "title": "La FDA aprueba Awiqli, una insulina basal semanal",
-      "summary": "La FDA de EE. UU. aprobó la insulina icodec-abae, una insulina basal de administración semanal, para el control glucémico en adultos con diabetes tipo 2."
-    },
-    "foundayo-orforglipron-fda-2026": {
-      "title": "La FDA aprueba Foundayo para el control del peso a largo plazo",
-      "summary": "La FDA de EE. UU. aprobó el orforglipron oral, un agonista del receptor de GLP-1, para el control del peso a largo plazo en adultos con obesidad o sobrepeso y comorbilidades."
-    },
-    "idvynso-hiv-1-fda-2026": {
-      "title": "La FDA aprueba Idvynso como pauta para HIV-1",
-      "summary": "La FDA de EE. UU. aprobó la combinación de doravirina e islatravir como pauta alternativa completa para adultos con HIV-1 virológicamente suprimidos."
-    },
-    "veppanu-vepdegestrant-fda-2026": {
-      "title": "La FDA aprueba Veppanu para el cáncer de mama con mutación ESR1",
-      "summary": "La FDA de EE. UU. aprobó el vepdegestrant para el cáncer de mama avanzado o metastásico con mutación ESR1, RE positivo y HER2 negativo, tras terapia endocrina."
-    },
-    "beqalzi-sonrotoclax-fda-2026": {
-      "title": "La FDA aprueba Beqalzi para el linfoma de células del manto recidivante",
-      "summary": "La FDA de EE. UU. aprobó el sonrotoclax para el linfoma de células del manto recidivante o refractario tras al menos dos líneas previas que incluían un inhibidor de BTK."
-    },
-    "baxfendy-baxdrostat-fda-2026": {
-      "title": "La FDA aprueba Baxfendy para la hipertensión",
-      "summary": "La FDA de EE. UU. aprobó el baxdrostat junto con otros antihipertensivos para el tratamiento de la hipertensión."
-    },
-    "hepcludex-bulevirtide-fda-2026": {
-      "title": "La FDA aprueba Hepcludex para la hepatitis D crónica",
-      "summary": "La FDA de EE. UU. aprobó el bulevirtida-gmod para la hepatitis D crónica en pacientes sin cirrosis o con cirrosis compensada."
-    },
-    "decnupaz-bpdcn-fda-2026": {
-      "title": "La FDA aprueba Decnupaz para BPDCN",
-      "summary": "La FDA de EE. UU. aprobó el pivekimab sunirina-pvzy para el neoplasma blástico de células dendríticas plasmocitoides."
-    },
-    "xocova-ensitrelvir-fda-2026": {
-      "title": "La FDA aprueba Xocova para la profilaxis postexposición de COVID-19",
-      "summary": "La FDA de EE. UU. aprobó el ensitrelvir para la profilaxis postexposición de COVID-19 tras el contacto con una persona infectada."
-    },
-    "utebzi-tebipenem-fda-2026": {
-      "title": "La FDA aprueba Utebzi para la infección urinaria complicada",
-      "summary": "La FDA de EE. UU. aprobó el tebipenem pivoxil oral para la infección urinaria complicada, incluida la pielonefritis, en adultos."
-    },
-    "lipfendra-enlicitide-fda-2026": {
-      "title": "La FDA aprueba Lipfendra para reducir el colesterol LDL",
-      "summary": "La FDA de EE. UU. aprobó el enlicitida decanoato oral, un inhibidor de PCSK9, para reducir el colesterol LDL."
-    },
-    "orzeyful-oveporexton-fda-2026": {
-      "title": "La FDA aprueba Orzeyful para la narcolepsia tipo 1",
-      "summary": "La FDA de EE. UU. aprobó el oveporexton para la narcolepsia tipo 1."
-    },
-    "rasonque-daraxonrasib-fda-2026": {
-      "title": "La FDA aprueba Rasonque para el cáncer de páncreas metastásico",
-      "summary": "La FDA de EE. UU. aprobó el daraxonrasib para el cáncer de páncreas metastásico."
-    },
-    "mimrylo-rusfertide-fda-2026": {
-      "title": "La FDA aprueba Mimrylo para la policitemia vera",
-      "summary": "La FDA de EE. UU. aprobó el rusfertida para la eritrocitosis en adultos con policitemia vera."
-    },
-    "sunharbo-asundexian-fda-2026": {
-      "title": "La FDA aprueba Sunharbo, el primer inhibidor de FXIa para la prevención de ictus",
-      "summary": "La FDA de EE. UU. aprobó el asundexian para reducir el riesgo de ictus tras un ictus isquémico no cardioembólico leve a moderado reciente o un AIT de alto riesgo; es el primer inhibidor del factor XIa aprobado."
-    },
-    "velexbru-tirabrutinib-fda-2026": {
-      "title": "La FDA concede aprobación acelerada a Velexbru para el linfoma primario del sistema nervioso central",
-      "summary": "La FDA de EE. UU. concedió la aprobación acelerada al tirabrutinib para el linfoma primario del sistema nervioso central tras al menos una línea previa que incluía metotrexato en dosis altas."
-    },
-    "datroway-datopotamab-fda-2025": {
-      "title": "La FDA aprueba Datroway para el cáncer de mama RH positivo",
-      "summary": "La FDA de EE. UU. aprobó el datopotamab deruxtecán-dlnk para el cáncer de mama no resecable o metastásico RH positivo y HER2 negativo, tras terapia endocrina y quimioterapia."
-    },
-    "journavx-suzetrigine-fda-2025": {
-      "title": "La FDA aprueba Journavx, un tratamiento no opioide para el dolor agudo",
-      "summary": "La FDA de EE. UU. aprobó la suzetrigina para el dolor agudo de moderado a intenso, el primer tratamiento no opioide con este nuevo mecanismo."
-    },
-    "gomekli-mirdametinib-fda-2025": {
-      "title": "La FDA aprueba Gomekli para la neurofibromatosis tipo 1",
-      "summary": "La FDA de EE. UU. aprobó el mirdametinib para la neurofibromatosis tipo 1 con neurofibromas plexiformes sintomáticos no susceptibles de resección completa."
-    },
-    "blujepa-gepotidacin-fda-2025": {
-      "title": "La FDA aprueba Blujepa para la infección urinaria no complicada",
-      "summary": "La FDA de EE. UU. aprobó la gepotidacina, un antibiótico de la clase de las triazaacenaftilenas, para la infección urinaria no complicada."
-    },
-    "qfitlia-fitusiran-fda-2025": {
-      "title": "La FDA aprueba Qfitlia para la hemofilia A o B",
-      "summary": "La FDA de EE. UU. aprobó el fitusiran para prevenir o reducir las hemorragias en la hemofilia A o B, con o sin inhibidores."
-    },
-    "penpulimab-nasopharyngeal-fda-2025": {
-      "title": "La FDA aprueba el penpulimab para el carcinoma nasofaríngeo recurrente",
-      "summary": "La FDA de EE. UU. aprobó el penpulimab-kcqx con platino y gemcitabina para el carcinoma nasofaríngeo no queratinizante recurrente o metastásico."
-    },
-    "avmapki-fakzynja-ovarian-fda-2025": {
-      "title": "La FDA aprueba el coenvase Avmapki Fakzynja para el cáncer de ovario",
-      "summary": "La FDA de EE. UU. aprobó la avutometinib con defactinib para el cáncer de ovario seroso de grado bajo recurrente con mutación KRAS."
-    },
-    "emrelis-telisotuzumab-fda-2025": {
-      "title": "La FDA aprueba Emrelis para el NSCLC con expresión alta de c-Met",
-      "summary": "La FDA de EE. UU. aprobó el telisotuzumab vedotina-tllv para el NSCLC no escamoso con alta expresión de c-Met tras terapia sistémica previa."
-    },
-    "enflonsia-clesrovimab-fda-2025": {
-      "title": "La FDA aprueba Enflonsia para la enfermedad por VRS en lactantes",
-      "summary": "La FDA de EE. UU. aprobó el clesrovimab-cfor para la prevención de la enfermedad del tracto respiratorio inferior por VRS en recién nacidos y lactantes durante su primera temporada de VRS."
-    },
-    "zegfrovy-sunvozertinib-fda-2025": {
-      "title": "La FDA aprueba Zegfrovy para el NSCLC con inserción en el exón 20 de EGFR",
-      "summary": "La FDA de EE. UU. aprobó el sunvozertinib para el NSCLC con mutación por inserción en el exón 20 de EGFR tras progresión con quimioterapia basada en platino."
-    },
-    "anzupgo-delgocitinib-fda-2025": {
-      "title": "La FDA aprueba Anzupgo para el eccema crónico de manos",
-      "summary": "La FDA de EE. UU. aprobó el delgocitinib para el eccema crónico de manos de moderado a grave cuando los corticosteroides tópicos no son adecuados o resultan insuficientes."
-    },
-    "modeyso-dordaviprone-fda-2025": {
-      "title": "La FDA aprueba Modeyso para el glioma con mutación H3 K27M",
-      "summary": "La FDA de EE. UU. aprobó el dordaviprone para el glioma difuso de línea media con mutación H3 K27M tras progresión con terapia previa."
-    },
-    "brinsupri-brensocatib-fda-2025": {
-      "title": "La FDA aprueba Brinsupri para la bronquiectasia no fibrosis quística",
-      "summary": "La FDA de EE. UU. aprobó el brensocatib, el primer inhibidor de DPP1, para la bronquiectasia no asociada a fibrosis quística."
-    },
-    "dawnzera-donidalorsen-fda-2025": {
-      "title": "La FDA aprueba Dawnzera para el angioedema hereditario",
-      "summary": "La FDA de EE. UU. aprobó el donidalorsen para la profilaxis de los ataques de angioedema hereditario."
-    },
-    "keytruda-qlex-fda-2025": {
-      "title": "La FDA aprueba la formulación subcutánea Keytruda Qlex",
-      "summary": "La FDA de EE. UU. aprobó el pembrolizumab con berahyaluronidasa alfa como formulación subcutánea de las indicaciones ya aprobadas del pembrolizumab intravenoso."
-    },
-    "inluriyo-imlunestrant-fda-2025": {
-      "title": "La FDA aprueba Inluriyo para el cáncer de mama con mutación ESR1",
-      "summary": "La FDA de EE. UU. aprobó el imlunestrant para el cáncer de mama avanzado o metastásico con mutación ESR1, RE positivo y HER2 negativo, tras terapia endocrina."
-    },
-    "lynkuet-elinzanetant-fda-2025": {
-      "title": "La FDA aprueba Lynkuet para los síntomas vasomotores de la menopausia",
-      "summary": "La FDA de EE. UU. aprobó el elinzanetant para los síntomas vasomotores de moderados a graves asociados a la menopausia."
-    },
-    "voyxact-sibeprenlimab-fda-2025": {
-      "title": "La FDA aprueba Voyxact para la nefropatía por IgA",
-      "summary": "La FDA de EE. UU. aprobó el sibeprenlimab-szsi para reducir la proteinuria en adultos con nefropatía por IgA primaria."
-    },
-    "aumseqa-aumolertinib-chmp-2026": {
-      "title": "El CHMP recomienda Aumseqa para el cáncer de pulmón no microcítico",
-      "summary": "El CHMP de la EMA recomendó la aumolertinib para su aprobación en adultos con cáncer de pulmón no microcítico."
-    },
-    "baxfendy-chmp-hypertension-2026": {
-      "title": "El CHMP recomienda Baxfendy para la hipertensión no controlada",
-      "summary": "El CHMP de la EMA recomendó el baxdrostat para su aprobación en adultos con hipertensión no controlada."
-    },
-    "zybrivo-sintilimab-chmp-2026": {
-      "title": "El CHMP recomienda Zybrivo para el NSCLC no escamoso",
-      "summary": "El CHMP de la EMA recomendó el sintilimab con pemetrexed y platino para el tratamiento de primera línea del NSCLC no escamoso sin alteraciones de EGFR ni ALK."
-    },
-    "garzulys-insulin-aspart-chmp-2026": {
-      "title": "El CHMP recomienda el biosimilar Garzulys de insulina asparta",
-      "summary": "El CHMP de la EMA recomendó un biosimilar de insulina asparta para la diabetes a partir del año de edad."
-    },
-    "donrafylix-insulin-aspart-chmp-2026": {
-      "title": "El CHMP recomienda el biosimilar Donrafylix de insulina asparta",
-      "summary": "El CHMP de la EMA emitió una opinión positiva para un segundo biosimilar de insulina asparta para la diabetes a partir del año de edad."
-    },
-    "fondaparinux-evumed-chmp-2026": {
-      "title": "El CHMP recomienda el fondaparinux Evumed",
-      "summary": "El CHMP de la EMA recomendó un genérico de fondaparinux sódico para la prevención de ETE y el tratamiento de TVP y EP."
-    },
-    "ruxolitinib-krka-chmp-2026": {
-      "title": "El CHMP recomienda el ruxolitinib Krka",
-      "summary": "El CHMP de la EMA recomendó un genérico de ruxolitinib para la mielofibrosis, la policitemia vera y la EICH."
-    },
-    "gazyvaro-sle-chmp-2026": {
-      "title": "El CHMP recomienda Gazyvaro para el lupus eritematoso sistémico",
-      "summary": "El CHMP de la EMA recomendó ampliar el obinutuzumab a adultos con lupus eritematoso sistémico activo de moderado a grave."
-    },
-    "isturisa-cushing-chmp-2026": {
-      "title": "El CHMP recomienda Isturisa para niños con síndrome de Cushing",
-      "summary": "El CHMP de la EMA recomendó ampliar el osilodrostat a niños y adolescentes de seis años o más con síndrome de Cushing endógeno."
-    },
-    "cosentyx-hs-chmp-2026": {
-      "title": "El CHMP recomienda Cosentyx para la hidradenitis supurativa adolescente",
-      "summary": "El CHMP de la EMA emitió una opinión positiva para ampliar el secukinumab a adolescentes de 12 años o más con hidradenitis supurativa de moderada a grave."
-    },
-    "dapivirine-ring-100mg-chmp-2026": {
-      "title": "El CHMP recomienda el anillo vaginal de 100 mg de dapivirina",
-      "summary": "En el marco del procedimiento EU-M4All, el CHMP recomendó un anillo vaginal de 100 mg de dapivirina que permite una sustitución cada tres meses."
-    },
-    "kemsu-chmp-refusal-2026": {
-      "title": "El CHMP mantiene el rechazo de KemSu para el dolor agudo pediátrico",
-      "summary": "Tras un reexamen, el CHMP mantuvo su rechazo del sufentanilo y la ketamina para el dolor agudo en niños de uno a 18 años."
-    },
-    "meplyffa-chmp-refusal-2026": {
-      "title": "El CHMP mantiene el rechazo de Meplyffa para la enfermedad de Niemann-Pick tipo C",
-      "summary": "Tras un reexamen, el CHMP mantuvo su rechazo del arimoclomol para la enfermedad de Niemann-Pick tipo C a partir de los dos años."
-    },
-    "amlypave-withdrawal-chmp-2026": {
-      "title": "El solicitante retira la solicitud de Amlypave",
-      "summary": "El solicitante retiró la solicitud inicial de comercialización del anselamimab en la amiloidosis de cadenas ligeras kappa."
-    },
-    "qezzaqar-withdrawal-chmp-2026": {
-      "title": "El solicitante retira la solicitud de Qezzaqar",
-      "summary": "El solicitante retiró la solicitud inicial de comercialización del catequentinib en el leiomiosarcoma y el sarcoma sinovial."
-    },
-    "mounjaro-dhpc-chmp-2026": {
-      "title": "El CHMP emite una DHPC sobre Mounjaro y los anticonceptivos orales",
-      "summary": "El CHMP recomendó una comunicación directa a los profesionales sanitarios sobre la tirzepatida y su posible impacto en la fiabilidad de los anticonceptivos orales."
-    },
-    "ambelvist-gadoquatrane-chmp-2026": {
-      "title": "El CHMP recomienda el agente de contraste Ambelvist",
-      "summary": "El CHMP de la EMA recomendó el gadoquatrano para la RM con realce de contraste en adultos y niños de todas las edades."
-    },
-    "beqalzi-chmp-mcl-2026": {
-      "title": "El CHMP recomienda la aprobación condicional de Beqalzi",
-      "summary": "El CHMP de la EMA recomendó la aprobación condicional del sonrotoclax para el linfoma de células del manto recidivante o refractario tras terapia con anti-CD20 e inhibidor de BTK."
-    },
-    "lipfendra-chmp-2026": {
-      "title": "El CHMP recomienda Lipfendra para la hipercolesterolemia",
-      "summary": "El CHMP de la EMA recomendó el enlicitida oral para adultos con hipercolesterolemia primaria o dislipidemia mixta."
-    },
-    "secorzio-chmp-2026": {
-      "title": "El CHMP recomienda Secorzio, una segunda solicitud de enlicitida",
-      "summary": "El CHMP de la EMA emitió una opinión positiva para una segunda solicitud relativa al mismo principio activo, enlicitida."
-    },
-    "mflusiva-mrna-flu-chmp-2026": {
-      "title": "El CHMP recomienda la vacuna de ARNm mFlusiva contra la gripe",
-      "summary": "El CHMP de la EMA recomendó una vacuna de ARNm contra la gripe para la prevención de la gripe estacional en personas de 50 años o más."
-    },
-    "pasatru-fop-chmp-2026": {
-      "title": "El CHMP recomienda Pasatru, la primera terapia de la UE para la FOP",
-      "summary": "El CHMP de la EMA recomendó el garetosmab como primer medicamento de la UE para la prevención de la osificación heterotópica en la fibrodisplasia osificante progresiva."
-    },
-    "tachymist-etripamil-chmp-2026": {
-      "title": "El CHMP recomienda Tachymist para la taquicardia supraventricular paroxística",
-      "summary": "El CHMP de la EMA recomendó el etripamil para convertir la taquicardia supraventricular paroxística a ritmo sinusal en adultos."
-    },
-    "talemqi-taletrectinib-chmp-2026": {
-      "title": "El CHMP recomienda Talemqi para el NSCLC ROS1 positivo",
-      "summary": "El CHMP de la EMA recomendó el taletrectinib para adultos con cáncer de pulmón no microcítico avanzado ROS1 positivo."
-    },
-    "yorlivi-norucholic-chmp-2026": {
-      "title": "El CHMP recomienda Yorlivi para la colangitis esclerosante primaria",
-      "summary": "El CHMP de la EMA recomendó la aprobación condicional del ácido norucólico para adultos con colangitis esclerosante primaria de conductos grandes y tratamiento existente insuficiente."
-    },
-    "bevqolva-bevacizumab-chmp-2026": {
-      "title": "El CHMP recomienda el biosimilar Bevqolva de bevacizumab",
-      "summary": "El CHMP de la EMA recomendó un biosimilar de bevacizumab para adultos con cáncer avanzado o metastásico."
-    },
-    "pimjetmi-pimicotinib-chmp-negative-2026": {
-      "title": "El CHMP emite una opinión negativa para Pimjetmi",
-      "summary": "El CHMP de la EMA emitió una opinión negativa para el pimicotinib en el tumor de células gigantes de la vaina tendinosa en pacientes de 12 años o más."
-    },
-    "gazyvaro-membranous-nephropathy-chmp-2026": {
-      "title": "El CHMP recomienda Gazyvaro para la nefropatía membranosa",
-      "summary": "El CHMP de la EMA recomendó ampliar el obinutuzumab a adultos con riesgo medio a alto de progresión de la nefropatía membranosa primaria."
-    },
-    "verquvo-withdrawal-chmp-2026": {
-      "title": "El solicitante retira la variación de Verquvo para insuficiencia cardíaca",
-      "summary": "Se retiró una solicitud para modificar el uso del vericiguat en la insuficiencia cardíaca crónica."
-    },
-    "nmpa-orforglipron-2026": {
-      "title": "La NMPA aprueba los comprimidos de orforglipron cálcico para el control del peso",
-      "summary": "La NMPA de China aprobó los comprimidos de orforglipron cálcico, un medicamento innovador de clase 1, para el control del peso en adultos a largo plazo."
-    },
-    "nmpa-imipenem-cilastatin-fonobactam-2026": {
-      "title": "La NMPA aprueba la combinación imipenem cilastatina relebactam",
-      "summary": "La NMPA de China aprobó el imipenem cilastatina sódico y fonobactam para inyección, una combinación de betalactámico e inhibidor de betalactamasa de clase 1."
-    },
-    "nmpa-bepirovirsen-2026": {
-      "title": "La NMPA aprueba el bepirovirsen sódico para la hepatitis B crónica",
-      "summary": "La NMPA de China aprobó la inyección de bepirovirsen sódico mediante revisión prioritaria para la cura funcional de la hepatitis B crónica en determinadas poblaciones de adultos."
-    },
-    "nmpa-linerixibat-2026": {
-      "title": "La NMPA aprueba el linerixibat para el prurito de la CBP",
-      "summary": "La NMPA de China aprobó los comprimidos de linerixibat mediante revisión prioritaria para el prurito colestático en adultos con colangitis biliar primaria."
-    },
-    "nmpa-contezolid-2026": {
-      "title": "La NMPA aprueba la inyección de contezolid para la infección de piel",
-      "summary": "La NMPA de China aprobó el contezolid inyectable para las infecciones complicadas de piel y tejidos blandos causadas por organismos sensibles."
-    },
-    "nmpa-deuterated-baloxavir-2026": {
-      "title": "La NMPA aprueba los comprimidos deuterados de baloxavir marboxil",
-      "summary": "La NMPA de China aprobó los comprimidos deuterados de baloxavir marboxil para la gripe A y B no complicada en pacientes previamente sanos de 12 años o más."
-    },
-    "nmpa-sovelitinib-2026": {
-      "title": "La NMPA aprueba los comprimidos de sovelitinib",
-      "summary": "La NMPA de China aprobó los comprimidos de acetato de sovelitinib, un medicamento innovador inhibidor de Syk de clase 1."
-    },
-    "nmpa-enoglutide-2026": {
-      "title": "La NMPA aprueba la inyección de enoglutide",
-      "summary": "La NMPA de China aprobó la inyección de enoglutide, un medicamento innovador de clase 1 en el ámbito metabólico, en January 2026."
-    },
-    "nmpa-relafalp-alfa-2026": {
-      "title": "La NMPA aprueba la inyección de relafalp alfa",
-      "summary": "La NMPA de China aprobó la inyección de relafalp alfa, un medicamento innovador de clase 1, en January 2026."
-    },
-    "nmpa-libevitama-2026": {
-      "title": "La NMPA aprueba la inyección de libevitama",
-      "summary": "La NMPA de China aprobó la inyección de libevitama, un medicamento biológico innovador de clase 1, en January 2026."
-    },
-    "nmpa-plurasiran-2026": {
-      "title": "La NMPA aprueba la inyección de plurasiran sódico",
-      "summary": "La NMPA de China aprobó la inyección de plurasiran sódico, un medicamento de ácidos nucleicos de clase 1, en January 2026."
-    },
-    "nmpa-vusolizumab-2026": {
-      "title": "La NMPA aprueba la inyección de vusolizumab",
-      "summary": "La NMPA de China aprobó la inyección de vusolizumab, un medicamento biológico innovador de clase 1, en April 2026."
-    },
-    "nmpa-andaitinib-2026": {
-      "title": "La NMPA aprueba las cápsulas de andaitinib",
-      "summary": "La NMPA de China aprobó las cápsulas de benzamida andaitinib, un medicamento oncológico dirigido de clase 1, en April 2026."
-    },
-    "nmpa-bezoselutinib-2026": {
-      "title": "La NMPA aprueba los comprimidos de bezoselutinib",
-      "summary": "La NMPA de China aprobó los comprimidos de bezoselutinib, un medicamento oncológico dirigido de clase 1, en April 2026."
-    },
-    "who-cervavac-pq-2026": {
-      "title": "WHO precalifica la vacuna tetravalente contra el VPH CERVAVAC",
-      "summary": "WHO incluyó CERVAVAC, una vacuna tetravalente contra el VPH, en su lista de productos precalificados, lo que la hace elegible para adquisiciones de la ONU."
-    },
-    "who-biosimilar-glargine-pq-2026": {
-      "title": "WHO precalifica el primer biosimilar de insulina glargina",
-      "summary": "WHO precalificó un producto biosimilar de insulina glargina 100 U/mL mediante una vía de revisión simplificada basada en la aprobación de la EMA."
-    },
-    "who-moxifloxacin-getz-pq-2026": {
-      "title": "WHO precalifica el comprimido de moxifloxacino de Getz",
-      "summary": "WHO precalificó el comprimido de clorhidrato de moxifloxacino 400 mg de Getz Pharma para su uso en pautas combinadas contra la tuberculosis multirresistente."
-    },
-    "who-nirmatrelvir-ritonavir-cipla-pq-2026": {
-      "title": "WHO precalifica el co-blíster de nirmatrelvir y ritonavir de Cipla",
-      "summary": "WHO precalificó un producto en co-blíster de nirmatrelvir 150 mg y ritonavir 100 mg para pacientes con COVID-19 no grave y alto riesgo de progresión."
-    },
-    "who-primaquine-paediatric-pq-2026": {
-      "title": "WHO precalifica los productos pediátricos de primaquina de Macleods",
-      "summary": "WHO precalificó comprimidos pediátricos de primaquina de 2,5 mg, 5 mg y 7,5 mg para la prevención de recaídas en el paludismo por Plasmodium vivax y ovale."
-    },
-    "who-pretomanid-api-cpq-2026": {
-      "title": "WHO emite un certificado CPQ para el principio activo pretomanida",
-      "summary": "WHO emitió un certificado de precalificación para el principio activo pretomanida, un componente de las pautas BPaL y BPaLM para la tuberculosis resistente a fármacos."
-    },
-    "who-tumaini-ebola-trial-2026": {
-      "title": "WHO lanza el ensayo plataforma Tumaini sobre la vacuna contra el ébola",
-      "summary": "WHO informó del inicio del ensayo plataforma adaptativo Tumaini de fase 2 y 3 en la República Democrática del Congo para candidatos contra el virus de Bundibugyo, entre ellos Ervebo, ChAdOx1 y mRNA-1469."
-    },
-    "who-insulin-master-file-analogues-2026": {
-      "title": "WHO amplía el piloto del expediente maestro de insulina a los análogos",
-      "summary": "WHO amplió su piloto del expediente maestro de insulina, establecido en 2023 para la insulina humana, a los análogos de insulina para mejorar el acceso en países de menores ingresos."
-    },
-    "who-sinovac-influenza-pq-2026": {
-      "title": "La vacuna trivalente contra la gripe de Sinovac recibe la precalificación de WHO",
-      "summary": "WHO precalificó la vacuna trivalente de virus fraccionado contra la gripe de Sinovac, el cuarto producto vacunal de la empresa precalificado por WHO."
-    },
-    "ekitna-bezuclastinib-fda-2026": {
-      "title": "La FDA aprueba Ekitna con sunitinib para los GIST",
-      "summary": "La FDA de EE. UU. aprobó el bezuclastinib con sunitinib para los tumores del estroma gastrointestinal."
-    },
-    "welgemda-ribitol-fda-2026": {
-      "title": "La FDA aprueba Welgemda para la distrofia muscular de cinturas",
-      "summary": "La FDA de EE. UU. aprobó el ribitol para la distrofia muscular de cinturas tipo 2I y R9, la primera terapia aprobada para estas afecciones."
-    },
-    "livsayis-cemdisiran-fda-2026": {
-      "title": "La FDA aprueba Livsayis para la miastenia gravis generalizada",
-      "summary": "La FDA de EE. UU. aprobó el cemdisiran para la miastenia gravis generalizada."
-    },
-    "infilbray-venglustat-fda-2026": {
-      "title": "La FDA aprueba Infilbray para la enfermedad de Gaucher tipo 3",
-      "summary": "La FDA de EE. UU. aprobó el venglustat para las manifestaciones neurológicas de la enfermedad de Gaucher tipo 3."
-    },
-    "lembaz-adrabetadex-fda-2026": {
-      "title": "La FDA aprueba Lembaz para la enfermedad de Niemann-Pick tipo C",
-      "summary": "La FDA de EE. UU. aprobó el adrabetadex para la enfermedad de Niemann-Pick tipo C."
-    }
-  },
-  "drugs": {
-    "bictegravir-emtricitabine-tenofovir-alafenamide": {
-      "intro": "Una combinación oral de dosis fija de un inhibidor de la transferencia de hebra de integrasa y dos inhibidores nucleósidos de la transcriptasa inversa, utilizada en pautas de tratamiento del HIV-1.",
-      "use": "El catálogo público del fabricante de origen incluye esta combinación como parte de una pauta completa para adultos y pacientes pediátricos con un peso de al menos 14 kg."
-    },
-    "orforglipron": {
-      "intro": "Un agonista del receptor de GLP-1 de pequeña molécula administrado por vía oral, descrito en materiales públicos del fabricante para el control del peso.",
-      "use": "El catálogo de la fuente describe el orforglipron para su uso junto con una dieta reducida en calorías y una mayor actividad física en adultos con obesidad o sobrepeso."
-    },
-    "daraxonrasib": {
-      "intro": "Un inhibidor oral de Ras de pequeña molécula descrito en el catálogo de la fuente como candidato en desarrollo para el cáncer de páncreas.",
-      "use": "La información pública del fabricante incluye el daraxonrasib en su reciente gama oncológica; la situación de aprobación varía según la jurisdicción."
-    },
-    "dordaviprone": {
-      "intro": "Un agonista oral de receptores de dopamina de pequeña molécula y activador de ClpP estudiado en la investigación de tumores cerebrales.",
-      "use": "El catálogo de la fuente incluye el dordaviprone en su reciente gama oncológica; la situación regulatoria debe verificarse con la ficha local."
-    },
-    "sotorasib": {
-      "intro": "Un inhibidor selectivo oral de KRAS G12C utilizado en oncología de precisión.",
-      "use": "El catálogo del fabricante de origen enumera el sotorasib para determinados contextos de cáncer de pulmón no microcítico y cáncer colorrectal metastásico con mutación KRAS G12C."
-    },
-    "mobocertinib": {
-      "intro": "Un inhibidor oral de tirosina quinasa diseñado para alteraciones por inserción en el exón 20 de EGFR.",
-      "use": "La información pública del fabricante describe el mobocertinib para el cáncer de pulmón no microcítico asociado a mutaciones por inserción en el exón 20 de EGFR."
-    },
-    "selumetinib": {
-      "intro": "Un inhibidor oral de MEK1/2 utilizado en el manejo de la neurofibromatosis tipo 1.",
-      "use": "El catálogo de la fuente enumera el selumetinib para pacientes adultos y pediátricos con neurofibromatosis tipo 1."
-    },
-    "stiripentol": {
-      "intro": "Un medicamento antiepiléptico oral utilizado como terapia coadyuvante en el síndrome de Dravet.",
-      "use": "El fabricante de origen describe el stiripentol para episodios convulsivos asociados al síndrome de Dravet en pacientes a partir de los seis meses de edad que también toman clobazam."
-    },
-    "fidaxomicin": {
-      "intro": "Un antibiótico macrólido oral de espectro estrecho activo frente a Clostridioides difficile.",
-      "use": "El catálogo de la fuente enumera la fidaxomicina para la diarrea causada por la infección por Clostridioides difficile."
-    },
-    "vigabatrin": {
-      "intro": "Un inhibidor oral de la GABA transaminasa utilizado como tratamiento coadyuvante de convulsiones refractarias.",
-      "use": "La información pública del fabricante describe la vigabatrina para convulsiones parciales complejas refractarias y para espasmos infantiles en los grupos de edad indicados."
-    },
-    "entrectinib": {
-      "intro": "Un inhibidor oral de TRK y ROS1 utilizado en tumores con alteraciones genéticas específicas.",
-      "use": "El catálogo de la fuente enumera el entrectinib para determinados cánceres de pulmón y otros tumores sólidos con las alteraciones genéticas correspondientes."
-    },
-    "upadacitinib": {
-      "intro": "Un inhibidor selectivo oral de JAK1 utilizado en varias afecciones inflamatorias.",
-      "use": "El fabricante de origen enumera el upadacitinib para la artritis idiopática juvenil poliarticular activa y la artritis psoriásica en los grupos de edad indicados."
-    },
-    "erdafitinib": {
-      "intro": "Un inhibidor oral de tirosina quinasa pan-FGFR utilizado en el cáncer urotelial.",
-      "use": "El catálogo de la fuente describe el erdafitinib para pacientes adultos con carcinoma urotelial localmente avanzado o metastásico."
-    },
-    "alpelisib": {
-      "intro": "Un inhibidor oral de la PI3K alfa utilizado en el cáncer de mama con alteración de PIK3CA y en el espectro de sobrecrecimiento relacionado.",
-      "use": "La información pública del fabricante enumera el alpelisib para determinados cánceres de mama avanzados o metastásicos y para el espectro de sobrecrecimiento relacionado con PIK3CA."
-    },
-    "anamorelin": {
-      "intro": "Un agonista oral del receptor de grelina investigado para la caquexia cancerosa.",
-      "use": "El catálogo de la fuente enumera el anamorelin para pacientes adultos con caquexia cancerosa asociada a varios tumores sólidos."
-    },
-    "mitotane": {
-      "intro": "Un agente adrenolítico oral utilizado en el carcinoma adrenocortical.",
-      "use": "El fabricante de origen describe el mitotano para el carcinoma adrenocortical no resecable, funcional o no funcional."
-    },
-    "capmatinib": {
-      "intro": "Un inhibidor oral de MET utilizado en el cáncer de pulmón no microcítico con salto del exón 14 de MET.",
-      "use": "El catálogo de la fuente enumera el capmatinib para pacientes cuyos tumores presentan mutaciones con salto del exón 14 de MET."
-    },
-    "venetoclax": {
-      "intro": "Un inhibidor oral de BCL-2 utilizado en determinadas neoplasias hematológicas.",
-      "use": "La información pública del fabricante describe el venetoclax para pacientes adultos con leucemia linfocítica crónica o linfoma linfocítico pequeño."
-    },
-    "pemigatinib": {
-      "intro": "Un inhibidor oral de FGFR1-3 utilizado en el colangiocarcinoma con alteraciones de FGFR2.",
-      "use": "El catálogo de la fuente enumera el pemigatinib para enfermedad localmente avanzada o metastásica no resecable tratada previamente con alteraciones de FGFR2."
-    },
-    "selpercatinib": {
-      "intro": "Un inhibidor oral altamente selectivo de RET utilizado en tumores con alteración de RET.",
-      "use": "El fabricante de origen enumera el selpercatinib para el cáncer de pulmón no microcítico avanzado RET positivo y el cáncer de tiroides."
-    },
-    "belzutifan": {
-      "intro": "Un inhibidor oral del factor inducible por hipoxia 2 alfa utilizado en el carcinoma de células renales y síndromes relacionados.",
-      "use": "Los materiales públicos del fabricante describen el belzutifan para determinados contextos de carcinoma de células renales y tumores asociados a la enfermedad de von Hippel-Lindau."
-    },
-    "encorafenib": {
-      "intro": "Un inhibidor oral de BRAF utilizado con un inhibidor de MEK en cánceres con mutación BRAF.",
-      "use": "El catálogo de la fuente enumera el encorafenib para pautas de cáncer colorrectal metastásico y melanoma con mutación BRAF V600."
-    },
-    "revumenib": {
-      "intro": "Un inhibidor oral de menina investigado en leucemias agudas con reordenamientos de KMT2A.",
-      "use": "El fabricante de origen incluye el revumenib en su reciente gama oncológica; la situación de aprobación varía según la jurisdicción."
-    },
-    "vorasidenib": {
-      "intro": "Un inhibidor dual oral de IDH1/2 utilizado en el glioma con mutación IDH.",
-      "use": "La información pública del fabricante describe el vorasidenib para el glioma difuso con mutación IDH en los contextos indicados por la fuente."
-    },
-    "tazemetostat": {
-      "intro": "Un inhibidor oral de EZH2 utilizado en el sarcoma epitelioide y el linfoma folicular.",
-      "use": "El catálogo de la fuente enumera el tazemetostat para contextos de enfermedad con alteración de EZH2 o recidivante, según describe el fabricante."
-    },
-    "binimetinib": {
-      "intro": "Un inhibidor oral de MEK1/2 utilizado en combinación en el melanoma con mutación BRAF.",
-      "use": "El fabricante de origen describe el binimetinib como parte de pautas combinadas para determinados cánceres con mutación BRAF."
-    },
-    "momelotinib": {
-      "intro": "Un inhibidor oral de JAK1/2 y ACVR1 utilizado en la mielofibrosis.",
-      "use": "La información pública del fabricante enumera el momelotinib para la mielofibrosis con anemia en los contextos descritos por la fuente."
-    },
-    "elacestrant": {
-      "intro": "Un degradador selectivo oral del receptor de estrógenos utilizado en el cáncer de mama RE positivo.",
-      "use": "El catálogo de la fuente enumera el elacestrant para el cáncer de mama avanzado RE positivo y HER2 negativo tras terapia endocrina previa."
-    },
-    "sparsentan": {
-      "intro": "Un antagonista dual oral de los receptores de endotelina y angiotensina utilizado en la enfermedad renal proteinúrica.",
-      "use": "El fabricante de origen describe el sparsentan para la nefropatía por inmunoglobulina A y la glomeruloesclerosis focal y segmentaria en los contextos indicados."
-    },
-    "capivasertib": {
-      "intro": "Un inhibidor oral pan-AKT utilizado con terapia endocrina en el cáncer de mama RH positivo.",
-      "use": "La información pública del fabricante enumera el capivasertib para determinados cánceres de mama RH positivos y HER2 negativos con alteraciones de PIK3CA, AKT1 o PTEN."
-    },
-    "pacritinib": {
-      "intro": "Un inhibidor oral de JAK2/FLT3 utilizado en la mielofibrosis con trombocitopenia.",
-      "use": "El catálogo de la fuente describe el pacritinib para pacientes adultos con mielofibrosis y recuentos bajos de plaquetas."
-    },
-    "iptacopan": {
-      "intro": "Un inhibidor oral del factor B de la vía alternativa del complemento.",
-      "use": "El fabricante de origen enumera el iptacopan para enfermedades renales mediadas por el complemento, como la hemoglobinuria paroxística nocturna y la nefropatía por IgA."
-    },
-    "talazoparib": {
-      "intro": "Un inhibidor oral de PARP utilizado en el cáncer de mama con alteración de BRCA.",
-      "use": "La información pública del fabricante describe el talazoparib para el cáncer de mama avanzado HER2 negativo con mutación BRCA germinal."
-    },
-    "ibrutinib": {
-      "intro": "Un inhibidor covalent oral de la tirosina quinasa de Bruton utilizado en neoplasias de células B.",
-      "use": "El catálogo de la fuente enumera el ibrutinib para la leucemia linfocítica crónica y otros cánceres de células B en los contextos descritos por el fabricante."
-    },
-    "etrasimod": {
-      "intro": "Un modulador oral del receptor de esfingosina-1-fosfato utilizado en la colitis ulcerosa.",
-      "use": "El fabricante de origen describe el etrasimod para la colitis ulcerosa activa de moderada a grave en adultos."
-    },
-    "inavolisib": {
-      "intro": "Un inhibidor oral de la PI3K alfa utilizado en el cáncer de mama con mutación PIK3CA.",
-      "use": "La información pública del fabricante enumera el inavolisib para determinados contextos de cáncer de mama RH positivo con mutación PIK3CA."
-    },
-    "acoramidis": {
-      "intro": "Un estabilizador oral de la transtiretina utilizado en la miocardiopatía amiloide por transtiretina.",
-      "use": "El catálogo de la fuente describe el acoramidis para adultos con miocardiopatía amiloide por transtiretina."
-    },
-    "lenacapavir": {
-      "intro": "Un inhibidor de la cápside de acción prolongada utilizado en el tratamiento del HIV-1.",
-      "use": "El fabricante de origen enumera una inyección de lenacapavir en su gama antirretroviral; los detalles de la formulación deben verificarse con la ficha local."
-    },
-    "vosoritide": {
-      "intro": "Un análogo del péptido natriurético tipo C utilizado en la acondroplasia.",
-      "use": "La información pública del fabricante describe el vosoritide para niños con acondroplasia en los contextos indicados por la fuente."
-    },
-    "cabozantinib": {
-      "intro": "Un inhibidor oral de múltiples quinasas dirigido a las vías VEGFR, MET y AXL.",
-      "use": "El catálogo de la fuente enumera el cabozantinib para el carcinoma de células renales y el carcinoma hepatocelular en los contextos indicados."
-    },
-    "vadadustat": {
-      "intro": "Un inhibidor oral de la prolil hidroxilasa del factor inducible por hipoxia utilizado para la anemia en la enfermedad renal crónica.",
-      "use": "El fabricante de origen describe el vadadustat para la anemia asociada a la enfermedad renal crónica en los contextos indicados por la fuente."
-    },
-    "lemborexant": {
-      "intro": "Un antagonista oral de los receptores de orexina utilizado para el insomnio.",
-      "use": "La información pública del fabricante describe el lemborexant para pacientes adultos con insomnio en las dosis indicadas."
-    },
-    "elagolix": {
-      "intro": "Un antagonista oral del receptor de la hormona liberadora de gonadotropina utilizado en el dolor asociado a la endometriosis.",
-      "use": "El catálogo de la fuente enumera el elagolix para el dolor asociado a la endometriosis en mujeres premenopáusicas."
-    },
-    "bempedoic-acid": {
-      "intro": "Un inhibidor oral de la ATP citrato liasa utilizado para reducir el colesterol LDL.",
-      "use": "El fabricante de origen describe el ácido bempedoico para adultos con colesterol LDL elevado en los contextos indicados por la fuente."
-    },
-    "baloxavir-marboxil": {
-      "intro": "Un inhibidor oral de la endonucleasa dependiente de la caperuza utilizado en la gripe.",
-      "use": "La información pública del fabricante enumera el baloxavir marboxil para la gripe A y B en los contextos descritos por la fuente."
-    },
-    "pomalidomide": {
-      "intro": "Un agente inmunomodulador oral utilizado en el mieloma múltiple.",
-      "use": "El catálogo de la fuente describe la pomalidomida para el mieloma múltiple recidivante o refractario en las pautas indicadas."
-    },
-    "ruxolitinib": {
-      "intro": "Un inhibidor oral de JAK1/JAK2 utilizado en neoplasias mieloproliferativas.",
-      "use": "La información pública del fabricante describe el ruxolitinib para la mielofibrosis y la policitemia vera en los contextos indicados por la fuente."
-    },
-    "letermovir": {
-      "intro": "Un inhibidor oral de la terminasa del citomegalovirus utilizado para profilaxis en receptores de trasplante.",
-      "use": "El catálogo de la fuente enumera el letermovir para la profilaxis del citomegalovirus en los contextos de trasplante descritos por el fabricante."
-    },
-    "pretomanid": {
-      "intro": "Un agente antimicobacteriano oral utilizado en pautas contra la tuberculosis multirresistente.",
-      "use": "El fabricante de origen describe la pretomanida como parte de la terapia combinada para la tuberculosis extensamente resistente o en pacientes que no toleran el tratamiento."
-    },
-    "seladelpar": {
-      "intro": "Un agonista oral selectivo de PPAR-delta investigado en la colangitis biliar primaria.",
-      "use": "La información pública del fabricante enumera el seladelpar para la colangitis biliar primaria en los contextos descritos por la fuente."
-    },
-    "vandetanib": {
-      "intro": "Un inhibidor oral de tirosina quinasa dirigido a RET, VEGFR y EGFR.",
-      "use": "El catálogo de la fuente describe el vandetanib para el carcinoma medular de tiroides en los contextos indicados."
-    },
-    "tenofovir-disoproxil": {
-      "intro": "Un inhibidor nucleotídico oral de la transcriptasa inversa utilizado en pautas contra el HIV y la hepatitis B.",
-      "use": "El fabricante de origen enumera el tenofovir disoproxil en su gama antiviral; consulte las fichas locales para conocer las combinaciones aprobadas."
-    },
-    "sorafenib": {
-      "intro": "Un inhibidor oral de múltiples quinasas utilizado en el carcinoma hepatocelular y de células renales.",
-      "use": "La información pública del fabricante describe el sorafenib para el carcinoma hepatocelular avanzado y el carcinoma de células renales."
-    },
-    "regorafenib": {
-      "intro": "Un inhibidor oral de múltiples quinasas utilizado en el cáncer colorrectal metastásico y los tumores del estroma gastrointestinal.",
-      "use": "El fabricante de origen describe el regorafenib para el cáncer colorrectal metastásico y los tumores del estroma gastrointestinal previamente tratados."
-    },
-    "ribociclib": {
-      "intro": "Un inhibidor oral de CDK4/6 utilizado con terapia endocrina en el cáncer de mama RH positivo.",
-      "use": "La información pública del fabricante enumera el ribociclib para el cáncer de mama avanzado o metastásico RH positivo y HER2 negativo."
-    },
-    "vibegron": {
-      "intro": "Un agonista oral beta-3 adrenérgico utilizado para la vejiga hiperactiva.",
-      "use": "El catálogo de la fuente describe el vibegron para los síntomas de vejiga hiperactiva en adultos."
-    },
-    "apalutamide": {
-      "intro": "Un inhibidor oral no esteroideo del receptor de andrógenos utilizado en el cáncer de próstata.",
-      "use": "El fabricante de origen enumera el apalutamida para el cáncer de próstata no metastásico resistente a la castración y metastásico sensible a la castración."
-    },
-    "dasatinib": {
-      "intro": "Un inhibidor oral de tirosina quinasa Src/Abl utilizado en leucemias con cromosoma Filadelfia positivo.",
-      "use": "La información pública del fabricante describe el dasatinib para la leucemia mieloide crónica y la leucemia linfoblástica aguda en los contextos indicados."
-    },
-    "everolimus": {
-      "intro": "Un inhibidor oral de mTOR utilizado en varios tumores y en medicina de trasplantes.",
-      "use": "El catálogo de la fuente enumera el everolimus para determinados tumores neuroendocrinos, el carcinoma de células renales y el cáncer de mama en los contextos indicados."
-    },
-    "avapritinib": {
-      "intro": "Un inhibidor oral selectivo de KIT y PDGFRA utilizado en los tumores del estroma gastrointestinal.",
-      "use": "El fabricante de origen describe el avapritinib para los tumores del estroma gastrointestinal con mutación en el exón 18 de PDGFRA y la mastocitosis sistémica avanzada."
-    }
-  }
+    "news":  {
+                 "zycubo-menkes-disease-fda-2026":  {
+                                                        "title":  "La FDA aprueba Zycubo para la enfermedad de Menkes",
+                                                        "summary":  "La FDA de EE. UU. aprobó el histidinato de cobre para la enfermedad de Menkes, el primer tratamiento aprobado para este trastorno raro del metabolismo del cobre."
+                                                    },
+                 "adquey-atopic-dermatitis-fda-2026":  {
+                                                           "title":  "La FDA aprueba Adquey para la dermatitis atópica",
+                                                           "summary":  "La FDA de EE. UU. aprobó el difamilast tópico, un inhibidor de PDE4, para la dermatitis atópica leve a moderada."
+                                                       },
+                 "bysanti-milsaperidone-fda-2026":  {
+                                                        "title":  "La FDA aprueba Bysanti para la esquizofrenia y el trastorno bipolar I",
+                                                        "summary":  "La FDA de EE. UU. aprobó la milsaperidona para la esquizofrenia y para los episodios maníacos o mixtos asociados al trastorno bipolar I."
+                                                    },
+                 "loargys-arginase-1-deficiency-fda-2026":  {
+                                                                "title":  "La FDA aprueba Loargys para la deficiencia de arginasa 1",
+                                                                "summary":  "La FDA de EE. UU. aprobó la pegzilarginasa-nbln para la hiperargininemia causada por deficiencia de arginasa 1, junto con una dieta baja en proteínas."
+                                                            },
+                 "yuviwel-achondroplasia-fda-2026":  {
+                                                         "title":  "La FDA aprueba Yuviwel para la acondroplasia",
+                                                         "summary":  "La FDA de EE. UU. aprobó la navepegritida para el crecimiento lineal en niños de dos años o más con acondroplasia y cartílagos de crecimiento aún abiertos."
+                                                     },
+                 "icotyde-plaque-psoriasis-fda-2026":  {
+                                                           "title":  "La FDA aprueba Icotyde para la psoriasis en placas",
+                                                           "summary":  "La FDA de EE. UU. aprobó el icotrokinra oral, un péptido antagonista del receptor de IL-23, para la psoriasis en placas de moderada a grave en pacientes de 12 años o más."
+                                                       },
+                 "lynavoy-pbc-pruritus-fda-2026":  {
+                                                       "title":  "La FDA aprueba Lynavoy para el prurito relacionado con PBC",
+                                                       "summary":  "La FDA de EE. UU. aprobó el linerixibat para el prurito colestático asociado a la colangitis biliar primaria."
+                                                   },
+                 "avlayah-hunter-syndrome-fda-2026":  {
+                                                          "title":  "La FDA aprueba Avlayah para el síndrome de Hunter",
+                                                          "summary":  "La FDA de EE. UU. aprobó la tividenofusp alfa-eknm, una terapia de sustitución enzimática, para la mucopolisacaridosis II (síndrome de Hunter)."
+                                                      },
+                 "lifyorli-ovarian-cancer-fda-2026":  {
+                                                          "title":  "La FDA aprueba Lifyorli para el cáncer de ovario resistente al platino",
+                                                          "summary":  "La FDA de EE. UU. aprobó el relacorilant para el cáncer de ovario, de trompa de Falopio o peritoneal primario resistente al platino, tras una a tres líneas previas que incluían bevacizumab."
+                                                      },
+                 "awiqli-insulin-icodec-fda-2026":  {
+                                                        "title":  "La FDA aprueba Awiqli, una insulina basal semanal",
+                                                        "summary":  "La FDA de EE. UU. aprobó la insulina icodec-abae, una insulina basal de administración semanal, para el control glucémico en adultos con diabetes tipo 2."
+                                                    },
+                 "foundayo-orforglipron-fda-2026":  {
+                                                        "title":  "La FDA aprueba Foundayo para el control del peso a largo plazo",
+                                                        "summary":  "La FDA de EE. UU. aprobó el orforglipron oral, un agonista del receptor de GLP-1, para el control del peso a largo plazo en adultos con obesidad o sobrepeso y comorbilidades."
+                                                    },
+                 "idvynso-hiv-1-fda-2026":  {
+                                                "title":  "La FDA aprueba Idvynso como pauta para HIV-1",
+                                                "summary":  "La FDA de EE. UU. aprobó la combinación de doravirina e islatravir como pauta alternativa completa para adultos con HIV-1 virológicamente suprimidos."
+                                            },
+                 "veppanu-vepdegestrant-fda-2026":  {
+                                                        "title":  "La FDA aprueba Veppanu para el cáncer de mama con mutación ESR1",
+                                                        "summary":  "La FDA de EE. UU. aprobó el vepdegestrant para el cáncer de mama avanzado o metastásico con mutación ESR1, RE positivo y HER2 negativo, tras terapia endocrina."
+                                                    },
+                 "beqalzi-sonrotoclax-fda-2026":  {
+                                                      "title":  "La FDA aprueba Beqalzi para el linfoma de células del manto recidivante",
+                                                      "summary":  "La FDA de EE. UU. aprobó el sonrotoclax para el linfoma de células del manto recidivante o refractario tras al menos dos líneas previas que incluían un inhibidor de BTK."
+                                                  },
+                 "baxfendy-baxdrostat-fda-2026":  {
+                                                      "title":  "La FDA aprueba Baxfendy para la hipertensión",
+                                                      "summary":  "La FDA de EE. UU. aprobó el baxdrostat junto con otros antihipertensivos para el tratamiento de la hipertensión."
+                                                  },
+                 "hepcludex-bulevirtide-fda-2026":  {
+                                                        "title":  "La FDA aprueba Hepcludex para la hepatitis D crónica",
+                                                        "summary":  "La FDA de EE. UU. aprobó el bulevirtida-gmod para la hepatitis D crónica en pacientes sin cirrosis o con cirrosis compensada."
+                                                    },
+                 "decnupaz-bpdcn-fda-2026":  {
+                                                 "title":  "La FDA aprueba Decnupaz para BPDCN",
+                                                 "summary":  "La FDA de EE. UU. aprobó el pivekimab sunirina-pvzy para el neoplasma blástico de células dendríticas plasmocitoides."
+                                             },
+                 "xocova-ensitrelvir-fda-2026":  {
+                                                     "title":  "La FDA aprueba Xocova para la profilaxis postexposición de COVID-19",
+                                                     "summary":  "La FDA de EE. UU. aprobó el ensitrelvir para la profilaxis postexposición de COVID-19 tras el contacto con una persona infectada."
+                                                 },
+                 "utebzi-tebipenem-fda-2026":  {
+                                                   "title":  "La FDA aprueba Utebzi para la infección urinaria complicada",
+                                                   "summary":  "La FDA de EE. UU. aprobó el tebipenem pivoxil oral para la infección urinaria complicada, incluida la pielonefritis, en adultos."
+                                               },
+                 "lipfendra-enlicitide-fda-2026":  {
+                                                       "title":  "La FDA aprueba Lipfendra para reducir el colesterol LDL",
+                                                       "summary":  "La FDA de EE. UU. aprobó el enlicitida decanoato oral, un inhibidor de PCSK9, para reducir el colesterol LDL."
+                                                   },
+                 "orzeyful-oveporexton-fda-2026":  {
+                                                       "title":  "La FDA aprueba Orzeyful para la narcolepsia tipo 1",
+                                                       "summary":  "La FDA de EE. UU. aprobó el oveporexton para la narcolepsia tipo 1."
+                                                   },
+                 "rasonque-daraxonrasib-fda-2026":  {
+                                                        "title":  "La FDA aprueba Rasonque para el cáncer de páncreas metastásico",
+                                                        "summary":  "La FDA de EE. UU. aprobó el daraxonrasib para el cáncer de páncreas metastásico."
+                                                    },
+                 "mimrylo-rusfertide-fda-2026":  {
+                                                     "title":  "La FDA aprueba Mimrylo para la policitemia vera",
+                                                     "summary":  "La FDA de EE. UU. aprobó el rusfertida para la eritrocitosis en adultos con policitemia vera."
+                                                 },
+                 "sunharbo-asundexian-fda-2026":  {
+                                                      "title":  "La FDA aprueba Sunharbo, el primer inhibidor de FXIa para la prevención de ictus",
+                                                      "summary":  "La FDA de EE. UU. aprobó el asundexian para reducir el riesgo de ictus tras un ictus isquémico no cardioembólico leve a moderado reciente o un AIT de alto riesgo; es el primer inhibidor del factor XIa aprobado."
+                                                  },
+                 "velexbru-tirabrutinib-fda-2026":  {
+                                                        "title":  "La FDA concede aprobación acelerada a Velexbru para el linfoma primario del sistema nervioso central",
+                                                        "summary":  "La FDA de EE. UU. concedió la aprobación acelerada al tirabrutinib para el linfoma primario del sistema nervioso central tras al menos una línea previa que incluía metotrexato en dosis altas."
+                                                    },
+                 "datroway-datopotamab-fda-2025":  {
+                                                       "title":  "La FDA aprueba Datroway para el cáncer de mama RH positivo",
+                                                       "summary":  "La FDA de EE. UU. aprobó el datopotamab deruxtecán-dlnk para el cáncer de mama no resecable o metastásico RH positivo y HER2 negativo, tras terapia endocrina y quimioterapia."
+                                                   },
+                 "journavx-suzetrigine-fda-2025":  {
+                                                       "title":  "La FDA aprueba Journavx, un tratamiento no opioide para el dolor agudo",
+                                                       "summary":  "La FDA de EE. UU. aprobó la suzetrigina para el dolor agudo de moderado a intenso, el primer tratamiento no opioide con este nuevo mecanismo."
+                                                   },
+                 "gomekli-mirdametinib-fda-2025":  {
+                                                       "title":  "La FDA aprueba Gomekli para la neurofibromatosis tipo 1",
+                                                       "summary":  "La FDA de EE. UU. aprobó el mirdametinib para la neurofibromatosis tipo 1 con neurofibromas plexiformes sintomáticos no susceptibles de resección completa."
+                                                   },
+                 "blujepa-gepotidacin-fda-2025":  {
+                                                      "title":  "La FDA aprueba Blujepa para la infección urinaria no complicada",
+                                                      "summary":  "La FDA de EE. UU. aprobó la gepotidacina, un antibiótico de la clase de las triazaacenaftilenas, para la infección urinaria no complicada."
+                                                  },
+                 "qfitlia-fitusiran-fda-2025":  {
+                                                    "title":  "La FDA aprueba Qfitlia para la hemofilia A o B",
+                                                    "summary":  "La FDA de EE. UU. aprobó el fitusiran para prevenir o reducir las hemorragias en la hemofilia A o B, con o sin inhibidores."
+                                                },
+                 "penpulimab-nasopharyngeal-fda-2025":  {
+                                                            "title":  "La FDA aprueba el penpulimab para el carcinoma nasofaríngeo recurrente",
+                                                            "summary":  "La FDA de EE. UU. aprobó el penpulimab-kcqx con platino y gemcitabina para el carcinoma nasofaríngeo no queratinizante recurrente o metastásico."
+                                                        },
+                 "avmapki-fakzynja-ovarian-fda-2025":  {
+                                                           "title":  "La FDA aprueba el coenvase Avmapki Fakzynja para el cáncer de ovario",
+                                                           "summary":  "La FDA de EE. UU. aprobó la avutometinib con defactinib para el cáncer de ovario seroso de grado bajo recurrente con mutación KRAS."
+                                                       },
+                 "emrelis-telisotuzumab-fda-2025":  {
+                                                        "title":  "La FDA aprueba Emrelis para el NSCLC con expresión alta de c-Met",
+                                                        "summary":  "La FDA de EE. UU. aprobó el telisotuzumab vedotina-tllv para el NSCLC no escamoso con alta expresión de c-Met tras terapia sistémica previa."
+                                                    },
+                 "enflonsia-clesrovimab-fda-2025":  {
+                                                        "title":  "La FDA aprueba Enflonsia para la enfermedad por VRS en lactantes",
+                                                        "summary":  "La FDA de EE. UU. aprobó el clesrovimab-cfor para la prevención de la enfermedad del tracto respiratorio inferior por VRS en recién nacidos y lactantes durante su primera temporada de VRS."
+                                                    },
+                 "zegfrovy-sunvozertinib-fda-2025":  {
+                                                         "title":  "La FDA aprueba Zegfrovy para el NSCLC con inserción en el exón 20 de EGFR",
+                                                         "summary":  "La FDA de EE. UU. aprobó el sunvozertinib para el NSCLC con mutación por inserción en el exón 20 de EGFR tras progresión con quimioterapia basada en platino."
+                                                     },
+                 "anzupgo-delgocitinib-fda-2025":  {
+                                                       "title":  "La FDA aprueba Anzupgo para el eccema crónico de manos",
+                                                       "summary":  "La FDA de EE. UU. aprobó el delgocitinib para el eccema crónico de manos de moderado a grave cuando los corticosteroides tópicos no son adecuados o resultan insuficientes."
+                                                   },
+                 "modeyso-dordaviprone-fda-2025":  {
+                                                       "title":  "La FDA aprueba Modeyso para el glioma con mutación H3 K27M",
+                                                       "summary":  "La FDA de EE. UU. aprobó el dordaviprone para el glioma difuso de línea media con mutación H3 K27M tras progresión con terapia previa."
+                                                   },
+                 "brinsupri-brensocatib-fda-2025":  {
+                                                        "title":  "La FDA aprueba Brinsupri para la bronquiectasia no fibrosis quística",
+                                                        "summary":  "La FDA de EE. UU. aprobó el brensocatib, el primer inhibidor de DPP1, para la bronquiectasia no asociada a fibrosis quística."
+                                                    },
+                 "dawnzera-donidalorsen-fda-2025":  {
+                                                        "title":  "La FDA aprueba Dawnzera para el angioedema hereditario",
+                                                        "summary":  "La FDA de EE. UU. aprobó el donidalorsen para la profilaxis de los ataques de angioedema hereditario."
+                                                    },
+                 "keytruda-qlex-fda-2025":  {
+                                                "title":  "La FDA aprueba la formulación subcutánea Keytruda Qlex",
+                                                "summary":  "La FDA de EE. UU. aprobó el pembrolizumab con berahyaluronidasa alfa como formulación subcutánea de las indicaciones ya aprobadas del pembrolizumab intravenoso."
+                                            },
+                 "inluriyo-imlunestrant-fda-2025":  {
+                                                        "title":  "La FDA aprueba Inluriyo para el cáncer de mama con mutación ESR1",
+                                                        "summary":  "La FDA de EE. UU. aprobó el imlunestrant para el cáncer de mama avanzado o metastásico con mutación ESR1, RE positivo y HER2 negativo, tras terapia endocrina."
+                                                    },
+                 "lynkuet-elinzanetant-fda-2025":  {
+                                                       "title":  "La FDA aprueba Lynkuet para los síntomas vasomotores de la menopausia",
+                                                       "summary":  "La FDA de EE. UU. aprobó el elinzanetant para los síntomas vasomotores de moderados a graves asociados a la menopausia."
+                                                   },
+                 "voyxact-sibeprenlimab-fda-2025":  {
+                                                        "title":  "La FDA aprueba Voyxact para la nefropatía por IgA",
+                                                        "summary":  "La FDA de EE. UU. aprobó el sibeprenlimab-szsi para reducir la proteinuria en adultos con nefropatía por IgA primaria."
+                                                    },
+                 "aumseqa-aumolertinib-chmp-2026":  {
+                                                        "title":  "El CHMP recomienda Aumseqa para el cáncer de pulmón no microcítico",
+                                                        "summary":  "El CHMP de la EMA recomendó la aumolertinib para su aprobación en adultos con cáncer de pulmón no microcítico."
+                                                    },
+                 "baxfendy-chmp-hypertension-2026":  {
+                                                         "title":  "El CHMP recomienda Baxfendy para la hipertensión no controlada",
+                                                         "summary":  "El CHMP de la EMA recomendó el baxdrostat para su aprobación en adultos con hipertensión no controlada."
+                                                     },
+                 "zybrivo-sintilimab-chmp-2026":  {
+                                                      "title":  "El CHMP recomienda Zybrivo para el NSCLC no escamoso",
+                                                      "summary":  "El CHMP de la EMA recomendó el sintilimab con pemetrexed y platino para el tratamiento de primera línea del NSCLC no escamoso sin alteraciones de EGFR ni ALK."
+                                                  },
+                 "garzulys-insulin-aspart-chmp-2026":  {
+                                                           "title":  "El CHMP recomienda el biosimilar Garzulys de insulina asparta",
+                                                           "summary":  "El CHMP de la EMA recomendó un biosimilar de insulina asparta para la diabetes a partir del año de edad."
+                                                       },
+                 "donrafylix-insulin-aspart-chmp-2026":  {
+                                                             "title":  "El CHMP recomienda el biosimilar Donrafylix de insulina asparta",
+                                                             "summary":  "El CHMP de la EMA emitió una opinión positiva para un segundo biosimilar de insulina asparta para la diabetes a partir del año de edad."
+                                                         },
+                 "fondaparinux-evumed-chmp-2026":  {
+                                                       "title":  "El CHMP recomienda el fondaparinux Evumed",
+                                                       "summary":  "El CHMP de la EMA recomendó un genérico de fondaparinux sódico para la prevención de ETE y el tratamiento de TVP y EP."
+                                                   },
+                 "ruxolitinib-krka-chmp-2026":  {
+                                                    "title":  "El CHMP recomienda el ruxolitinib Krka",
+                                                    "summary":  "El CHMP de la EMA recomendó un genérico de ruxolitinib para la mielofibrosis, la policitemia vera y la EICH."
+                                                },
+                 "gazyvaro-sle-chmp-2026":  {
+                                                "title":  "El CHMP recomienda Gazyvaro para el lupus eritematoso sistémico",
+                                                "summary":  "El CHMP de la EMA recomendó ampliar el obinutuzumab a adultos con lupus eritematoso sistémico activo de moderado a grave."
+                                            },
+                 "isturisa-cushing-chmp-2026":  {
+                                                    "title":  "El CHMP recomienda Isturisa para niños con síndrome de Cushing",
+                                                    "summary":  "El CHMP de la EMA recomendó ampliar el osilodrostat a niños y adolescentes de seis años o más con síndrome de Cushing endógeno."
+                                                },
+                 "cosentyx-hs-chmp-2026":  {
+                                               "title":  "El CHMP recomienda Cosentyx para la hidradenitis supurativa adolescente",
+                                               "summary":  "El CHMP de la EMA emitió una opinión positiva para ampliar el secukinumab a adolescentes de 12 años o más con hidradenitis supurativa de moderada a grave."
+                                           },
+                 "dapivirine-ring-100mg-chmp-2026":  {
+                                                         "title":  "El CHMP recomienda el anillo vaginal de 100 mg de dapivirina",
+                                                         "summary":  "En el marco del procedimiento EU-M4All, el CHMP recomendó un anillo vaginal de 100 mg de dapivirina que permite una sustitución cada tres meses."
+                                                     },
+                 "kemsu-chmp-refusal-2026":  {
+                                                 "title":  "El CHMP mantiene el rechazo de KemSu para el dolor agudo pediátrico",
+                                                 "summary":  "Tras un reexamen, el CHMP mantuvo su rechazo del sufentanilo y la ketamina para el dolor agudo en niños de uno a 18 años."
+                                             },
+                 "meplyffa-chmp-refusal-2026":  {
+                                                    "title":  "El CHMP mantiene el rechazo de Meplyffa para la enfermedad de Niemann-Pick tipo C",
+                                                    "summary":  "Tras un reexamen, el CHMP mantuvo su rechazo del arimoclomol para la enfermedad de Niemann-Pick tipo C a partir de los dos años."
+                                                },
+                 "amlypave-withdrawal-chmp-2026":  {
+                                                       "title":  "El solicitante retira la solicitud de Amlypave",
+                                                       "summary":  "El solicitante retiró la solicitud inicial de comercialización del anselamimab en la amiloidosis de cadenas ligeras kappa."
+                                                   },
+                 "qezzaqar-withdrawal-chmp-2026":  {
+                                                       "title":  "El solicitante retira la solicitud de Qezzaqar",
+                                                       "summary":  "El solicitante retiró la solicitud inicial de comercialización del catequentinib en el leiomiosarcoma y el sarcoma sinovial."
+                                                   },
+                 "mounjaro-dhpc-chmp-2026":  {
+                                                 "title":  "El CHMP emite una DHPC sobre Mounjaro y los anticonceptivos orales",
+                                                 "summary":  "El CHMP recomendó una comunicación directa a los profesionales sanitarios sobre la tirzepatida y su posible impacto en la fiabilidad de los anticonceptivos orales."
+                                             },
+                 "ambelvist-gadoquatrane-chmp-2026":  {
+                                                          "title":  "El CHMP recomienda el agente de contraste Ambelvist",
+                                                          "summary":  "El CHMP de la EMA recomendó el gadoquatrano para la RM con realce de contraste en adultos y niños de todas las edades."
+                                                      },
+                 "beqalzi-chmp-mcl-2026":  {
+                                               "title":  "El CHMP recomienda la aprobación condicional de Beqalzi",
+                                               "summary":  "El CHMP de la EMA recomendó la aprobación condicional del sonrotoclax para el linfoma de células del manto recidivante o refractario tras terapia con anti-CD20 e inhibidor de BTK."
+                                           },
+                 "lipfendra-chmp-2026":  {
+                                             "title":  "El CHMP recomienda Lipfendra para la hipercolesterolemia",
+                                             "summary":  "El CHMP de la EMA recomendó el enlicitida oral para adultos con hipercolesterolemia primaria o dislipidemia mixta."
+                                         },
+                 "secorzio-chmp-2026":  {
+                                            "title":  "El CHMP recomienda Secorzio, una segunda solicitud de enlicitida",
+                                            "summary":  "El CHMP de la EMA emitió una opinión positiva para una segunda solicitud relativa al mismo principio activo, enlicitida."
+                                        },
+                 "mflusiva-mrna-flu-chmp-2026":  {
+                                                     "title":  "El CHMP recomienda la vacuna de ARNm mFlusiva contra la gripe",
+                                                     "summary":  "El CHMP de la EMA recomendó una vacuna de ARNm contra la gripe para la prevención de la gripe estacional en personas de 50 años o más."
+                                                 },
+                 "pasatru-fop-chmp-2026":  {
+                                               "title":  "El CHMP recomienda Pasatru, la primera terapia de la UE para la FOP",
+                                               "summary":  "El CHMP de la EMA recomendó el garetosmab como primer medicamento de la UE para la prevención de la osificación heterotópica en la fibrodisplasia osificante progresiva."
+                                           },
+                 "tachymist-etripamil-chmp-2026":  {
+                                                       "title":  "El CHMP recomienda Tachymist para la taquicardia supraventricular paroxística",
+                                                       "summary":  "El CHMP de la EMA recomendó el etripamil para convertir la taquicardia supraventricular paroxística a ritmo sinusal en adultos."
+                                                   },
+                 "talemqi-taletrectinib-chmp-2026":  {
+                                                         "title":  "El CHMP recomienda Talemqi para el NSCLC ROS1 positivo",
+                                                         "summary":  "El CHMP de la EMA recomendó el taletrectinib para adultos con cáncer de pulmón no microcítico avanzado ROS1 positivo."
+                                                     },
+                 "yorlivi-norucholic-chmp-2026":  {
+                                                      "title":  "El CHMP recomienda Yorlivi para la colangitis esclerosante primaria",
+                                                      "summary":  "El CHMP de la EMA recomendó la aprobación condicional del ácido norucólico para adultos con colangitis esclerosante primaria de conductos grandes y tratamiento existente insuficiente."
+                                                  },
+                 "bevqolva-bevacizumab-chmp-2026":  {
+                                                        "title":  "El CHMP recomienda el biosimilar Bevqolva de bevacizumab",
+                                                        "summary":  "El CHMP de la EMA recomendó un biosimilar de bevacizumab para adultos con cáncer avanzado o metastásico."
+                                                    },
+                 "pimjetmi-pimicotinib-chmp-negative-2026":  {
+                                                                 "title":  "El CHMP emite una opinión negativa para Pimjetmi",
+                                                                 "summary":  "El CHMP de la EMA emitió una opinión negativa para el pimicotinib en el tumor de células gigantes de la vaina tendinosa en pacientes de 12 años o más."
+                                                             },
+                 "gazyvaro-membranous-nephropathy-chmp-2026":  {
+                                                                   "title":  "El CHMP recomienda Gazyvaro para la nefropatía membranosa",
+                                                                   "summary":  "El CHMP de la EMA recomendó ampliar el obinutuzumab a adultos con riesgo medio a alto de progresión de la nefropatía membranosa primaria."
+                                                               },
+                 "verquvo-withdrawal-chmp-2026":  {
+                                                      "title":  "El solicitante retira la variación de Verquvo para insuficiencia cardíaca",
+                                                      "summary":  "Se retiró una solicitud para modificar el uso del vericiguat en la insuficiencia cardíaca crónica."
+                                                  },
+                 "nmpa-orforglipron-2026":  {
+                                                "title":  "La NMPA aprueba los comprimidos de orforglipron cálcico para el control del peso",
+                                                "summary":  "La NMPA de China aprobó los comprimidos de orforglipron cálcico, un medicamento innovador de clase 1, para el control del peso en adultos a largo plazo."
+                                            },
+                 "nmpa-imipenem-cilastatin-fonobactam-2026":  {
+                                                                  "title":  "La NMPA aprueba la combinación imipenem cilastatina relebactam",
+                                                                  "summary":  "La NMPA de China aprobó el imipenem cilastatina sódico y fonobactam para inyección, una combinación de betalactámico e inhibidor de betalactamasa de clase 1."
+                                                              },
+                 "nmpa-bepirovirsen-2026":  {
+                                                "title":  "La NMPA aprueba el bepirovirsen sódico para la hepatitis B crónica",
+                                                "summary":  "La NMPA de China aprobó la inyección de bepirovirsen sódico mediante revisión prioritaria para la cura funcional de la hepatitis B crónica en determinadas poblaciones de adultos."
+                                            },
+                 "nmpa-linerixibat-2026":  {
+                                               "title":  "La NMPA aprueba el linerixibat para el prurito de la CBP",
+                                               "summary":  "La NMPA de China aprobó los comprimidos de linerixibat mediante revisión prioritaria para el prurito colestático en adultos con colangitis biliar primaria."
+                                           },
+                 "nmpa-contezolid-2026":  {
+                                              "title":  "La NMPA aprueba la inyección de contezolid para la infección de piel",
+                                              "summary":  "La NMPA de China aprobó el contezolid inyectable para las infecciones complicadas de piel y tejidos blandos causadas por organismos sensibles."
+                                          },
+                 "nmpa-deuterated-baloxavir-2026":  {
+                                                        "title":  "La NMPA aprueba los comprimidos deuterados de baloxavir marboxil",
+                                                        "summary":  "La NMPA de China aprobó los comprimidos deuterados de baloxavir marboxil para la gripe A y B no complicada en pacientes previamente sanos de 12 años o más."
+                                                    },
+                 "nmpa-sovelitinib-2026":  {
+                                               "title":  "La NMPA aprueba los comprimidos de sovelitinib",
+                                               "summary":  "La NMPA de China aprobó los comprimidos de acetato de sovelitinib, un medicamento innovador inhibidor de Syk de clase 1."
+                                           },
+                 "nmpa-enoglutide-2026":  {
+                                              "title":  "La NMPA aprueba la inyección de enoglutide",
+                                              "summary":  "La NMPA de China aprobó la inyección de enoglutide, un medicamento innovador de clase 1 en el ámbito metabólico, en January 2026."
+                                          },
+                 "nmpa-relafalp-alfa-2026":  {
+                                                 "title":  "La NMPA aprueba la inyección de relafalp alfa",
+                                                 "summary":  "La NMPA de China aprobó la inyección de relafalp alfa, un medicamento innovador de clase 1, en January 2026."
+                                             },
+                 "nmpa-libevitama-2026":  {
+                                              "title":  "La NMPA aprueba la inyección de libevitama",
+                                              "summary":  "La NMPA de China aprobó la inyección de libevitama, un medicamento biológico innovador de clase 1, en January 2026."
+                                          },
+                 "nmpa-plurasiran-2026":  {
+                                              "title":  "La NMPA aprueba la inyección de plurasiran sódico",
+                                              "summary":  "La NMPA de China aprobó la inyección de plurasiran sódico, un medicamento de ácidos nucleicos de clase 1, en January 2026."
+                                          },
+                 "nmpa-vusolizumab-2026":  {
+                                               "title":  "La NMPA aprueba la inyección de vusolizumab",
+                                               "summary":  "La NMPA de China aprobó la inyección de vusolizumab, un medicamento biológico innovador de clase 1, en April 2026."
+                                           },
+                 "nmpa-andaitinib-2026":  {
+                                              "title":  "La NMPA aprueba las cápsulas de andaitinib",
+                                              "summary":  "La NMPA de China aprobó las cápsulas de benzamida andaitinib, un medicamento oncológico dirigido de clase 1, en April 2026."
+                                          },
+                 "nmpa-bezoselutinib-2026":  {
+                                                 "title":  "La NMPA aprueba los comprimidos de bezoselutinib",
+                                                 "summary":  "La NMPA de China aprobó los comprimidos de bezoselutinib, un medicamento oncológico dirigido de clase 1, en April 2026."
+                                             },
+                 "who-cervavac-pq-2026":  {
+                                              "title":  "WHO precalifica la vacuna tetravalente contra el VPH CERVAVAC",
+                                              "summary":  "WHO incluyó CERVAVAC, una vacuna tetravalente contra el VPH, en su lista de productos precalificados, lo que la hace elegible para adquisiciones de la ONU."
+                                          },
+                 "who-biosimilar-glargine-pq-2026":  {
+                                                         "title":  "WHO precalifica el primer biosimilar de insulina glargina",
+                                                         "summary":  "WHO precalificó un producto biosimilar de insulina glargina 100 U/mL mediante una vía de revisión simplificada basada en la aprobación de la EMA."
+                                                     },
+                 "who-moxifloxacin-getz-pq-2026":  {
+                                                       "title":  "WHO precalifica el comprimido de moxifloxacino de Getz",
+                                                       "summary":  "WHO precalificó el comprimido de clorhidrato de moxifloxacino 400 mg de Getz Pharma para su uso en pautas combinadas contra la tuberculosis multirresistente."
+                                                   },
+                 "who-nirmatrelvir-ritonavir-cipla-pq-2026":  {
+                                                                  "title":  "WHO precalifica el co-blíster de nirmatrelvir y ritonavir de Cipla",
+                                                                  "summary":  "WHO precalificó un producto en co-blíster de nirmatrelvir 150 mg y ritonavir 100 mg para pacientes con COVID-19 no grave y alto riesgo de progresión."
+                                                              },
+                 "who-primaquine-paediatric-pq-2026":  {
+                                                           "title":  "WHO precalifica los productos pediátricos de primaquina de Macleods",
+                                                           "summary":  "WHO precalificó comprimidos pediátricos de primaquina de 2,5 mg, 5 mg y 7,5 mg para la prevención de recaídas en el paludismo por Plasmodium vivax y ovale."
+                                                       },
+                 "who-pretomanid-api-cpq-2026":  {
+                                                     "title":  "WHO emite un certificado CPQ para el principio activo pretomanida",
+                                                     "summary":  "WHO emitió un certificado de precalificación para el principio activo pretomanida, un componente de las pautas BPaL y BPaLM para la tuberculosis resistente a fármacos."
+                                                 },
+                 "who-tumaini-ebola-trial-2026":  {
+                                                      "title":  "WHO lanza el ensayo plataforma Tumaini sobre la vacuna contra el ébola",
+                                                      "summary":  "WHO informó del inicio del ensayo plataforma adaptativo Tumaini de fase 2 y 3 en la República Democrática del Congo para candidatos contra el virus de Bundibugyo, entre ellos Ervebo, ChAdOx1 y mRNA-1469."
+                                                  },
+                 "who-insulin-master-file-analogues-2026":  {
+                                                                "title":  "WHO amplía el piloto del expediente maestro de insulina a los análogos",
+                                                                "summary":  "WHO amplió su piloto del expediente maestro de insulina, establecido en 2023 para la insulina humana, a los análogos de insulina para mejorar el acceso en países de menores ingresos."
+                                                            },
+                 "who-sinovac-influenza-pq-2026":  {
+                                                       "title":  "La vacuna trivalente contra la gripe de Sinovac recibe la precalificación de WHO",
+                                                       "summary":  "WHO precalificó la vacuna trivalente de virus fraccionado contra la gripe de Sinovac, el cuarto producto vacunal de la empresa precalificado por WHO."
+                                                   },
+                 "ekitna-bezuclastinib-fda-2026":  {
+                                                       "title":  "La FDA aprueba Ekitna con sunitinib para los GIST",
+                                                       "summary":  "La FDA de EE. UU. aprobó el bezuclastinib con sunitinib para los tumores del estroma gastrointestinal."
+                                                   },
+                 "welgemda-ribitol-fda-2026":  {
+                                                   "title":  "La FDA aprueba Welgemda para la distrofia muscular de cinturas",
+                                                   "summary":  "La FDA de EE. UU. aprobó el ribitol para la distrofia muscular de cinturas tipo 2I y R9, la primera terapia aprobada para estas afecciones."
+                                               },
+                 "livsayis-cemdisiran-fda-2026":  {
+                                                      "title":  "La FDA aprueba Livsayis para la miastenia gravis generalizada",
+                                                      "summary":  "La FDA de EE. UU. aprobó el cemdisiran para la miastenia gravis generalizada."
+                                                  },
+                 "infilbray-venglustat-fda-2026":  {
+                                                       "title":  "La FDA aprueba Infilbray para la enfermedad de Gaucher tipo 3",
+                                                       "summary":  "La FDA de EE. UU. aprobó el venglustat para las manifestaciones neurológicas de la enfermedad de Gaucher tipo 3."
+                                                   },
+                 "lembaz-adrabetadex-fda-2026":  {
+                                                     "title":  "La FDA aprueba Lembaz para la enfermedad de Niemann-Pick tipo C",
+                                                     "summary":  "La FDA de EE. UU. aprobó el adrabetadex para la enfermedad de Niemann-Pick tipo C."
+                                                 }
+             },
+    "drugs":  {
+                  "bictegravir-emtricitabine-tenofovir-alafenamide":  {
+                                                                          "intro":  "Una combinación oral de dosis fija de un inhibidor de la transferencia de hebra de integrasa y dos inhibidores nucleósidos de la transcriptasa inversa, utilizada en pautas de tratamiento del HIV-1.",
+                                                                          "use":  "El catálogo público del fabricante de origen incluye esta combinación como parte de una pauta completa para adultos y pacientes pediátricos con un peso de al menos 14 kg."
+                                                                      },
+                  "orforglipron":  {
+                                       "intro":  "Un agonista del receptor de GLP-1 de pequeña molécula administrado por vía oral, descrito en materiales públicos del fabricante para el control del peso.",
+                                       "use":  "El catálogo de la fuente describe el orforglipron para su uso junto con una dieta reducida en calorías y una mayor actividad física en adultos con obesidad o sobrepeso."
+                                   },
+                  "daraxonrasib":  {
+                                       "intro":  "Un inhibidor oral de Ras de pequeña molécula descrito en el catálogo de la fuente como candidato en desarrollo para el cáncer de páncreas.",
+                                       "use":  "La información pública del fabricante incluye el daraxonrasib en su reciente gama oncológica; la situación de aprobación varía según la jurisdicción."
+                                   },
+                  "dordaviprone":  {
+                                       "intro":  "Un agonista oral de receptores de dopamina de pequeña molécula y activador de ClpP estudiado en la investigación de tumores cerebrales.",
+                                       "use":  "El catálogo de la fuente incluye el dordaviprone en su reciente gama oncológica; la situación regulatoria debe verificarse con la ficha local."
+                                   },
+                  "sotorasib":  {
+                                    "intro":  "Un inhibidor selectivo oral de KRAS G12C utilizado en oncología de precisión.",
+                                    "use":  "El catálogo del fabricante de origen enumera el sotorasib para determinados contextos de cáncer de pulmón no microcítico y cáncer colorrectal metastásico con mutación KRAS G12C."
+                                },
+                  "mobocertinib":  {
+                                       "intro":  "Un inhibidor oral de tirosina quinasa diseñado para alteraciones por inserción en el exón 20 de EGFR.",
+                                       "use":  "La información pública del fabricante describe el mobocertinib para el cáncer de pulmón no microcítico asociado a mutaciones por inserción en el exón 20 de EGFR."
+                                   },
+                  "selumetinib":  {
+                                      "intro":  "Un inhibidor oral de MEK1/2 utilizado en el manejo de la neurofibromatosis tipo 1.",
+                                      "use":  "El catálogo de la fuente enumera el selumetinib para pacientes adultos y pediátricos con neurofibromatosis tipo 1."
+                                  },
+                  "stiripentol":  {
+                                      "intro":  "Un medicamento antiepiléptico oral utilizado como terapia coadyuvante en el síndrome de Dravet.",
+                                      "use":  "El fabricante de origen describe el stiripentol para episodios convulsivos asociados al síndrome de Dravet en pacientes a partir de los seis meses de edad que también toman clobazam."
+                                  },
+                  "fidaxomicin":  {
+                                      "intro":  "Un antibiótico macrólido oral de espectro estrecho activo frente a Clostridioides difficile.",
+                                      "use":  "El catálogo de la fuente enumera la fidaxomicina para la diarrea causada por la infección por Clostridioides difficile."
+                                  },
+                  "vigabatrin":  {
+                                     "intro":  "Un inhibidor oral de la GABA transaminasa utilizado como tratamiento coadyuvante de convulsiones refractarias.",
+                                     "use":  "La información pública del fabricante describe la vigabatrina para convulsiones parciales complejas refractarias y para espasmos infantiles en los grupos de edad indicados."
+                                 },
+                  "entrectinib":  {
+                                      "intro":  "Un inhibidor oral de TRK y ROS1 utilizado en tumores con alteraciones genéticas específicas.",
+                                      "use":  "El catálogo de la fuente enumera el entrectinib para determinados cánceres de pulmón y otros tumores sólidos con las alteraciones genéticas correspondientes."
+                                  },
+                  "upadacitinib":  {
+                                       "intro":  "Un inhibidor selectivo oral de JAK1 utilizado en varias afecciones inflamatorias.",
+                                       "use":  "El fabricante de origen enumera el upadacitinib para la artritis idiopática juvenil poliarticular activa y la artritis psoriásica en los grupos de edad indicados."
+                                   },
+                  "erdafitinib":  {
+                                      "intro":  "Un inhibidor oral de tirosina quinasa pan-FGFR utilizado en el cáncer urotelial.",
+                                      "use":  "El catálogo de la fuente describe el erdafitinib para pacientes adultos con carcinoma urotelial localmente avanzado o metastásico."
+                                  },
+                  "alpelisib":  {
+                                    "intro":  "Un inhibidor oral de la PI3K alfa utilizado en el cáncer de mama con alteración de PIK3CA y en el espectro de sobrecrecimiento relacionado.",
+                                    "use":  "La información pública del fabricante enumera el alpelisib para determinados cánceres de mama avanzados o metastásicos y para el espectro de sobrecrecimiento relacionado con PIK3CA."
+                                },
+                  "anamorelin":  {
+                                     "intro":  "Un agonista oral del receptor de grelina investigado para la caquexia cancerosa.",
+                                     "use":  "El catálogo de la fuente enumera el anamorelin para pacientes adultos con caquexia cancerosa asociada a varios tumores sólidos."
+                                 },
+                  "mitotane":  {
+                                   "intro":  "Un agente adrenolítico oral utilizado en el carcinoma adrenocortical.",
+                                   "use":  "El fabricante de origen describe el mitotano para el carcinoma adrenocortical no resecable, funcional o no funcional."
+                               },
+                  "capmatinib":  {
+                                     "intro":  "Un inhibidor oral de MET utilizado en el cáncer de pulmón no microcítico con salto del exón 14 de MET.",
+                                     "use":  "El catálogo de la fuente enumera el capmatinib para pacientes cuyos tumores presentan mutaciones con salto del exón 14 de MET."
+                                 },
+                  "venetoclax":  {
+                                     "intro":  "Un inhibidor oral de BCL-2 utilizado en determinadas neoplasias hematológicas.",
+                                     "use":  "La información pública del fabricante describe el venetoclax para pacientes adultos con leucemia linfocítica crónica o linfoma linfocítico pequeño."
+                                 },
+                  "pemigatinib":  {
+                                      "intro":  "Un inhibidor oral de FGFR1-3 utilizado en el colangiocarcinoma con alteraciones de FGFR2.",
+                                      "use":  "El catálogo de la fuente enumera el pemigatinib para enfermedad localmente avanzada o metastásica no resecable tratada previamente con alteraciones de FGFR2."
+                                  },
+                  "selpercatinib":  {
+                                        "intro":  "Un inhibidor oral altamente selectivo de RET utilizado en tumores con alteración de RET.",
+                                        "use":  "El fabricante de origen enumera el selpercatinib para el cáncer de pulmón no microcítico avanzado RET positivo y el cáncer de tiroides."
+                                    },
+                  "belzutifan":  {
+                                     "intro":  "Un inhibidor oral del factor inducible por hipoxia 2 alfa utilizado en el carcinoma de células renales y síndromes relacionados.",
+                                     "use":  "Los materiales públicos del fabricante describen el belzutifan para determinados contextos de carcinoma de células renales y tumores asociados a la enfermedad de von Hippel-Lindau."
+                                 },
+                  "encorafenib":  {
+                                      "intro":  "Un inhibidor oral de BRAF utilizado con un inhibidor de MEK en cánceres con mutación BRAF.",
+                                      "use":  "El catálogo de la fuente enumera el encorafenib para pautas de cáncer colorrectal metastásico y melanoma con mutación BRAF V600."
+                                  },
+                  "revumenib":  {
+                                    "intro":  "Un inhibidor oral de menina investigado en leucemias agudas con reordenamientos de KMT2A.",
+                                    "use":  "El fabricante de origen incluye el revumenib en su reciente gama oncológica; la situación de aprobación varía según la jurisdicción."
+                                },
+                  "vorasidenib":  {
+                                      "intro":  "Un inhibidor dual oral de IDH1/2 utilizado en el glioma con mutación IDH.",
+                                      "use":  "La información pública del fabricante describe el vorasidenib para el glioma difuso con mutación IDH en los contextos indicados por la fuente."
+                                  },
+                  "tazemetostat":  {
+                                       "intro":  "Un inhibidor oral de EZH2 utilizado en el sarcoma epitelioide y el linfoma folicular.",
+                                       "use":  "El catálogo de la fuente enumera el tazemetostat para contextos de enfermedad con alteración de EZH2 o recidivante, según describe el fabricante."
+                                   },
+                  "binimetinib":  {
+                                      "intro":  "Un inhibidor oral de MEK1/2 utilizado en combinación en el melanoma con mutación BRAF.",
+                                      "use":  "El fabricante de origen describe el binimetinib como parte de pautas combinadas para determinados cánceres con mutación BRAF."
+                                  },
+                  "momelotinib":  {
+                                      "intro":  "Un inhibidor oral de JAK1/2 y ACVR1 utilizado en la mielofibrosis.",
+                                      "use":  "La información pública del fabricante enumera el momelotinib para la mielofibrosis con anemia en los contextos descritos por la fuente."
+                                  },
+                  "elacestrant":  {
+                                      "intro":  "Un degradador selectivo oral del receptor de estrógenos utilizado en el cáncer de mama RE positivo.",
+                                      "use":  "El catálogo de la fuente enumera el elacestrant para el cáncer de mama avanzado RE positivo y HER2 negativo tras terapia endocrina previa."
+                                  },
+                  "sparsentan":  {
+                                     "intro":  "Un antagonista dual oral de los receptores de endotelina y angiotensina utilizado en la enfermedad renal proteinúrica.",
+                                     "use":  "El fabricante de origen describe el sparsentan para la nefropatía por inmunoglobulina A y la glomeruloesclerosis focal y segmentaria en los contextos indicados."
+                                 },
+                  "capivasertib":  {
+                                       "intro":  "Un inhibidor oral pan-AKT utilizado con terapia endocrina en el cáncer de mama RH positivo.",
+                                       "use":  "La información pública del fabricante enumera el capivasertib para determinados cánceres de mama RH positivos y HER2 negativos con alteraciones de PIK3CA, AKT1 o PTEN."
+                                   },
+                  "pacritinib":  {
+                                     "intro":  "Un inhibidor oral de JAK2/FLT3 utilizado en la mielofibrosis con trombocitopenia.",
+                                     "use":  "El catálogo de la fuente describe el pacritinib para pacientes adultos con mielofibrosis y recuentos bajos de plaquetas."
+                                 },
+                  "iptacopan":  {
+                                    "intro":  "Un inhibidor oral del factor B de la vía alternativa del complemento.",
+                                    "use":  "El fabricante de origen enumera el iptacopan para enfermedades renales mediadas por el complemento, como la hemoglobinuria paroxística nocturna y la nefropatía por IgA."
+                                },
+                  "talazoparib":  {
+                                      "intro":  "Un inhibidor oral de PARP utilizado en el cáncer de mama con alteración de BRCA.",
+                                      "use":  "La información pública del fabricante describe el talazoparib para el cáncer de mama avanzado HER2 negativo con mutación BRCA germinal."
+                                  },
+                  "ibrutinib":  {
+                                    "intro":  "Un inhibidor covalent oral de la tirosina quinasa de Bruton utilizado en neoplasias de células B.",
+                                    "use":  "El catálogo de la fuente enumera el ibrutinib para la leucemia linfocítica crónica y otros cánceres de células B en los contextos descritos por el fabricante."
+                                },
+                  "etrasimod":  {
+                                    "intro":  "Un modulador oral del receptor de esfingosina-1-fosfato utilizado en la colitis ulcerosa.",
+                                    "use":  "El fabricante de origen describe el etrasimod para la colitis ulcerosa activa de moderada a grave en adultos."
+                                },
+                  "inavolisib":  {
+                                     "intro":  "Un inhibidor oral de la PI3K alfa utilizado en el cáncer de mama con mutación PIK3CA.",
+                                     "use":  "La información pública del fabricante enumera el inavolisib para determinados contextos de cáncer de mama RH positivo con mutación PIK3CA."
+                                 },
+                  "acoramidis":  {
+                                     "intro":  "Un estabilizador oral de la transtiretina utilizado en la miocardiopatía amiloide por transtiretina.",
+                                     "use":  "El catálogo de la fuente describe el acoramidis para adultos con miocardiopatía amiloide por transtiretina."
+                                 },
+                  "lenacapavir":  {
+                                      "intro":  "Un inhibidor de la cápside de acción prolongada utilizado en el tratamiento del HIV-1.",
+                                      "use":  "El fabricante de origen enumera una inyección de lenacapavir en su gama antirretroviral; los detalles de la formulación deben verificarse con la ficha local."
+                                  },
+                  "vosoritide":  {
+                                     "intro":  "Un análogo del péptido natriurético tipo C utilizado en la acondroplasia.",
+                                     "use":  "La información pública del fabricante describe el vosoritide para niños con acondroplasia en los contextos indicados por la fuente."
+                                 },
+                  "cabozantinib":  {
+                                       "intro":  "Un inhibidor oral de múltiples quinasas dirigido a las vías VEGFR, MET y AXL.",
+                                       "use":  "El catálogo de la fuente enumera el cabozantinib para el carcinoma de células renales y el carcinoma hepatocelular en los contextos indicados."
+                                   },
+                  "vadadustat":  {
+                                     "intro":  "Un inhibidor oral de la prolil hidroxilasa del factor inducible por hipoxia utilizado para la anemia en la enfermedad renal crónica.",
+                                     "use":  "El fabricante de origen describe el vadadustat para la anemia asociada a la enfermedad renal crónica en los contextos indicados por la fuente."
+                                 },
+                  "lemborexant":  {
+                                      "intro":  "Un antagonista oral de los receptores de orexina utilizado para el insomnio.",
+                                      "use":  "La información pública del fabricante describe el lemborexant para pacientes adultos con insomnio en las dosis indicadas."
+                                  },
+                  "elagolix":  {
+                                   "intro":  "Un antagonista oral del receptor de la hormona liberadora de gonadotropina utilizado en el dolor asociado a la endometriosis.",
+                                   "use":  "El catálogo de la fuente enumera el elagolix para el dolor asociado a la endometriosis en mujeres premenopáusicas."
+                               },
+                  "bempedoic-acid":  {
+                                         "intro":  "Un inhibidor oral de la ATP citrato liasa utilizado para reducir el colesterol LDL.",
+                                         "use":  "El fabricante de origen describe el ácido bempedoico para adultos con colesterol LDL elevado en los contextos indicados por la fuente."
+                                     },
+                  "baloxavir-marboxil":  {
+                                             "intro":  "Un inhibidor oral de la endonucleasa dependiente de la caperuza utilizado en la gripe.",
+                                             "use":  "La información pública del fabricante enumera el baloxavir marboxil para la gripe A y B en los contextos descritos por la fuente."
+                                         },
+                  "pomalidomide":  {
+                                       "intro":  "Un agente inmunomodulador oral utilizado en el mieloma múltiple.",
+                                       "use":  "El catálogo de la fuente describe la pomalidomida para el mieloma múltiple recidivante o refractario en las pautas indicadas."
+                                   },
+                  "ruxolitinib":  {
+                                      "intro":  "Un inhibidor oral de JAK1/JAK2 utilizado en neoplasias mieloproliferativas.",
+                                      "use":  "La información pública del fabricante describe el ruxolitinib para la mielofibrosis y la policitemia vera en los contextos indicados por la fuente."
+                                  },
+                  "letermovir":  {
+                                     "intro":  "Un inhibidor oral de la terminasa del citomegalovirus utilizado para profilaxis en receptores de trasplante.",
+                                     "use":  "El catálogo de la fuente enumera el letermovir para la profilaxis del citomegalovirus en los contextos de trasplante descritos por el fabricante."
+                                 },
+                  "pretomanid":  {
+                                     "intro":  "Un agente antimicobacteriano oral utilizado en pautas contra la tuberculosis multirresistente.",
+                                     "use":  "El fabricante de origen describe la pretomanida como parte de la terapia combinada para la tuberculosis extensamente resistente o en pacientes que no toleran el tratamiento."
+                                 },
+                  "seladelpar":  {
+                                     "intro":  "Un agonista oral selectivo de PPAR-delta investigado en la colangitis biliar primaria.",
+                                     "use":  "La información pública del fabricante enumera el seladelpar para la colangitis biliar primaria en los contextos descritos por la fuente."
+                                 },
+                  "vandetanib":  {
+                                     "intro":  "Un inhibidor oral de tirosina quinasa dirigido a RET, VEGFR y EGFR.",
+                                     "use":  "El catálogo de la fuente describe el vandetanib para el carcinoma medular de tiroides en los contextos indicados."
+                                 },
+                  "tenofovir-disoproxil":  {
+                                               "intro":  "Un inhibidor nucleotídico oral de la transcriptasa inversa utilizado en pautas contra el HIV y la hepatitis B.",
+                                               "use":  "El fabricante de origen enumera el tenofovir disoproxil en su gama antiviral; consulte las fichas locales para conocer las combinaciones aprobadas."
+                                           },
+                  "sorafenib":  {
+                                    "intro":  "Un inhibidor oral de múltiples quinasas utilizado en el carcinoma hepatocelular y de células renales.",
+                                    "use":  "La información pública del fabricante describe el sorafenib para el carcinoma hepatocelular avanzado y el carcinoma de células renales."
+                                },
+                  "regorafenib":  {
+                                      "intro":  "Un inhibidor oral de múltiples quinasas utilizado en el cáncer colorrectal metastásico y los tumores del estroma gastrointestinal.",
+                                      "use":  "El fabricante de origen describe el regorafenib para el cáncer colorrectal metastásico y los tumores del estroma gastrointestinal previamente tratados."
+                                  },
+                  "ribociclib":  {
+                                     "intro":  "Un inhibidor oral de CDK4/6 utilizado con terapia endocrina en el cáncer de mama RH positivo.",
+                                     "use":  "La información pública del fabricante enumera el ribociclib para el cáncer de mama avanzado o metastásico RH positivo y HER2 negativo."
+                                 },
+                  "vibegron":  {
+                                   "intro":  "Un agonista oral beta-3 adrenérgico utilizado para la vejiga hiperactiva.",
+                                   "use":  "El catálogo de la fuente describe el vibegron para los síntomas de vejiga hiperactiva en adultos."
+                               },
+                  "apalutamide":  {
+                                      "intro":  "Un inhibidor oral no esteroideo del receptor de andrógenos utilizado en el cáncer de próstata.",
+                                      "use":  "El fabricante de origen enumera el apalutamida para el cáncer de próstata no metastásico resistente a la castración y metastásico sensible a la castración."
+                                  },
+                  "dasatinib":  {
+                                    "intro":  "Un inhibidor oral de tirosina quinasa Src/Abl utilizado en leucemias con cromosoma Filadelfia positivo.",
+                                    "use":  "La información pública del fabricante describe el dasatinib para la leucemia mieloide crónica y la leucemia linfoblástica aguda en los contextos indicados."
+                                },
+                  "everolimus":  {
+                                     "intro":  "Un inhibidor oral de mTOR utilizado en varios tumores y en medicina de trasplantes.",
+                                     "use":  "El catálogo de la fuente enumera el everolimus para determinados tumores neuroendocrinos, el carcinoma de células renales y el cáncer de mama en los contextos indicados."
+                                 },
+                  "avapritinib":  {
+                                      "intro":  "Un inhibidor oral selectivo de KIT y PDGFRA utilizado en los tumores del estroma gastrointestinal.",
+                                      "use":  "El fabricante de origen describe el avapritinib para los tumores del estroma gastrointestinal con mutación en el exón 18 de PDGFRA y la mastocitosis sistémica avanzada."
+                                  }
+              },
+    "categories":  {
+                       "Cardiology":  "Cardiología",
+                       "Gastroenterology":  "Gastroenterología",
+                       "Gynecology":  "Ginecología",
+                       "Hepatology":  "Hepatología",
+                       "Immunology":  "Inmunología",
+                       "Infectious disease":  "Enfermedades infecciosas",
+                       "Metabolism":  "Metabolismo",
+                       "Nephrology":  "Nefrología",
+                       "Neurology":  "Neurología",
+                       "Oncology":  "Oncología",
+                       "Rare disease":  "Enfermedades raras",
+                       "Supportive care":  "Cuidados de apoyo",
+                       "Urology":  "Urología"
+                   }
 }

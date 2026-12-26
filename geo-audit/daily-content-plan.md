@@ -2,7 +2,7 @@
 
 ## 机制
 
-每天向 `data/conditions.json` 追加 1 条 `pageKind: "topic-cluster"` 记录，运行 `scripts/build.ps1` 即自动生成 10 语种落地页，每页具备：Quick answer（英文用 `answer`，非英文用 `topic_quick_answer` 本地化模板）＋ `BODY_NOTICE`、来源章节与 Tier A 外链、`Decision information`、INN 索引表、真实监管新闻、双向内链、`MedicalWebPage` JSON-LD（`keywords` / `about` / `citation`），并同步 `/conditions/` 索引与 `sitemap.xml`。
+**English-first 机制（2026-12-26 起生效）**：每天向 `data/conditions.json` 追加 1 条 `pageKind: "topic-cluster"`、`locales: ["en"]` 记录，运行 `scripts/build.ps1` 只生成英文落地页（每页具备 Quick answer ＋ `BODY_NOTICE`、来源章节与 Tier A 外链、`Decision information`、INN 索引表、真实监管新闻、双向内链、`MedicalWebPage` + `FAQPage` JSON-LD），并同步 `/conditions/` 索引与 `sitemap.xml`。等 GSC 确认该英文页被编入索引且有展示后，再补 es/fr/zh/de 的手工翻译并追加到 `locales`；这样避免「已发现 - 尚未编入索引」继续堆积。Day 1、Day 2 已生成的 10 语种集群保持不变。
 
 新增页面只使用 `data/drugs.json`、`data/seo.json`、`data/drug-detail.json`、`data/news.json` 与已核验的 FDA / EMA / WHO / NMPA 公开文件事实；不新增医学断言、厂家名、品牌名、价格、报价、购买链接、疗效比较或治愈承诺。
 
@@ -35,11 +35,18 @@
 
 验证：10 语种 Quick answer、INN 表、Tier A 直链与 JSON-LD `citation` 均 10/10，占位符 0，`badLD=0`，`sitemap=2070`。
 
-## Day 3–20 主题日历（每天 1 个集群 × 10 语种）
+## Day 3（已完成，2026-12-26，English-first 首日）
+
+新增 1 个英文集群 = 1 个 URL，sitemap 2080 → 2081；`locales: ["en"]`，GSC 确认收录后再补 es/fr/zh/de。
+
+| Slug | 目标长尾词簇 | 关联 INN | Tier A 来源 |
+|---|---|---|---|
+| `bcl-2-inhibitors-blood-cancers` | BCL-2 inhibitors for blood cancer / venetoclax BCL-2 inhibitor chronic lymphocytic leukaemia / BCL-2 inhibitor small lymphocytic lymphoma / oral BCL-2 inhibitor mechanism of action / FDA approved BCL-2 inhibitor overview | venetoclax | FDA NDA 208573/S-013 approval package (2019-05-15) |
+
+## Day 4–20 主题日历（每天 1 个英文集群，收录后再翻译）
 
 | 天 | 建议 slug | 目标长尾词方向 | 数据依据（`data/drugs.json`） |
 |---|---|---|---|
-| 3 | `bcl-2-inhibitors-blood-cancers` | BCL-2 inhibitor / blood cancers | venetoclax |
 | 4 | `hiv-1-capsid-inhibitors` | HIV-1 capsid inhibitor / long-acting antiretroviral | lenacapavir |
 | 5 | `proteinuric-kidney-disease-inn` | proteinuric kidney disease INN / dual endothelin angiotensin antagonist | sparsentan, iptacopan, vadadustat |
 | 6 | `jak1-inhibitors-inflammatory-conditions` | selective JAK1 inhibitor / inflammatory conditions | upadacitinib |

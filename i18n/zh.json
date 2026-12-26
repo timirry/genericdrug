@@ -229,7 +229,13 @@
                "faq_group_sources":  "来源与核查",
                "cond_fq1_q":  "本页汇总了哪些信息？",
                "fq2_a":  "不提供。本站仅发布标注来源的信息，不显示供应商或厂家名称、价格、报价或购买渠道。",
-               "faq_group_topics":  "按主题浏览"
+               "faq_group_topics":  "按主题浏览",
+               "drug_title_tpl":  "{name} - {category}仿制药档案 | World Generic Drug Alliance",
+               "drug_desc_tpl":  "{intro}标注来源的 INN 药品档案：收录剂型、规格、审核日期与来源类型。",
+               "cat_desc_tpl":  "{desc}收录 {count} 个 INN 药品档案，标注来源类型与编辑审核日期。",
+               "cat_title_tpl":  "{category} INN 药品档案 | World Generic Drug Alliance",
+               "cond_title_tpl":  "{h1} | World Generic Drug Alliance",
+               "cond_desc_tpl":  "{area} 公开来源信息概览：收录 {count} 个 INN 药品档案，标注来源类型与审核日期。"
            },
     "pages":  {
                   "about":  "\u003csection class=\u0027page-hero\u0027\u003e\u003cdiv class=\u0027shell\u0027\u003e\u003cnav class=\u0027breadcrumbs\u0027 aria-label=\u0027Breadcrumb\u0027\u003e\u003ca href=\u0027{{BASE}}/\u0027\u003e{{T_breadcrumb_home}}\u003c/a\u003e\u003cspan aria-hidden=\u0027true\u0027\u003e/\u003c/span\u003e\u003cspan aria-current=\u0027page\u0027\u003e{{T_nav_about}}\u003c/span\u003e\u003c/nav\u003e\u003cp class=\u0027eyebrow\u0027\u003e关于我们\u003c/p\u003e\u003ch1\u003e关于世界仿制药联盟\u003c/h1\u003e\u003cp class=\u0027page-lede\u0027\u003e世界仿制药联盟（World Generic Drug Alliance）是在香港注册的非营利公益组织，由全球医学专家、制药企业、原料药与中间体企业、研发机构和大学共同发起，面向全球发布带来源标注的药品信息。\u003c/p\u003e\u003c/div\u003e\u003c/section\u003e\u003csection class=\u0027section section-compact\u0027\u003e\u003cdiv class=\u0027shell prose narrow\u0027\u003e\u003ch2\u003e我们的宗旨\u003c/h2\u003e\u003cp\u003e我们提供一个稳定、可引用的参考来源，帮助各地读者理解仿制药。所有页面以国际非专利药名（INN）为标识，并显示来源与审核日期。本内容非专业医疗建议，一切关于仿制药的问题，请联系我们。\u003c/p\u003e\u003ch2\u003e发起方\u003c/h2\u003e\u003cul\u003e\u003cli\u003e肿瘤、感染等领域的医学专家与临床医生。\u003c/li\u003e\u003cli\u003e重视透明药品信息的制药企业。\u003c/li\u003e\u003cli\u003e支持研发与供应链的原料药及中间体企业。\u003c/li\u003e\u003cli\u003e研究药品与可及性的研发机构。\u003c/li\u003e\u003cli\u003e提供独立专业知识的大学与学术部门。\u003c/li\u003e\u003c/ul\u003e\u003cp\u003e发起方与成员贡献专业知识和公开信息，但不控制编辑决策，不授予监管权限，也不认证任何产品。参与不等于对特定药品、厂商或供应商的背书。\u003c/p\u003e\u003ch2\u003e我们发布什么\u003c/h2\u003e\u003cul\u003e\u003cli\u003e以 INN、剂型和规格为核心的药品档案。\u003c/li\u003e\u003cli\u003e机制概述与带来源标注的用途描述。\u003c/li\u003e\u003cli\u003e不带商业框架的治疗领域页面。\u003c/li\u003e\u003cli\u003e说明边界的编辑、隐私与使用条款页面。\u003c/li\u003e\u003c/ul\u003e\u003ch2\u003e关于仿制药的问题\u003c/h2\u003e\u003cp\u003e本内容非专业医疗建议，一切关于仿制药的问题，请联系我们。\u003c/p\u003e\u003ch2 id=\u0027for-partners\u0027\u003e面向研究与产业伙伴\u003c/h2\u003e\u003cp\u003e我们欢迎就公开研究、法规动态和药品参考数据进行信息交流。一切关于仿制药的问题，请联系我们。\u003c/p\u003e\u003ca class=\u0027btn btn-primary\u0027 href=\u0027{{BASE}}/contact/\u0027\u003e联系信息台\u003c/a\u003e\u003cdiv class=\u0027callout\u0027\u003e\u003cstrong\u003e独立性声明。\u003c/strong\u003e 本联盟与世界卫生组织、FDA、EMA 或任何国家监管机构无关联，任何公共机构均不背书本站。厂商、供应商、研究人员或大学的参与不构成监管批准或产品认证。\u003c/div\u003e\u003c/div\u003e\u003c/section\u003e",
