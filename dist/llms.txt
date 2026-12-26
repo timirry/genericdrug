@@ -35,9 +35,21 @@
 - [Datopotamab deruxtecan for NSCLC and breast cancer - public-source overview](https://genericdrug.world/conditions/datopotamab-deruxtecan-nsclc-breast-cancer/): US Food and Drug Administration; reviewed 2026-12-11.
 - [KRAS G12C inhibitors in oncology - public-source overview](https://genericdrug.world/conditions/kras-g12c-inhibitors-oncology/): US Food and Drug Administration; reviewed 2026-12-11.
 - [BCL-2 inhibitors in blood cancers - public-source overview](https://genericdrug.world/conditions/bcl-2-inhibitors-blood-cancers/): US Food and Drug Administration; reviewed 2026-12-11.
+- [HIV-1 capsid inhibitors - public-source overview](https://genericdrug.world/conditions/hiv-1-capsid-inhibitors/): US Food and Drug Administration; reviewed 2026-12-11.
+
+## Frequently asked questions
+- [FAQ hub](https://genericdrug.world/faq/)
+- [Daraxonrasib FAQ](https://genericdrug.world/faq/daraxonrasib/)
+- [Dordaviprone FAQ](https://genericdrug.world/faq/dordaviprone/)
+- [Vorasidenib FAQ](https://genericdrug.world/faq/vorasidenib/)
+- [Pancreatic cancer FAQ](https://genericdrug.world/faq/pancreatic-cancer/)
+- [Diffuse midline glioma FAQ](https://genericdrug.world/faq/diffuse-midline-glioma/)
+- [IDH-mutant glioma FAQ](https://genericdrug.world/faq/idh-mutant-glioma/)
+
+## On-site information assistant
+> The on-site assistant answers from this site's public-source profiles and curated FAQ pages only. It does not provide medical advice, diagnosis, dosage instructions, prices, quotations or product availability. Curated answers carry links to the relevant profile and, where available, the public regulatory source.
 
 ## Policies
-- [Frequently asked questions](https://genericdrug.world/faq/)
 - [Editorial policy](https://genericdrug.world/editorial-policy/)
 - [Information sources](https://genericdrug.world/sources/)
 - [About the alliance](https://genericdrug.world/about/)

@@ -43,7 +43,15 @@
 |---|---|---|---|
 | `bcl-2-inhibitors-blood-cancers` | BCL-2 inhibitors for blood cancer / venetoclax BCL-2 inhibitor chronic lymphocytic leukaemia / BCL-2 inhibitor small lymphocytic lymphoma / oral BCL-2 inhibitor mechanism of action / FDA approved BCL-2 inhibitor overview | venetoclax | FDA NDA 208573/S-013 approval package (2019-05-15) |
 
-## Day 4–20 主题日历（每天 1 个英文集群，收录后再翻译）
+## Day 4（已完成，2026-12-26）
+
+新增 1 个英文集群 = 1 个 URL；`locales: ["en"]`，GSC 确认收录后再补 es/fr/zh/de。
+
+| Slug | 目标长尾词簇 | 关联 INN | Tier A 来源 |
+|---|---|---|---|
+| `hiv-1-capsid-inhibitors` | HIV-1 capsid inhibitor / long-acting antiretroviral injection / lenacapavir HIV-1 capsid inhibitor mechanism / twice-yearly HIV PrEP FDA approval / FDA approved HIV-1 capsid inhibitor overview | lenacapavir | FDA NDA 220020 approval package (2025-06-18) |
+
+## Day 5–20 主题日历（每天 1 个英文集群，收录后再翻译）
 
 | 天 | 建议 slug | 目标长尾词方向 | 数据依据（`data/drugs.json`） |
 |---|---|---|---|

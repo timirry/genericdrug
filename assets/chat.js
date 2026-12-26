@@ -3,6 +3,21 @@
   if (!cfg || !cfg.strings) return;
   var s = cfg.strings;
 
+  function track(name, extra) {
+    if (!window.dataLayer) return;
+    var payload = { event: name, lang: cfg.lang || 'en' };
+    if (extra) {
+      for (var k in extra) {
+        if (Object.prototype.hasOwnProperty.call(extra, k)) payload[k] = extra[k];
+      }
+    }
+    window.dataLayer.push(payload);
+  }
+
+  function safeUrl(url) {
+    return typeof url === 'string' && (/^\//.test(url) || /^https:\/\//.test(url)) ? url : '';
+  }
+
   var launcher = document.createElement('button');
   launcher.type = 'button';
   launcher.className = 'chat-launcher';
@@ -58,7 +73,10 @@
   launcher.addEventListener('click', function () {
     panel.hidden = !panel.hidden;
     launcher.setAttribute('aria-expanded', panel.hidden ? 'false' : 'true');
-    if (!panel.hidden) input.focus();
+    if (!panel.hidden) {
+      track('chat_open', { state: 'open' });
+      input.focus();
+    }
   });
 
   function addMessage(text, who) {
@@ -70,6 +88,32 @@
     return msg;
   }
 
+  function appendCitations(parent, citations) {
+    if (!citations || !citations.length) return;
+    var list = document.createElement('div');
+    list.className = 'chat-cites';
+    var label = document.createElement('span');
+    label.className = 'chat-cites-label';
+    label.textContent = s.chat_sources || 'Sources';
+    list.appendChild(label);
+    var count = 0;
+    for (var i = 0; i < citations.length && count < 4; i++) {
+      var url = safeUrl(citations[i] && citations[i].url);
+      if (!url) continue;
+      var a = document.createElement('a');
+      a.className = 'chat-cite';
+      a.href = url;
+      if (/^https:\/\//.test(url)) {
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+      }
+      a.textContent = (citations[i].title || url).slice(0, 90);
+      list.appendChild(a);
+      count++;
+    }
+    if (count) parent.appendChild(list);
+  }
+
   form.addEventListener('submit', function (event) {
     event.preventDefault();
     var question = input.value.trim();
@@ -78,6 +122,7 @@
     input.value = '';
     send.disabled = true;
     var pending = addMessage('...', 'assistant');
+    track('chat_ask', { question_length: question.length });
 
     fetch('/api/ask', {
       method: 'POST',
@@ -89,7 +134,11 @@
         return response.json();
       })
       .then(function (data) {
+        var mode = (data && data.mode) || 'llm';
         pending.textContent = (data && data.answer) ? data.answer : s.chat_error;
+        appendCitations(pending, data && data.citations);
+        if (mode === 'curated') track('chat_faq_hit', { mode: mode });
+        if (mode === 'error' || mode === 'rate_limit') track('chat_error', { mode: mode });
         var c = data && data.contact;
         if (c && c.email) {
           var subject = 'Information question - ' + cfg.lang;
@@ -100,9 +149,18 @@
           pending.appendChild(document.createElement('br'));
           pending.appendChild(link);
         }
+        if (mode !== 'curated' && (s.chat_enquiry || cfg.enquiryUrl)) {
+          var enquiry = document.createElement('a');
+          enquiry.className = 'chat-contact';
+          enquiry.href = cfg.enquiryUrl || '/contact/#enquiry';
+          enquiry.textContent = s.chat_enquiry || 'Send an enquiry';
+          pending.appendChild(document.createElement('br'));
+          pending.appendChild(enquiry);
+        }
       })
       .catch(function () {
         pending.textContent = s.chat_error;
+        track('chat_error', { mode: 'network' });
       })
       .then(function () {
         send.disabled = false;

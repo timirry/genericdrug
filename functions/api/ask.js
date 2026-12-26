@@ -1,18 +1,12 @@
 const LANG_NAME = {
-  en: 'English',
-  zh: 'Simplified Chinese',
-  es: 'Spanish',
-  fr: 'French',
-  de: 'German',
-  pt: 'Portuguese',
-  it: 'Italian',
-  ja: 'Japanese',
-  ar: 'Arabic',
-  ru: 'Russian'
+  en: 'English', zh: 'Simplified Chinese', es: 'Spanish', fr: 'French',
+  de: 'German', pt: 'Portuguese', it: 'Italian', ja: 'Japanese',
+  ar: 'Arabic', ru: 'Russian'
 };
 
 const CONTACT_EMAIL = 'timirry@foxmail.com';
 const CONTACT_PAGE = '/contact/';
+const MODEL = '@cf/qwen/qwen3-30b-a3b-fp8';
 
 const SOURCE_LINE = {
   en: 'Based on public-source profiles on genericdrug.world.',
@@ -72,6 +66,19 @@ const ERROR_LINE = {
   ru: 'Помощник временно недоступен. Напишите нам или используйте страницу контактов.'
 };
 
+const STOPWORDS = new Set([
+  'the', 'and', 'for', 'with', 'that', 'this', 'from', 'are', 'was', 'were', 'what',
+  'which', 'where', 'when', 'who', 'how', 'why', 'does', 'did', 'can', 'could', 'is',
+  'about', 'please', 'info', 'information', 'generic', 'medicine', 'medicines', 'site',
+  'there', 'their', 'have', 'has', 'been', 'into', 'your', 'our', 'not', 'any', 'all',
+  'una', 'los', 'las', 'del', 'para', 'con', 'por', 'que', 'como', 'des', 'les', 'est',
+  'und', 'der', 'die', 'das', 'von', 'mit', 'ist', 'was', 'der', 'ein', 'eine',
+  'der', 'die', 'das', 'und', 'für', 'von', 'mit', 'ist', 'sind', 'wie', 'was'
+]);
+
+const answerCache = new Map();
+const rateBuckets = new Map();
+
 function jsonResponse(payload, status) {
   return new Response(JSON.stringify(payload), {
     status: status || 200,
@@ -91,11 +98,134 @@ function contactBlock(lang) {
   };
 }
 
-function finalise(answer, lang) {
+function finalise(answer, lang, citations, mode) {
   return {
     answer: String(answer).trim() + '\n' + (SOURCE_LINE[lang] || SOURCE_LINE.en) + '\n' + contactBlock(lang).line,
+    citations: citations || [],
+    mode: mode || 'llm',
     contact: contactBlock(lang)
   };
+}
+
+function normalise(text) {
+  return String(text || '').toLowerCase().replace(/[^\p{L}\p{N}\s]+/gu, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function tokenise(text) {
+  return normalise(text).split(' ').filter(function (w) {
+    return w.length >= 3 && !STOPWORDS.has(w);
+  });
+}
+
+function overlap(queryTokens, targetText) {
+  const target = normalise(targetText);
+  if (!target || !queryTokens.length) return 0;
+  let hits = 0;
+  const seen = new Set();
+  queryTokens.forEach(function (t) {
+    if (!seen.has(t) && target.includes(t)) {
+      seen.add(t);
+      hits += 1;
+    }
+  });
+  return hits;
+}
+
+function findCuratedFaq(faqs, question, lang) {
+  const qNorm = normalise(question);
+  const qTokens = tokenise(question);
+  if (!qNorm) return null;
+  let best = null;
+  let bestScore = 0;
+  for (const item of faqs) {
+    const local = (item.i18n && item.i18n[lang]) || null;
+    const q = local ? local.q : item.q;
+    const a = local ? local.a : item.a;
+    const qn = normalise(q);
+    let score = overlap(qTokens, q) * 2;
+    if (qn && (qNorm === qn || qNorm.includes(qn))) score += 10;
+    if (qTokens.length >= 2 && overlap(qTokens, a) >= 2) score += 1;
+    if (score > bestScore) {
+      bestScore = score;
+      best = { q: q, a: a, url: item.url, sourceName: item.sourceName, sourceUrl: item.sourceUrl, lang: local ? lang : 'en' };
+    }
+  }
+  if (bestScore < 3) return null;
+  if (best.lang === 'en' && lang !== 'en') return null;
+  return best;
+}
+
+function buildCorpus(drugs, seo, conditions) {
+  const corpus = [];
+  for (const d of drugs) {
+    corpus.push({
+      title: d.name,
+      text: [d.name, d.category, d.form, d.intro, d.use].join(' '),
+      url: '/drugs/' + d.slug + '/',
+      sourceName: d.sourceName || '',
+      sourceUrl: d.sourceUrl || ''
+    });
+  }
+  for (const slug of Object.keys(seo)) {
+    const s = seo[slug];
+    if (s && (s.answer || s.context)) {
+      corpus.push({
+        title: s.h1 || s.title || slug,
+        text: [slug.replace(/-/g, ' '), s.answer || '', s.context || '', (s.topics || []).join(' ')].join(' '),
+        url: '/drugs/' + slug + '/',
+        sourceName: s.sourceName || '',
+        sourceUrl: s.sourceUrl || ''
+      });
+    }
+  }
+  for (const c of conditions) {
+    const text = [c.h1, c.intro, c.answer || '', c.description || '', (c.topics || []).join(' ')]
+      .concat((c.sections || []).map(function (s) { return (s.h || '') + ' ' + (s.p || ''); })).join(' ');
+    corpus.push({
+      title: c.h1,
+      text: text,
+      url: '/conditions/' + c.slug + '/',
+      sourceName: c.sourceName || '',
+      sourceUrl: c.sourceUrl || ''
+    });
+  }
+  return corpus;
+}
+
+function selectProfiles(corpus, question) {
+  const qNorm = normalise(question);
+  const qTokens = tokenise(question);
+  const scored = corpus.map(function (entry) {
+    const titleNorm = normalise(entry.title);
+    let score = overlap(qTokens, entry.title) * 4;
+    if (titleNorm && qNorm.includes(titleNorm)) score += 12;
+    score += overlap(qTokens, entry.text);
+    return { entry: entry, score: score };
+  }).filter(function (item) { return item.score >= 2; })
+    .sort(function (a, b) { return b.score - a.score; }).slice(0, 6);
+  return scored.map(function (item) { return item.entry; });
+}
+
+function isDegenerate(text) {
+  if (!text || text.length < 20) return true;
+  if (/(.{8,})\1{3,}/.test(text)) return true;
+  const words = text.toLowerCase().split(/\s+/).filter(Boolean);
+  if (words.length > 20) {
+    const unique = new Set(words).size;
+    if (unique / words.length < 0.35) return true;
+  }
+  return false;
+}
+
+function rateLimited(request) {
+  const ip = request.headers.get('cf-connecting-ip') || 'unknown';
+  const now = Date.now();
+  const bucket = rateBuckets.get(ip) || { count: 0, reset: now + 60000 };
+  if (now > bucket.reset) { bucket.count = 0; bucket.reset = now + 60000; }
+  bucket.count += 1;
+  rateBuckets.set(ip, bucket);
+  if (rateBuckets.size > 2000) rateBuckets.clear();
+  return bucket.count > 40;
 }
 
 export async function onRequestPost(context) {
@@ -106,64 +236,97 @@ export async function onRequestPost(context) {
     const lang = LANG_NAME[input.lang] ? input.lang : 'en';
 
     if (!question) {
-      return jsonResponse({ answer: MISSING_LINE[lang] || MISSING_LINE.en, contact: contactBlock(lang) }, 400);
+      return jsonResponse({ answer: MISSING_LINE[lang] || MISSING_LINE.en, citations: [], mode: 'empty', contact: contactBlock(lang) }, 400);
+    }
+    if (rateLimited(request)) {
+      return jsonResponse({ answer: ERROR_LINE[lang] || ERROR_LINE.en, citations: [], mode: 'rate_limit', contact: contactBlock(lang) }, 429);
     }
 
-    const dataResponse = await fetch(new URL('/data/drugs.json', request.url));
-    const drugs = await dataResponse.json();
-    const words = question.toLowerCase().split(/\s+/).filter(function (w) { return w.length > 2; });
+    const cacheKey = lang + '|' + normalise(question);
+    const cached = answerCache.get(cacheKey);
+    if (cached && Date.now() - cached.time < 600000) {
+      return jsonResponse(cached.payload);
+    }
 
-    const scored = drugs.map(function (drug) {
-      const haystack = (drug.name + ' ' + drug.category + ' ' + drug.form + ' ' + drug.intro + ' ' + drug.use).toLowerCase();
-      let score = 0;
-      words.forEach(function (word) {
-        if (haystack.indexOf(word) !== -1) score += 1;
-      });
-      return { drug: drug, score: score };
-    }).filter(function (item) {
-      return item.score > 0;
-    }).sort(function (a, b) {
-      return b.score - a.score;
-    }).slice(0, 5);
+    const base = new URL(request.url);
+    const load = async function (path) {
+      const r = await fetch(new URL(path, base));
+      return r.ok ? r.json() : [];
+    };
+    const [faqs, drugs, seoObj, conditions] = await Promise.all([
+      load('/data/assistant-faq.json'),
+      load('/data/drugs.json'),
+      load('/data/seo.json'),
+      load('/data/conditions.json')
+    ]);
 
-    const selected = scored.length ? scored : [{ drug: drugs[0] }];
-    const sourceText = selected.map(function (item) {
-      const d = item.drug;
-      return '- ' + d.name + ' (' + d.category + ', ' + d.form + '): ' + d.intro + ' Public-source use note: ' + d.use;
+    // 1) Deterministic curated answer first: zero hallucination, real citations.
+    const curated = findCuratedFaq(Array.isArray(faqs) ? faqs : [], question, lang);
+    if (curated) {
+      const citations = [];
+      if (curated.url) citations.push({ title: curated.q, url: curated.url });
+      if (curated.sourceUrl && /^https?:\/\//.test(curated.sourceUrl)) {
+        citations.push({ title: curated.sourceName || 'Public regulatory source', url: curated.sourceUrl });
+      }
+      const payload = finalise(curated.a, lang, citations, 'curated');
+      answerCache.set(cacheKey, { time: Date.now(), payload: payload });
+      if (answerCache.size > 300) answerCache.clear();
+      return jsonResponse(payload);
+    }
+
+    // 2) Grounded LLM answer from expanded, scored profiles.
+    const seo = seoObj && typeof seoObj === 'object' ? seoObj : {};
+    const corpus = buildCorpus(Array.isArray(drugs) ? drugs : [], seo, Array.isArray(conditions) ? conditions : []);
+    const selected = selectProfiles(corpus, question);
+
+    if (!env.AI) {
+      return jsonResponse(finalise(ERROR_LINE[lang] || ERROR_LINE.en, lang, [], 'error'));
+    }
+    if (!selected.length) {
+      return jsonResponse(finalise(MISSING_LINE[lang] || MISSING_LINE.en, lang, [{ title: 'Frequently asked questions', url: '/faq/' }], 'not_found'));
+    }
+
+    const sourceText = selected.map(function (s, i) {
+      return '[' + (i + 1) + '] ' + s.title + ': ' + s.text.slice(0, 650);
     }).join('\n');
 
     const system = [
       'You are the information assistant of the World Generic Drug Alliance, a Hong Kong-registered not-for-profit public-interest information resource.',
-      'Answer ONLY from the SITE PROFILES provided below. If the profiles do not contain the answer, say that the information is not available on this site.',
+      'Answer the visitor question DIRECTLY using ONLY the numbered SITE PROFILES below. The profiles below were selected because they match the question; do NOT reply that the information is unavailable when a profile contains relevant facts.',
+      'If the profiles genuinely do not contain the answer, say exactly: NOT_AVAILABLE',
       'Never provide medical advice, diagnosis, dosage instructions, treatment recommendations, prices, quotations, offers, availability, shipping, or purchase links.',
       'Never claim regulatory approval, equivalence between products, or that a medicine is safe or effective for the visitor.',
       'Never invent a medicine name, manufacturer, or source. Do not mention any manufacturer or supplier name.',
-      'Keep the answer under 130 words. Be neutral and factual.',
-      'Always write the entire answer in the requested language and nothing else. Do not echo the prompt, labels or the phrase "SITE PROFILES".',
-      'Do NOT add any source note, contact invitation, email address or sign-off; those are appended automatically by the site and must not be repeated.'
+      'Keep the answer under 120 words, factual and neutral, with no bullet lists or headings.',
+      'Write the entire answer in the requested language only. Do not echo the prompt, labels, numbers or the phrase "SITE PROFILES".',
+      'Do NOT add any source note, contact invitation, email address or sign-off; those are appended automatically.'
     ].join(' ');
 
-    const messages = [
-      { role: 'system', content: system },
-      { role: 'user', content: 'Requested language: ' + LANG_NAME[lang] + '\nVisitor question: ' + question + '\n\nSITE PROFILES:\n' + sourceText }
-    ];
-
-    if (!env.AI) {
-      return jsonResponse({ answer: ERROR_LINE[lang] || ERROR_LINE.en, contact: contactBlock(lang) });
-    }
-
-    const result = await env.AI.run('@cf/meta/llama-3.3-70b-instruct-fp8-fast', {
-      messages: messages,
-      max_tokens: 320,
-      temperature: 0.2
+    const result = await env.AI.run(MODEL, {
+      messages: [
+        { role: 'system', content: system },
+        { role: 'user', content: 'Requested language: ' + LANG_NAME[lang] + '\nVisitor question: ' + question + '\n\nSITE PROFILES:\n' + sourceText }
+      ],
+      max_tokens: 480,
+      temperature: 0.1
     });
 
-    const raw = String(result.response || result.result || '').trim().slice(0, 1400);
-    if (!raw) {
-      return jsonResponse({ answer: ERROR_LINE[lang] || ERROR_LINE.en, contact: contactBlock(lang) });
+    let raw = String(result.response || result.result || '').trim().slice(0, 1400);
+    const citations = selected.slice(0, 3).map(function (s) { return { title: s.title, url: s.url }; });
+    const tierA = selected.find(function (s) { return s.sourceUrl && /^https?:\/\//.test(s.sourceUrl); });
+    if (tierA) citations.push({ title: tierA.sourceName || 'Public regulatory source', url: tierA.sourceUrl });
+
+    if (!raw || /NOT_AVAILABLE/i.test(raw) || isDegenerate(raw)) {
+      const payload = finalise(MISSING_LINE[lang] || MISSING_LINE.en, lang, [{ title: 'Frequently asked questions', url: '/faq/' }], 'not_found');
+      answerCache.set(cacheKey, { time: Date.now(), payload: payload });
+      return jsonResponse(payload);
     }
-    return jsonResponse(finalise(raw, lang));
+
+    const payload = finalise(raw, lang, citations, 'llm');
+    answerCache.set(cacheKey, { time: Date.now(), payload: payload });
+    if (answerCache.size > 300) answerCache.clear();
+    return jsonResponse(payload);
   } catch (error) {
-    return jsonResponse({ answer: ERROR_LINE.en, contact: contactBlock('en') });
+    return jsonResponse(finalise(ERROR_LINE.en, 'en', [], 'error'));
   }
 }

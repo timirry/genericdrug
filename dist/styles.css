@@ -331,6 +331,10 @@ li { margin-bottom: 0.45em; }
 /* AI assistant contact call-to-action */
 .chat-contact { display: inline-block; margin-top: 6px; padding: 5px 10px; border: 1px solid var(--teal); border-radius: 6px; color: var(--teal-dark); font-size: 0.82rem; font-weight: 700; text-decoration: none; }
 .chat-contact:hover { background: var(--teal); color: #fff; text-decoration: none; }
+.chat-cites { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.chat-cites-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-3); margin-right: 2px; }
+.chat-cite { display: inline-block; padding: 3px 7px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface); color: var(--teal-dark); font-size: 0.72rem; line-height: 1.35; text-decoration: none; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chat-cite:hover { background: var(--teal-soft); border-color: var(--teal); text-decoration: none; }
 
 /* Medicine detail: table of contents, deep-dive sections, FAQ */
 .drug-toc { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px; margin-bottom: 20px; }

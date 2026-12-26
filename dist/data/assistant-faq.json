@@ -1,0 +1,770 @@
+[
+    {
+        "id":  "gen1",
+        "group":  "general",
+        "lang":  "all",
+        "q":  "What is an INN medicine profile?",
+        "a":  "An INN profile records public-source information about a medicine international nonproprietary name, dosage form, recorded strengths and therapeutic area. It is an information record, not a product listing.",
+        "url":  "/faq/",
+        "sourceName":  "World Generic Drug Alliance",
+        "sourceUrl":  "/faq/",
+        "i18n":  {
+                     "en":  {
+                                "q":  "What is an INN medicine profile?",
+                                "a":  "An INN profile records public-source information about a medicine international nonproprietary name, dosage form, recorded strengths and therapeutic area. It is an information record, not a product listing."
+                            },
+                     "es":  {
+                                "q":  "Qué es un perfil de medicamento INN?",
+                                "a":  "Un perfil INN recopila información de fuentes públicas sobre la denominación común internacional, forma farmacéutica, concentraciones registradas y área terapéutica. Es un registro informativo, no un catálogo de productos."
+                            },
+                     "fr":  {
+                                "q":  "Qu\u0027est-ce qu\u0027une fiche de médicament INN ?",
+                                "a":  "Une fiche INN rassemble des informations issues de sources publiques sur la dénomination commune internationale, la forme galénique, les dosages consignés et le domaine thérapeutique. Il s\u0027agit d\u0027un enregistrement d\u0027information, pas d\u0027un catalogue de produits."
+                            },
+                     "zh":  {
+                                "q":  "什么是 INN 药品档案？",
+                                "a":  "INN 档案记录药品国际非专利名称的公开来源信息，包括剂型、收录规格与治疗领域。它是信息记录，不是产品目录。"
+                            },
+                     "de":  {
+                                "q":  "Was ist ein INN-Arzneimittelprofil?",
+                                "a":  "Ein INN-Profil dokumentiert öffentlich zugängliche Quellenangaben zum internationalen Freinamen, zur Darreichungsform, zu erfassten Stärken und zum Therapiegebiet. Es ist ein Informationsdatensatz, kein Produktkatalog."
+                            },
+                     "pt":  {
+                                "q":  "O que é um perfil de medicamento INN?",
+                                "a":  "Um perfil INN reúne informação de fontes públicas sobre a denominação comum internacional, forma farmacêutica, dosagens registadas e área terapêutica. É um registo informativo, não um catálogo de produtos."
+                            },
+                     "it":  {
+                                "q":  "Che cos\u0027è un profilo di medicinale INN?",
+                                "a":  "Un profilo INN raccoglie informazioni da fonti pubbliche sulla denominazione comune internazionale, forma farmaceutica, dosaggi registrati e area terapeutica. È un documento informativo, non un catalogo di prodotti."
+                            },
+                     "ja":  {
+                                "q":  "INN 医薬品プロフィールとは何ですか？",
+                                "a":  "INN プロフィールは、国際一般名、剤形、記載されている規格、治療分野についての公開情報源の記録です。製品カタログではなく情報記録です。"
+                            },
+                     "ar":  {
+                                "q":  "ما هو ملف الدواء بالاسم الدولي غير الملكي؟",
+                                "a":  "يسجّل الملف معلومات من مصادر عامة حول الاسم الدولي غير الملكي للدواء وشكل الجرعة والتركيزات المسجّلة والمجال العلاجي. وهو سجل معلومات وليس كتالوج منتجات."
+                            },
+                     "ru":  {
+                                "q":  "Что такое профиль лекарства по МНН?",
+                                "a":  "Профиль по МНН собирает сведения из открытых источников о международном непатентованном наименовании, лекарственной форме, зарегистрированных дозировках и терапевтической области. Это информационная запись, а не каталог продукции."
+                            }
+                 }
+    },
+    {
+        "id":  "gen2",
+        "group":  "general",
+        "lang":  "all",
+        "q":  "Does this site sell medicines or provide prices?",
+        "a":  "No. This site publishes source-attributed information only. It does not display supplier or manufacturer names, prices, quotations or purchase channels.",
+        "url":  "/faq/",
+        "sourceName":  "World Generic Drug Alliance",
+        "sourceUrl":  "/faq/",
+        "i18n":  {
+                     "en":  {
+                                "q":  "Does this site sell medicines or provide prices?",
+                                "a":  "No. This site publishes source-attributed information only. It does not display supplier or manufacturer names, prices, quotations or purchase channels."
+                            },
+                     "es":  {
+                                "q":  "Este sitio vende medicamentos o indica precios?",
+                                "a":  "No. Este sitio publica únicamente información con fuente atribuida y no muestra nombres de proveedores o fabricantes, precios, cotizaciones ni canales de compra."
+                            },
+                     "fr":  {
+                                "q":  "Ce site vend-il des médicaments ou indique-t-il des prix ?",
+                                "a":  "Non. Ce site publie uniquement des informations avec attribution de source et n\u0027affiche ni noms de fournisseurs ou de fabricants, ni prix, ni devis, ni canaux d\u0027achat."
+                            },
+                     "zh":  {
+                                "q":  "本站是否销售药品或提供价格？",
+                                "a":  "不提供。本站仅发布标注来源的信息，不显示供应商或厂家名称、价格、报价或购买渠道。"
+                            },
+                     "de":  {
+                                "q":  "Verkauft diese Website Arzneimittel oder nennt sie Preise?",
+                                "a":  "Nein. Diese Website veröffentlicht ausschließlich quellenbasierte Informationen und nennt keine Lieferanten- oder Herstellernamen, Preise, Angebote oder Bezugswege."
+                            },
+                     "pt":  {
+                                "q":  "Este site vende medicamentos ou indica preços?",
+                                "a":  "Não. Este site publica apenas informação com fonte atribuída e não apresenta nomes de fornecedores ou fabricantes, preços, cotações nem canais de compra."
+                            },
+                     "it":  {
+                                "q":  "Questo sito vende medicinali o indica prezzi?",
+                                "a":  "No. Questo sito pubblica solo informazioni con attribuzione della fonte e non mostra nomi di fornitori o produttori, prezzi, preventivi o canali di acquisto."
+                            },
+                     "ja":  {
+                                "q":  "本サイトは医薬品の販売や価格提示を行っていますか？",
+                                "a":  "いいえ。本サイトは出典を明記した情報のみを掲載し、供給者・製造者名、価格、見積もり、購入経路は表示しません。"
+                            },
+                     "ar":  {
+                                "q":  "هل يبيع هذا الموقع أدوية أو يقدّم أسعارًا؟",
+                                "a":  "لا. ينشر الموقع معلومات موثّقة بالمصادر فقط ولا يعرض أسماء الموردين أو المصنّعين أو الأسعار أو عروض الأسعار أو قنوات الشراء."
+                            },
+                     "ru":  {
+                                "q":  "Продаёт ли сайт лекарства или указывает цены?",
+                                "a":  "Нет. Сайт публикует только информацию с указанием источника и не показывает имена поставщиков или производителей, цены, коммерческие предложения и каналы покупки."
+                            }
+                 }
+    },
+    {
+        "id":  "gen3",
+        "group":  "general",
+        "lang":  "all",
+        "q":  "How do I verify the source behind a page?",
+        "a":  "Each profile records the type of public source used and the date of editorial review. Where a public regulatory document is available we link to it directly; otherwise the source record is kept on file and can be requested through the contact page.",
+        "url":  "/faq/",
+        "sourceName":  "World Generic Drug Alliance",
+        "sourceUrl":  "/sources/",
+        "i18n":  {
+                     "en":  {
+                                "q":  "How do I verify the source behind a page?",
+                                "a":  "Each profile records the type of public source used and the date of editorial review. Where a public regulatory document is available we link to it directly; otherwise the source record is kept on file and can be requested through the contact page."
+                            },
+                     "es":  {
+                                "q":  "Cómo verifico la fuente de una página?",
+                                "a":  "Cada perfil registra el tipo de fuente pública utilizada y la fecha de revisión editorial. Cuando existe un documento regulatorio público se enlaza directamente; de lo contrario, el registro de fuente se conserva y puede solicitarse a través de la página de contacto."
+                            },
+                     "fr":  {
+                                "q":  "Comment vérifier la source d\u0027une page ?",
+                                "a":  "Chaque fiche consigne le type de source publique utilisée et la date de revue éditoriale. Lorsqu\u0027un document réglementaire public est disponible, il est lié directement ; sinon, le dossier de source est conservé et peut être demandé via la page de contact."
+                            },
+                     "zh":  {
+                                "q":  "如何核查页面背后的来源？",
+                                "a":  "每份档案均记录所用公开来源类型与编辑审核日期；有公开监管文件时直接外链，否则来源记录留档可索取。"
+                            },
+                     "de":  {
+                                "q":  "Wie prüfe ich die Quelle einer Seite?",
+                                "a":  "Jedes Profil dokumentiert den Typ der öffentlichen Quelle und das Datum der redaktionellen Prüfung. Ist ein öffentliches Zulassungsdokument verfügbar, wird es direkt verlinkt; andernfalls wird der Quellennachweis archiviert und kann über die Kontaktseite angefordert werden."
+                            },
+                     "pt":  {
+                                "q":  "Como verifico a fonte de uma página?",
+                                "a":  "Cada perfil regista o tipo de fonte pública utilizada e a data de revisão editorial. Quando existe um documento regulamentar público, este é ligado diretamente; caso contrário, o registo da fonte é mantido em arquivo e pode ser solicitado através da página de contacto."
+                            },
+                     "it":  {
+                                "q":  "Come verifico la fonte di una pagina?",
+                                "a":  "Ogni profilo registra il tipo di fonte pubblica utilizzata e la data di revisione editoriale. Quando è disponibile un documento regolatore pubblico viene collegato direttamente; in caso contrario il registro della fonte è conservato e può essere richiesto tramite la pagina contatti."
+                            },
+                     "ja":  {
+                                "q":  "ページの出典を確認するにはどうすればよいですか？",
+                                "a":  "各プロフィールには使用した公開情報源の種類と編集確認日を記載しています。公開規制文書がある場合は直接リンクし、ない場合は出典記録を保管してお問い合わせフォームから請求できます。"
+                            },
+                     "ar":  {
+                                "q":  "كيف أتحقق من مصدر الصفحة؟",
+                                "a":  "يسجّل كل ملف نوع المصدر العام المستخدم وتاريخ المراجعة التحريرية. وعند توفر وثيقة تنظيمية عامة يتم ربطها مباشرة، وإلا يُحتفظ بسجل المصدر ويمكن طلبه عبر صفحة الاتصال."
+                            },
+                     "ru":  {
+                                "q":  "Как проверить источник страницы?",
+                                "a":  "Каждый профиль фиксирует тип использованного открытого источника и дату редакционной проверки. При наличии открытого нормативного документа он указывается прямой ссылкой; иначе запись об источнике хранится и может быть запрошена через страницу контактов."
+                            }
+                 }
+    },
+    {
+        "id":  "gen4",
+        "group":  "general",
+        "lang":  "all",
+        "q":  "Does an approval in one country apply everywhere?",
+        "a":  "No. Approval status, labelled indications and clinical appropriateness differ by country. Check the local regulatory label and speak with a qualified healthcare professional.",
+        "url":  "/faq/",
+        "sourceName":  "World Generic Drug Alliance",
+        "sourceUrl":  "/editorial-policy/",
+        "i18n":  {
+                     "en":  {
+                                "q":  "Does an approval in one country apply everywhere?",
+                                "a":  "No. Approval status, labelled indications and clinical appropriateness differ by country. Check the local regulatory label and speak with a qualified healthcare professional."
+                            },
+                     "es":  {
+                                "q":  "Una aprobación en un país se aplica en todos?",
+                                "a":  "No. El estado de aprobación, las indicaciones autorizadas y la idoneidad clínica varían según el país. Consulte la etiqueta regulatoria local y a un profesional sanitario cualificado."
+                            },
+                     "fr":  {
+                                "q":  "Une autorisation dans un pays s\u0027applique-t-elle partout ?",
+                                "a":  "Non. Le statut d\u0027autorisation, les indications de l\u0027étiquette et l\u0027adaptation clinique varient selon les pays. Vérifiez l\u0027étiquette réglementaire locale et consultez un professionnel de santé qualifié."
+                            },
+                     "zh":  {
+                                "q":  "一国批准是否意味着各国均已批准？",
+                                "a":  "不是。批准状态、说明书适应症与临床适用性因国家而异，请核对当地监管说明书并咨询合格医疗专业人员。"
+                            },
+                     "de":  {
+                                "q":  "Gilt eine Zulassung in einem Land überall?",
+                                "a":  "Nein. Zulassungsstatus, zugelassene Indikationen und klinische Eignung unterscheiden sich je nach Land. Prüfen Sie die örtliche Zulassungskennzeichnung und sprechen Sie mit einer qualifizierten Fachperson."
+                            },
+                     "pt":  {
+                                "q":  "Uma aprovação num país aplica-se em todos?",
+                                "a":  "Não. O estatuto de aprovação, as indicações do rótulo e a adequação clínica variam consoante o país. Consulte o rótulo regulamentar local e um profissional de saúde qualificado."
+                            },
+                     "it":  {
+                                "q":  "Un\u0027approvazione in un paese vale ovunque?",
+                                "a":  "No. Lo stato di approvazione, le indicazioni in etichetta e l\u0027idoneità clinica variano da paese a paese. Verificare l\u0027etichetta regolatoria locale e rivolgersi a un professionista sanitario qualificato."
+                            },
+                     "ja":  {
+                                "q":  "一国での承認は他国にも適用されますか？",
+                                "a":  "いいえ。承認状況、承認適応、臨床上の適切性は国によって異なります。現地の規制表示を確認し、資格のある医療専門家にご相談ください。"
+                            },
+                     "ar":  {
+                                "q":  "هل تسري الموافقة في دولة على جميع الدول؟",
+                                "a":  "لا. تختلف حالة الموافقة والدواعي المذكورة في النشرة والملاءمة السريرية من دولة إلى أخرى. راجع النشرة التنظيمية المحلية واستشر مختصًا صحيًا مؤهلًا."
+                            },
+                     "ru":  {
+                                "q":  "Действует ли одобрение в одной стране во всех остальных?",
+                                "a":  "Нет. Статус одобрения, показания в инструкции и клиническая применимость различаются по странам. Проверьте местную нормативную инструкцию и проконсультируйтесь с квалифицированным специалистом."
+                            }
+                 }
+    },
+    {
+        "id":  "detail-daraxonrasib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is daraxonrasib used for?",
+        "a":  "It is used for metastatic pancreatic adenocarcinoma after at least one prior systemic therapy, or when multiagent therapy is not suitable.",
+        "url":  "/drugs/daraxonrasib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+    },
+    {
+        "id":  "detail-daraxonrasib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "How is daraxonrasib taken?",
+        "a":  "Once daily by mouth at the same time each day, with or without food; tablets are swallowed whole.",
+        "url":  "/drugs/daraxonrasib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+    },
+    {
+        "id":  "detail-daraxonrasib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is the standard dose?",
+        "a":  "300 mg once daily until disease progression or unacceptable toxicity.",
+        "url":  "/drugs/daraxonrasib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+    },
+    {
+        "id":  "detail-daraxonrasib-4",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is a RAS inhibitor?",
+        "a":  "It is a medicine that interferes with signalling by RAS proteins, which are involved in cell growth and are commonly altered in pancreatic adenocarcinoma.",
+        "url":  "/drugs/daraxonrasib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+    },
+    {
+        "id":  "detail-daraxonrasib-5",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What side effects should be reported urgently?",
+        "a":  "Severe or persistent abdominal pain, signs of gastrointestinal perforation, and new or worsening cough, shortness of breath or wheezing.",
+        "url":  "/drugs/daraxonrasib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+    },
+    {
+        "id":  "detail-daraxonrasib-6",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "When did the FDA approve daraxonrasib?",
+        "a":  "According to the US Food and Drug Administration (FDA), daraxonrasib was approved in August 2026 for adults with metastatic pancreatic adenocarcinoma after at least one prior systemic therapy or when multiagent systemic therapy is not appropriate. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/daraxonrasib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+    },
+    {
+        "id":  "detail-daraxonrasib-7",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "How does daraxonrasib work?",
+        "a":  "The US prescribing information describes daraxonrasib as an inhibitor of the RAS GTPase family. It binds to cyclophilin A to form a tri-complex with the active, GTP-bound state of RAS, blocking interactions with downstream signalling proteins and promoting GTP hydrolysis.",
+        "url":  "/drugs/daraxonrasib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
+    },
+    {
+        "id":  "detail-dordaviprone-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What type of medicine is dordaviprone?",
+        "a":  "It is an oral protease activator that also inhibits the dopamine D2 receptor, used for H3 K27M-mutant diffuse midline glioma.",
+        "url":  "/drugs/dordaviprone/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "detail-dordaviprone-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "How is dordaviprone taken?",
+        "a":  "Once weekly by mouth on an empty stomach, at least one hour before or three hours after food.",
+        "url":  "/drugs/dordaviprone/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "detail-dordaviprone-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is the adult dose?",
+        "a":  "625 mg once weekly for patients weighing at least 52.5 kg, continuing until disease progression or unacceptable toxicity.",
+        "url":  "/drugs/dordaviprone/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "detail-dordaviprone-4",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Why is it called accelerated approval?",
+        "a":  "The FDA granted approval based on overall response rate and duration of response. Continued approval may depend on confirmation of benefit in a confirmatory trial.",
+        "url":  "/drugs/dordaviprone/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "detail-dordaviprone-5",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Can dordaviprone be taken with other medicines?",
+        "a":  "Strong or moderate CYP3A4 inhibitors and inducers, and QT-prolonging products, should generally be avoided. Discuss all medicines with a healthcare provider.",
+        "url":  "/drugs/dordaviprone/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "detail-dordaviprone-6",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "When did the FDA approve dordaviprone and for whom?",
+        "a":  "According to the US Food and Drug Administration (FDA), dordaviprone received accelerated approval in August 2025 for adults and children one year of age and older with H3 K27M-mutant diffuse midline glioma after prior therapy. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/dordaviprone/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "detail-dordaviprone-7",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What warnings are listed in the prescribing information?",
+        "a":  "The US prescribing information lists warnings for hypersensitivity reactions, QTc interval prolongation and embryo-fetal toxicity. Severe hypersensitivity or anaphylaxis requires immediate interruption of treatment and medical care, and ECGs and electrolytes should be monitored.",
+        "url":  "/drugs/dordaviprone/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "detail-vorasidenib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is vorasidenib used for?",
+        "a":  "It is used for grade 2 astrocytoma or oligodendroglioma with a susceptible IDH1 or IDH2 mutation after surgery.",
+        "url":  "/drugs/vorasidenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "detail-vorasidenib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "How is vorasidenib taken?",
+        "a":  "Once daily by mouth, swallowed whole with water, with or without food.",
+        "url":  "/drugs/vorasidenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "detail-vorasidenib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is the adult dose?",
+        "a":  "40 mg once daily until disease progression or unacceptable toxicity.",
+        "url":  "/drugs/vorasidenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "detail-vorasidenib-4",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Why are liver tests needed?",
+        "a":  "Vorasidenib can raise liver enzymes and, rarely, cause serious liver injury, so regular monitoring is required.",
+        "url":  "/drugs/vorasidenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "detail-vorasidenib-5",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Can hormonal birth control be used?",
+        "a":  "Vorasidenib can make hormonal contraceptives less effective; nonhormonal methods are advised.",
+        "url":  "/drugs/vorasidenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "detail-vorasidenib-6",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "When did the FDA approve vorasidenib?",
+        "a":  "According to the US Food and Drug Administration (FDA), vorasidenib was approved in August 2024 for adults and children aged 12 and older with grade 2 astrocytoma or oligodendroglioma carrying a susceptible IDH1 or IDH2 mutation following surgery. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/vorasidenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "detail-vorasidenib-7",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "How does vorasidenib work?",
+        "a":  "The US prescribing information describes vorasidenib as an inhibitor of IDH1 and IDH2 enzymes. In laboratory and clinical studies it reduced production of the oncometabolite 2-hydroxyglutarate (2-HG) and partially restored cellular differentiation.",
+        "url":  "/drugs/vorasidenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "seo-orforglipron-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is orforglipron?",
+        "a":  "According to the US Food and Drug Administration (FDA), orforglipron is an oral non-peptide glucagon-like peptide-1 (GLP-1) receptor agonist taken as a tablet.",
+        "url":  "/drugs/orforglipron/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
+    },
+    {
+        "id":  "seo-orforglipron-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "When was orforglipron approved and for what use?",
+        "a":  "According to the FDA, orforglipron was approved in 2026 to reduce excess body weight in adults with obesity and for type 2 diabetes mellitus. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/orforglipron/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
+    },
+    {
+        "id":  "seo-orforglipron-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "How does orforglipron work?",
+        "a":  "Public regulatory information describes orforglipron as a GLP-1 receptor agonist that activates the GLP-1 receptor, a target involved in appetite regulation and glucose control. The FDA describes it as the first non-peptide GLP-1 receptor agonist available as an oral tablet.",
+        "url":  "/drugs/orforglipron/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
+    },
+    {
+        "id":  "seo-orforglipron-4",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What dosage form is orforglipron available in?",
+        "a":  "Public regulatory information describes orforglipron as an oral tablet. This site does not provide dosing instructions; consult the official prescribing information and a healthcare provider.",
+        "url":  "/drugs/orforglipron/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
+    },
+    {
+        "id":  "seo-orforglipron-5",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What safety warnings should be considered with GLP-1 receptor agonists?",
+        "a":  "Public prescribing information for GLP-1 receptor agonists describes warnings and precautions that may include thyroid C-cell tumour findings in animal studies, pancreatitis, gallbladder disease and hypoglycaemia when used with insulin or sulfonylureas. Always consult the official label for the approved product in your country and a healthcare provider. This is informational and is not professional medical advice.",
+        "url":  "/drugs/orforglipron/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
+    },
+    {
+        "id":  "seo-orforglipron-6",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does FDA approval mean orforglipron is approved in other countries?",
+        "a":  "No. The approval described here is a US FDA decision. Approval, availability and clinical appropriateness differ by country; national regulators make their own assessments.",
+        "url":  "/drugs/orforglipron/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
+    },
+    {
+        "id":  "seo-orforglipron-7",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does this page provide prices or supply information?",
+        "a":  "No. This site publishes source-attributed general information only, with no prices, quotations, purchase links or supplier names. For general questions about generic medicines, please use the contact page.",
+        "url":  "/drugs/orforglipron/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
+    },
+    {
+        "id":  "cond-datopotamab-deruxtecan-1",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "What is datopotamab deruxtecan used for?",
+        "a":  "According to public FDA information, datopotamab deruxtecan is approved in the United States for adults with unresectable or metastatic hormone receptor-positive, HER2-negative breast cancer after prior endocrine-based therapy and chemotherapy, and for locally advanced or metastatic EGFR-mutated non-small cell lung cancer after prior EGFR-directed therapy and platinum-based chemotherapy. Approval and clinical appropriateness differ by country.",
+        "url":  "/conditions/datopotamab-deruxtecan/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-datopotamab-deruxtecan-dlnk-egfr-mutated-non-small-cell-lung-cancer"
+    },
+    {
+        "id":  "cond-datopotamab-deruxtecan-2",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "When did the FDA approve datopotamab deruxtecan in 2025?",
+        "a":  "Public FDA information describes a January 2025 approval for hormone receptor-positive, HER2-negative breast cancer and a June 2025 accelerated approval for EGFR-mutated non-small cell lung cancer.",
+        "url":  "/conditions/datopotamab-deruxtecan/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-datopotamab-deruxtecan-dlnk-egfr-mutated-non-small-cell-lung-cancer"
+    },
+    {
+        "id":  "cond-datopotamab-deruxtecan-3",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "Is datopotamab deruxtecan approved for NSCLC?",
+        "a":  "The FDA granted accelerated approval in June 2025 for adults with locally advanced or metastatic EGFR-mutated non-small cell lung cancer after prior EGFR-directed therapy and platinum-based chemotherapy, based on overall response rate and duration of response.",
+        "url":  "/conditions/datopotamab-deruxtecan/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-datopotamab-deruxtecan-dlnk-egfr-mutated-non-small-cell-lung-cancer"
+    },
+    {
+        "id":  "cond-datopotamab-deruxtecan-4",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "What is dato-dxd?",
+        "a":  "Public regulatory information refers to datopotamab deruxtecan-dlnk by the development name dato-dxd. It is described as a Trop-2 directed antibody and topoisomerase inhibitor conjugate given as an intravenous infusion.",
+        "url":  "/conditions/datopotamab-deruxtecan/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-datopotamab-deruxtecan-dlnk-egfr-mutated-non-small-cell-lung-cancer"
+    },
+    {
+        "id":  "cond-datopotamab-deruxtecan-5",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "What safety warnings are described for datopotamab deruxtecan?",
+        "a":  "Public prescribing information includes warnings for interstitial lung disease or pneumonitis, ocular adverse reactions, stomatitis and embryo-fetal toxicity. This is informational and is not professional medical advice.",
+        "url":  "/conditions/datopotamab-deruxtecan/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-datopotamab-deruxtecan-dlnk-egfr-mutated-non-small-cell-lung-cancer"
+    },
+    {
+        "id":  "cond-datopotamab-deruxtecan-6",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "How does datopotamab deruxtecan work?",
+        "a":  "Public regulatory information describes it as a Trop-2 directed antibody and topoisomerase inhibitor conjugate: the antibody binds Trop-2 on tumour cells and delivers the topoisomerase inhibitor payload.",
+        "url":  "/conditions/datopotamab-deruxtecan/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-datopotamab-deruxtecan-dlnk-egfr-mutated-non-small-cell-lung-cancer"
+    },
+    {
+        "id":  "cond-datopotamab-deruxtecan-7",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "Does FDA approval of datopotamab deruxtecan apply in other countries?",
+        "a":  "No. The approvals described here are US FDA decisions. Approval, availability and clinical appropriateness differ by country; national regulators make their own assessments.",
+        "url":  "/conditions/datopotamab-deruxtecan/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-datopotamab-deruxtecan-dlnk-egfr-mutated-non-small-cell-lung-cancer"
+    },
+    {
+        "id":  "cond-pancreatic-cancer-1",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "What is pancreatic adenocarcinoma?",
+        "a":  "According to the US Food and Drug Administration (FDA), pancreatic adenocarcinoma arises from cells lining the ducts of the pancreas and accounts for roughly 90 to 95 percent of pancreatic cancer diagnoses. It is often detected late and has historically had limited treatment options.",
+        "url":  "/conditions/pancreatic-cancer/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-class-targeted-therapy-metastatic-pancreatic-cancer"
+    },
+    {
+        "id":  "cond-pancreatic-cancer-2",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "What are RAS inhibitors and why are they relevant to pancreatic cancer?",
+        "a":  "Public regulatory sources describe RAS proteins as key drivers of tumour growth in most pancreatic adenocarcinomas. A RAS inhibitor is a medicine designed to interfere with this signalling. The FDA describes one oral agent as the first RAS-targeted therapy approved for this disease.",
+        "url":  "/conditions/pancreatic-cancer/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-class-targeted-therapy-metastatic-pancreatic-cancer"
+    },
+    {
+        "id":  "cond-pancreatic-cancer-3",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "Which targeted therapy is described for metastatic pancreatic adenocarcinoma?",
+        "a":  "Public regulatory information describes an oral RAS-targeted therapy approved by the FDA for adults with metastatic pancreatic adenocarcinoma. Approval, availability and clinical appropriateness differ by country. For questions about generic medicines, please contact us.",
+        "url":  "/conditions/pancreatic-cancer/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-class-targeted-therapy-metastatic-pancreatic-cancer"
+    },
+    {
+        "id":  "cond-pancreatic-cancer-4",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "Is this page professional medical advice?",
+        "a":  "No. This page is informational and is not professional medical advice. Approval, availability and clinical appropriateness differ by country. For all questions about generic medicines, please contact us.",
+        "url":  "/conditions/pancreatic-cancer/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-class-targeted-therapy-metastatic-pancreatic-cancer"
+    },
+    {
+        "id":  "cond-pancreatic-cancer-5",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "When was the first RAS-targeted therapy approved for metastatic pancreatic adenocarcinoma?",
+        "a":  "According to the US Food and Drug Administration (FDA), an oral RAS inhibitor was approved in August 2026 for adults with metastatic pancreatic adenocarcinoma after at least one prior systemic therapy or when multiagent systemic therapy is not appropriate.",
+        "url":  "/conditions/pancreatic-cancer/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-class-targeted-therapy-metastatic-pancreatic-cancer"
+    },
+    {
+        "id":  "cond-pancreatic-cancer-6",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "How do RAS inhibitors work in pancreatic cancer?",
+        "a":  "Public regulatory sources describe RAS proteins as key drivers of tumour growth in most pancreatic adenocarcinomas. A RAS inhibitor is designed to interfere with RAS signalling. The FDA-described oral agent binds cyclophilin A to form a complex with active RAS and blocks downstream signalling.",
+        "url":  "/conditions/pancreatic-cancer/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-class-targeted-therapy-metastatic-pancreatic-cancer"
+    },
+    {
+        "id":  "cond-pancreatic-cancer-7",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "Are these approvals and treatments available in every country?",
+        "a":  "No. Approval, availability and clinical appropriateness differ by country. This page summarises public regulatory information and is not professional medical advice.",
+        "url":  "/conditions/pancreatic-cancer/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-class-targeted-therapy-metastatic-pancreatic-cancer"
+    },
+    {
+        "id":  "cond-diffuse-midline-glioma-1",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "What is H3 K27M-mutant diffuse midline glioma?",
+        "a":  "According to the US Food and Drug Administration (FDA), diffuse midline glioma harbouring an H3 K27M mutation is a rare and aggressive tumour that occurs mainly in children and young adults. The FDA describes an accelerated approval in 2025 as the first approval of a systemic therapy for this disease.",
+        "url":  "/conditions/diffuse-midline-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "cond-diffuse-midline-glioma-2",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "What systemic therapy is described for diffuse midline glioma?",
+        "a":  "Public regulatory information describes an oral agent that received FDA accelerated approval in 2025 for adults and children one year of age and older with H3 K27M-mutant diffuse midline glioma after prior therapy. Approval, availability and clinical appropriateness differ by country.",
+        "url":  "/conditions/diffuse-midline-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "cond-diffuse-midline-glioma-3",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "How does the described therapy work?",
+        "a":  "Public regulatory information describes the approved oral agent as a protease activator with activity at dopamine receptors and the mitochondrial protease ClpP. The source notes that the therapy reverses a loss of H3 K27 trimethylation, a hallmark of the disease.",
+        "url":  "/conditions/diffuse-midline-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "cond-diffuse-midline-glioma-4",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "Is this page professional medical advice?",
+        "a":  "No. This page is informational and is not professional medical advice. Approval, availability and clinical appropriateness differ by country. For all questions about generic medicines, please contact us.",
+        "url":  "/conditions/diffuse-midline-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "cond-diffuse-midline-glioma-5",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "When was the first systemic therapy approved for H3 K27M-mutant diffuse midline glioma?",
+        "a":  "According to the US Food and Drug Administration (FDA), accelerated approval was granted in August 2025 for adults and children one year of age and older with H3 K27M-mutant diffuse midline glioma after prior therapy. The FDA describes this as the first approval of a systemic therapy for this disease.",
+        "url":  "/conditions/diffuse-midline-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "cond-diffuse-midline-glioma-6",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "What warnings are described for the approved systemic therapy?",
+        "a":  "The US prescribing information lists warnings and precautions for hypersensitivity reactions, QTc interval prolongation and embryo-fetal toxicity. This is informational and is not professional medical advice.",
+        "url":  "/conditions/diffuse-midline-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "cond-diffuse-midline-glioma-7",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "Are approvals and availability the same in every country?",
+        "a":  "No. Approval, availability and clinical appropriateness differ by country; national regulators make their own decisions.",
+        "url":  "/conditions/diffuse-midline-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
+    },
+    {
+        "id":  "cond-idh-mutant-glioma-1",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "What is IDH-mutant grade 2 glioma?",
+        "a":  "According to the US Food and Drug Administration (FDA), grade 2 astrocytoma and oligodendroglioma with a susceptible IDH1 or IDH2 mutation are low-grade, slow-growing gliomas. Approval, availability and clinical appropriateness differ by country.",
+        "url":  "/conditions/idh-mutant-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "cond-idh-mutant-glioma-2",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "What are IDH1 and IDH2 inhibitors?",
+        "a":  "Public regulatory information describes an oral inhibitor of isocitrate dehydrogenase 1 and 2 (IDH1/IDH2), enzymes that are altered in some low-grade gliomas. The source describes its use following surgery, including biopsy or resection.",
+        "url":  "/conditions/idh-mutant-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "cond-idh-mutant-glioma-3",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "When was the first systemic therapy approved for IDH-mutant grade 2 glioma?",
+        "a":  "The FDA describes an approval in 2024 as its first approval of a systemic therapy for adults and children aged 12 and older with grade 2 astrocytoma or oligodendroglioma carrying a susceptible IDH1 or IDH2 mutation following surgery.",
+        "url":  "/conditions/idh-mutant-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "cond-idh-mutant-glioma-4",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "Is this page professional medical advice?",
+        "a":  "No. This page is informational and is not professional medical advice. Approval, availability and clinical appropriateness differ by country. For all questions about generic medicines, please contact us.",
+        "url":  "/conditions/idh-mutant-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "cond-idh-mutant-glioma-5",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "How do IDH1/IDH2 inhibitors work?",
+        "a":  "Public regulatory information describes an oral inhibitor of isocitrate dehydrogenase 1 and 2 (IDH1/IDH2), enzymes altered in some low-grade gliomas. Treatment is described as reducing production of the oncometabolite 2-hydroxyglutarate (2-HG).",
+        "url":  "/conditions/idh-mutant-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "cond-idh-mutant-glioma-6",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "What safety warnings are described for IDH1/IDH2 inhibitors?",
+        "a":  "The US prescribing information for the approved oral IDH1/IDH2 inhibitor includes warnings for hepatotoxicity and embryo-fetal toxicity; liver tests are monitored during treatment. This is informational and is not professional medical advice.",
+        "url":  "/conditions/idh-mutant-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "cond-idh-mutant-glioma-7",
+        "group":  "condition",
+        "lang":  "en",
+        "q":  "Are approvals and availability the same in every country?",
+        "a":  "No. Approval, availability and clinical appropriateness differ by country; national regulators make their own decisions.",
+        "url":  "/conditions/idh-mutant-glioma/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    }
+]

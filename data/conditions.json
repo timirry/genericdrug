@@ -1053,5 +1053,45 @@
                        "oral BCL-2 inhibitor mechanism of action",
                        "FDA approved BCL-2 inhibitor overview"
                    ]
+    },
+    {
+        "slug":  "hiv-1-capsid-inhibitors",
+        "area":  "Infectious disease",
+        "pageKind":  "topic-cluster",
+        "locales":  [
+                        "en"
+                    ],
+        "entityType":  "MedicalEntity",
+        "title":  "HIV-1 capsid inhibitors - public-source overview",
+        "description":  "A public-source overview of HIV-1 capsid inhibitors and long-acting antiretroviral formulations, including lenacapavir and FDA approval context.",
+        "h1":  "HIV-1 capsid inhibitors and long-acting antiretrovirals: public-source overview",
+        "intro":  "This page indexes public-source information on HIV-1 capsid inhibitors and long-acting antiretroviral formulations, with recorded INN profiles, approval context and source links.",
+        "answer":  "HIV-1 capsid inhibitors target the viral capsid protein. According to the US Food and Drug Administration (FDA) approval package dated 18 June 2025, lenacapavir is described as an HIV-1 capsid inhibitor in a long-acting formulation for pre-exposure prophylaxis to reduce the risk of sexually acquired HIV-1 in adults and adolescents weighing at least 35 kg, following a negative HIV-1 test. Approval and clinical appropriateness differ by country.",
+        "sections":  [
+                         {
+                             "h":  "What are HIV-1 capsid inhibitors and how are they described in public sources?",
+                             "p":  "Lenacapavir is described in the site INN profile as a long-acting capsid inhibitor used in HIV-1 treatment. The FDA approval package describes lenacapavir as an HIV-1 capsid inhibitor formulated for extended-interval administration."
+                         },
+                         {
+                             "h":  "Which regulatory context is described in public FDA documents?",
+                             "p":  "According to the FDA approval package for NDA 220020 dated 18 June 2025, lenacapavir was approved for pre-exposure prophylaxis to reduce the risk of sexually acquired HIV-1 in adults and adolescents weighing at least 35 kg who are at risk, with a negative HIV-1 test required before initiation. Approval status, labelled indications and clinical appropriateness differ by country; check the label authorised where you live."
+                         }
+                     ],
+        "drugs":  [
+                      "lenacapavir"
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/220020Orig1s000Approv.pdf",
+        "reviewed":  "2026-12-26",
+        "topics":  [
+                       "HIV-1 capsid inhibitor",
+                       "long-acting antiretroviral injection",
+                       "lenacapavir HIV-1 capsid inhibitor mechanism",
+                       "twice-yearly HIV PrEP FDA approval",
+                       "FDA approved HIV-1 capsid inhibitor overview"
+                   ]
     }
 ]

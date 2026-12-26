@@ -180,9 +180,11 @@ function Find-NewsDrugs($item) {
 function Alt-Links([string]$canonical, $alternates) {
   $out = '<link rel="canonical" href="' + (Esc $canonical) + '">'
   foreach ($lang in $langs) {
-    $out += '<link rel="alternate" hreflang="' + $htmlLang[$lang] + '" href="' + (Esc $alternates[$lang]) + '">'
+    $href = if ($null -ne $alternates -and $alternates.Contains($lang)) { [string]$alternates[$lang] } else { '' }
+    if ($href) { $out += '<link rel="alternate" hreflang="' + $htmlLang[$lang] + '" href="' + (Esc $href) + '">' }
   }
-  $out += '<link rel="alternate" hreflang="x-default" href="' + (Esc $alternates['en']) + '">'
+  $default = if ($null -ne $alternates -and $alternates.Contains('en')) { [string]$alternates['en'] } else { '' }
+  if ($default) { $out += '<link rel="alternate" hreflang="x-default" href="' + (Esc $default) + '">' }
   return $out
 }
 
@@ -190,10 +192,12 @@ function Lang-Links($alternates, [string]$current) {
   $label = Esc ([string]$i18n[$current].name)
   $out = '<details class="lang-dropdown"><summary class="lang-summary">' + $label + '</summary><div class="lang-menu">'
   foreach ($lang in $langs) {
+    $href = if ($null -ne $alternates -and $alternates.Contains($lang)) { [string]$alternates[$lang] } else { '' }
+    if (-not $href) { continue }
     $active = ''
     if ($lang -eq $current) { $active = ' aria-current="true"' }
     $name = [string]$i18n[$lang].name
-    $out += '<a href="' + (Esc $alternates[$lang]) + '" hreflang="' + $htmlLang[$lang] + '" lang="' + $htmlLang[$lang] + '"' + $active + '>' + (Esc $name) + '</a>'
+    $out += '<a href="' + (Esc $href) + '" hreflang="' + $htmlLang[$lang] + '" lang="' + $htmlLang[$lang] + '"' + $active + '>' + (Esc $name) + '</a>'
   }
   return $out + '</div></details>'
 }
@@ -218,10 +222,10 @@ function Get-GtmNoscript() {
 
 function Get-ChatConfig([string]$lang) {
   $strings = [ordered]@{}
-  foreach ($key in @('chat_button', 'chat_title', 'chat_subtitle', 'chat_placeholder', 'chat_send', 'chat_disclaimer', 'chat_error', 'chat_welcome', 'chat_source')) {
+  foreach ($key in @('chat_button', 'chat_title', 'chat_subtitle', 'chat_placeholder', 'chat_send', 'chat_disclaimer', 'chat_error', 'chat_welcome', 'chat_source', 'chat_sources', 'chat_enquiry')) {
     $strings[$key] = T $lang $key
   }
-  $config = [ordered]@{ lang = $lang; strings = $strings }
+  $config = [ordered]@{ lang = $lang; enquiryUrl = ((PageUrl $lang '/contact/') + '#enquiry'); strings = $strings }
   $json = $config | ConvertTo-Json -Depth 6 -Compress
   $json = $json.Replace('<', '\u003c')
   return '<script>window.CHAT_CONFIG=' + $json + ';</script>'
@@ -391,6 +395,20 @@ $conditionTemplate = Read-Text (Join-Path $contentDir 'condition.html')
 $detailPath = Join-Path $dataDir 'drug-detail.json'
 $detailData = @{}
 if (Test-Path -LiteralPath $detailPath) { $detailData = Read-Text $detailPath | ConvertFrom-Json }
+$assistantFaqPath = Join-Path $dataDir 'assistant-faq.json'
+$assistantFaqs = @()
+if (Test-Path -LiteralPath $assistantFaqPath) {
+  $parsedFaqs = Read-Text $assistantFaqPath | ConvertFrom-Json
+  foreach ($pf in $parsedFaqs) { $assistantFaqs += $pf }
+}
+$faqTopicDefs = @(
+  [ordered]@{ slug = 'daraxonrasib'; label = 'Daraxonrasib'; url = '/drugs/daraxonrasib/'; group = 'drug' },
+  [ordered]@{ slug = 'dordaviprone'; label = 'Dordaviprone'; url = '/drugs/dordaviprone/'; group = 'drug' },
+  [ordered]@{ slug = 'vorasidenib'; label = 'Vorasidenib'; url = '/drugs/vorasidenib/'; group = 'drug' },
+  [ordered]@{ slug = 'pancreatic-cancer'; label = 'Pancreatic cancer'; url = '/conditions/pancreatic-cancer/'; group = 'condition' },
+  [ordered]@{ slug = 'diffuse-midline-glioma'; label = 'Diffuse midline glioma'; url = '/conditions/diffuse-midline-glioma/'; group = 'condition' },
+  [ordered]@{ slug = 'idh-mutant-glioma'; label = 'IDH-mutant glioma'; url = '/conditions/idh-mutant-glioma/'; group = 'condition' }
+)
 function Detail-For([string]$slug) {
   $p = $detailData.PSObject.Properties[$slug]
   if ($null -ne $p) { return $p.Value }
@@ -1409,6 +1427,11 @@ foreach ($lang in $langs) {
     $dm = @($drugs | Where-Object { $_.slug -eq $dslug })
     if ($dm.Count -gt 0) { $topicLinks += '<li><a href="' + (Esc (DrugUrl $dm[0] $lang)) + '">' + (Esc $dm[0].name) + '</a></li>' }
   }
+  if ($lang -eq 'en') {
+    foreach ($faqTopic in $faqTopicDefs) {
+      $topicLinks += '<li><a href="' + (Esc (PageUrl 'en' ('/faq/' + $faqTopic.slug + '/'))) + '">' + (Esc ($faqTopic.label + ' FAQ')) + '</a></li>'
+    }
+  }
   $faqBody = '<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{BASE}}/">{{T_breadcrumb_home}}</a><span aria-hidden="true">/</span><span aria-current="page">' + (Esc (T $lang 'nav_faq')) + '</span></nav><p class="eyebrow">{{T_faq_group_general}}</p><h1>' + (Esc (T $lang 'faq_hub_title')) + '</h1><p class="page-lede">' + (Esc (T $lang 'faq_hub_lede')) + '</p></div></section>'
   $faqBody += '<section class="section section-compact"><div class="shell">'
   $faqBody += '<section class="prose-card"><h2>' + (Esc (T $lang 'faq_group_general')) + '</h2>'
@@ -1434,6 +1457,61 @@ foreach ($lang in $langs) {
 <section class="page-hero"><div class="shell"><p class="eyebrow">{{T_notfound_eyebrow}}</p><h1>{{T_notfound_title}}</h1><p class="page-lede">{{T_notfound_text}}</p></div></section>
 '@
   Write-Text (OutPath $lang '404.html') (Render-Page $lang ('404 | ' + $siteName) (T $lang 'notfound_text') (PageUrl $lang '/404/') $alt $notFound $null 'page-static' '')
+}
+
+# ---------------------------------------------------------------------------
+# English FAQ topic pages (curated answers from assistant-faq.json)
+# ---------------------------------------------------------------------------
+foreach ($faqTopic in $faqTopicDefs) {
+  $items = @($assistantFaqs | Where-Object { $_.url -eq $faqTopic.url })
+  if ($items.Count -eq 0) { continue }
+  $pairs = @()
+  foreach ($fa in $items) { $pairs += [ordered]@{ q = [string]$fa.q; a = [string]$fa.a } }
+  $faqBlock = Faq-Items 'en' $pairs
+  $srcName = [string]$items[0].sourceName
+  $srcUrl = [string]$items[0].sourceUrl
+  $quick = ''
+  if ($faqTopic.group -eq 'drug') {
+    $s = Seo-For $faqTopic.slug
+    if ($null -ne $s -and $s.PSObject.Properties['answer']) { $quick = [string]$s.answer }
+  } else {
+    $cm = @($conditions | Where-Object { $_.slug -eq $faqTopic.slug })
+    if ($cm.Count -gt 0 -and $cm[0].PSObject.Properties['answer']) { $quick = [string]$cm[0].answer }
+  }
+  $faqPath = '/faq/' + $faqTopic.slug + '/'
+  $faqCanonical = PageUrl 'en' $faqPath
+  $profileUrl = PageUrl 'en' $faqTopic.url
+  $faqTitle = $faqTopic.label + ' FAQ | ' + $siteName
+  $faqDesc = 'Source-attributed frequently asked questions about ' + $faqTopic.label + '. Information only, not professional medical advice.'
+  $srcClause = if ($srcName) { ' attributed to ' + (Esc $srcName) } else { '' }
+  $srcLabel = if ($srcName) { $srcName } else { 'Public regulatory source' }
+  $faqBody = '<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="' + (Esc ($siteUrl + '/')) + '">Home</a><span aria-hidden="true">/</span><a href="' + (Esc ($siteUrl + '/faq/')) + '">FAQ</a><span aria-hidden="true">/</span><span aria-current="page">' + (Esc $faqTopic.label) + '</span></nav><p class="eyebrow">Frequently asked questions</p><h1>' + (Esc $faqTopic.label) + ' - frequently answered questions</h1><p class="page-lede">' + (Esc $faqDesc) + '</p></div></section>'
+  $faqBody += '<section class="section section-compact"><div class="shell">'
+  if ($quick) { $faqBody += '<div class="geo-answer"><p class="eyebrow">Quick answer</p><p>' + (Esc $quick) + '</p></div>' }
+  $faqBody += $faqBlock.Html
+  $faqBody += '<section class="prose-card"><h2>Source &amp; verification</h2>'
+  $faqBody += '<p>These answers summarise recorded public-source information' + $srcClause + ' and were last reviewed on ' + (Esc $reviewDate) + '.</p>'
+  if ($srcUrl -match '^https?://') {
+    $faqBody += '<p><a href="' + (Esc $srcUrl) + '" target="_blank" rel="noopener noreferrer">' + (Esc $srcLabel) + ' <span aria-hidden="true">&rarr;</span></a></p>'
+  }
+  $faqBody += '<p><a href="' + (Esc $profileUrl) + '">Read the full profile</a> &middot; <a href="' + (Esc ($siteUrl + '/faq/')) + '">All frequently asked questions</a> &middot; <a href="' + (Esc ($siteUrl + '/sources/')) + '">Information sources</a> &middot; <a href="' + (Esc ($siteUrl + '/contact/#enquiry')) + '">Send an enquiry</a></p>'
+  $faqBody += '<p class="body-notice">' + (Esc (T 'en' 'faq_hub_note')) + '</p></section></div></section>'
+  $faqLd = [ordered]@{
+    '@context' = 'https://schema.org'
+    '@type' = 'FAQPage'
+    name = ($faqTopic.label + ' frequently asked questions')
+    description = $faqDesc
+    url = $faqCanonical
+    inLanguage = 'en'
+    mainEntity = $faqBlock.Entities
+    about = [ordered]@{ '@type' = 'WebPage'; url = $profileUrl }
+  }
+  if ($srcUrl -match '^https?://') {
+    $faqLd['citation'] = [ordered]@{ '@type' = 'CreativeWork'; name = $srcName; url = $srcUrl }
+    $faqLd['isBasedOn'] = $srcUrl
+  }
+  Write-Text (OutPath 'en' ('faq\' + $faqTopic.slug + '\index.html')) (Render-Page 'en' $faqTitle $faqDesc $faqCanonical (Alts-For $faqPath @('en')) $faqBody $faqLd 'page-static' 'faq')
+  Add-Sitemap $faqCanonical $buildDate
 }
 
 # ---------------------------------------------------------------------------
@@ -1482,8 +1560,16 @@ foreach ($c in $conditions) {
   $llmsLines += ('- [' + [string]$c.title + '](' + $siteUrl + '/conditions/' + [string]$c.slug + '/): ' + [string]$c.sourceName + '; reviewed ' + $reviewDate + '.')
 }
 $llmsLines += ''
+$llmsLines += '## Frequently asked questions'
+$llmsLines += ('- [FAQ hub](' + $siteUrl + '/faq/)')
+foreach ($faqTopic in $faqTopicDefs) {
+  $llmsLines += ('- [' + $faqTopic.label + ' FAQ](' + $siteUrl + '/faq/' + $faqTopic.slug + '/)')
+}
+$llmsLines += ''
+$llmsLines += '## On-site information assistant'
+$llmsLines += '> The on-site assistant answers from this site''s public-source profiles and curated FAQ pages only. It does not provide medical advice, diagnosis, dosage instructions, prices, quotations or product availability. Curated answers carry links to the relevant profile and, where available, the public regulatory source.'
+$llmsLines += ''
 $llmsLines += '## Policies'
-$llmsLines += ('- [Frequently asked questions](' + $siteUrl + '/faq/)')
 $llmsLines += ('- [Editorial policy](' + $siteUrl + '/editorial-policy/)')
 $llmsLines += ('- [Information sources](' + $siteUrl + '/sources/)')
 $llmsLines += ('- [About the alliance](' + $siteUrl + '/about/)')
@@ -1505,6 +1591,9 @@ $publicJson = $publicDrugs | ConvertTo-Json -Depth 6
 Write-Text (Join-Path $distDir 'data\drugs.json') $publicJson
 $publicNews = $news | Select-Object title, slug, date, category, summary, sourceName, sourceUrl
 Write-Text (Join-Path $distDir 'data\news.json') ($publicNews | ConvertTo-Json -Depth 6)
+Copy-Item -LiteralPath (Join-Path $dataDir 'assistant-faq.json') -Destination (Join-Path $distDir 'data\assistant-faq.json') -Force
+Copy-Item -LiteralPath $seoPath -Destination (Join-Path $distDir 'data\seo.json') -Force
+Copy-Item -LiteralPath $conditionsPath -Destination (Join-Path $distDir 'data\conditions.json') -Force
 
 Write-Host ('Build complete: ' + $drugs.Count + ' profiles, ' + $news.Count + ' news items x ' + $langs.Count + ' languages, ' + $categories.Count + ' categories, ' + $sitemapEntries.Count + ' sitemap URLs.')
 Write-Host ('Output: ' + $distDir)
