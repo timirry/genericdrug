@@ -320,8 +320,9 @@ export async function onRequestPost(context) {
     });
 
     let raw = String(result.response || result.result || '')
-      .replace(/<think>[\s\S]*?<\/think>/gi, '').trim().slice(0, 1400);
-    const citations = selected.slice(0, 3).map(function (s) { return { title: s.title, url: s.url }; });
+      .replace(/<think>[\s\S]*?<\/think>/gi, '').trim().slice(0, 1400)
+      .replace(/^(?:\d+[.)]\s*|[-*]\s+)+/, '').trim();
+    const citations = selected.slice(0, 2).map(function (s) { return { title: s.title, url: s.url }; });
     const tierA = selected.find(function (s) { return s.sourceUrl && /^https?:\/\//.test(s.sourceUrl); });
     if (tierA) citations.push({ title: tierA.sourceName || 'Public regulatory source', url: tierA.sourceUrl });
 
