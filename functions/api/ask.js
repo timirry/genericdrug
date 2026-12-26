@@ -6,7 +6,7 @@ const LANG_NAME = {
 
 const CONTACT_EMAIL = 'timirry@foxmail.com';
 const CONTACT_PAGE = '/contact/';
-const MODEL = '@cf/qwen/qwen3-30b-a3b-fp8';
+const MODEL = '@cf/qwen/qwen3.8-27b';
 
 const SOURCE_LINE = {
   en: 'Based on public-source profiles on genericdrug.world.',
@@ -79,8 +79,7 @@ const STOPWORDS = new Set([
 const answerCache = new Map();
 const rateBuckets = new Map();
 
-function jsonResponse(payload, status, debug) {
-  if (debug) payload.debug = debug;
+function jsonResponse(payload, status) {
   return new Response(JSON.stringify(payload), {
     status: status || 200,
     headers: {
@@ -312,7 +311,8 @@ export async function onRequestPost(context) {
       temperature: 0.1
     });
 
-    let raw = String(result.response || result.result || '').trim().slice(0, 1400);
+    let raw = String(result.response || result.result || '')
+      .replace(/<think>[\s\S]*?<\/think>/gi, '').trim().slice(0, 1400);
     const citations = selected.slice(0, 3).map(function (s) { return { title: s.title, url: s.url }; });
     const tierA = selected.find(function (s) { return s.sourceUrl && /^https?:\/\//.test(s.sourceUrl); });
     if (tierA) citations.push({ title: tierA.sourceName || 'Public regulatory source', url: tierA.sourceUrl });
@@ -328,6 +328,6 @@ export async function onRequestPost(context) {
     if (answerCache.size > 300) answerCache.clear();
     return jsonResponse(payload);
   } catch (error) {
-    return jsonResponse(finalise(ERROR_LINE.en, 'en', [], 'error'), 200, String(error && error.message || error).slice(0, 240));
+    return jsonResponse(finalise(ERROR_LINE.en, 'en', [], 'error'));
   }
 }
