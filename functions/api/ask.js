@@ -6,7 +6,7 @@ const LANG_NAME = {
 
 const CONTACT_EMAIL = 'timirry@foxmail.com';
 const CONTACT_PAGE = '/contact/';
-const MODEL = '@cf/qwen/qwen3.8-27b';
+const MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
 
 const SOURCE_LINE = {
   en: 'Based on public-source profiles on genericdrug.world.',
@@ -208,11 +208,18 @@ function selectProfiles(corpus, question) {
 
 function isDegenerate(text) {
   if (!text || text.length < 20) return true;
+  if (/[\uFFFD]/.test(text)) return true;
   if (/(.{8,})\1{3,}/.test(text)) return true;
   const words = text.toLowerCase().split(/\s+/).filter(Boolean);
   if (words.length > 20) {
     const unique = new Set(words).size;
     if (unique / words.length < 0.35) return true;
+  }
+  if (/[\u4e00-\u9fff]/.test(text)) {
+    if (/(.{4,})\1{2,}/.test(text)) return true;
+    const chars = text.replace(/\s+/g, '');
+    const unique = new Set(chars).size;
+    if (chars.length > 40 && unique / chars.length < 0.18) return true;
   }
   return false;
 }
@@ -307,8 +314,9 @@ export async function onRequestPost(context) {
         { role: 'system', content: system },
         { role: 'user', content: 'Requested language: ' + LANG_NAME[lang] + '\nVisitor question: ' + question + '\n\nSITE PROFILES:\n' + sourceText }
       ],
-      max_tokens: 480,
-      temperature: 0.1
+      max_tokens: 360,
+      temperature: 0.1,
+      frequency_penalty: 0.5
     });
 
     let raw = String(result.response || result.result || '')
