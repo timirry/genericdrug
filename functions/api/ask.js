@@ -79,7 +79,8 @@ const STOPWORDS = new Set([
 const answerCache = new Map();
 const rateBuckets = new Map();
 
-function jsonResponse(payload, status) {
+function jsonResponse(payload, status, debug) {
+  if (debug) payload.debug = debug;
   return new Response(JSON.stringify(payload), {
     status: status || 200,
     headers: {
@@ -280,7 +281,7 @@ export async function onRequestPost(context) {
     const selected = selectProfiles(corpus, question);
 
     if (!env.AI) {
-      return jsonResponse(finalise(ERROR_LINE[lang] || ERROR_LINE.en, lang, [], 'error'));
+      return jsonResponse(finalise(ERROR_LINE[lang] || ERROR_LINE.en, lang, [], 'ai_unavailable'));
     }
     if (!selected.length) {
       return jsonResponse(finalise(MISSING_LINE[lang] || MISSING_LINE.en, lang, [{ title: 'Frequently asked questions', url: '/faq/' }], 'not_found'));
@@ -327,6 +328,6 @@ export async function onRequestPost(context) {
     if (answerCache.size > 300) answerCache.clear();
     return jsonResponse(payload);
   } catch (error) {
-    return jsonResponse(finalise(ERROR_LINE.en, 'en', [], 'error'));
+    return jsonResponse(finalise(ERROR_LINE.en, 'en', [], 'error'), 200, String(error && error.message || error).slice(0, 240));
   }
 }
