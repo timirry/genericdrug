@@ -1093,5 +1093,166 @@
                        "twice-yearly HIV PrEP FDA approval",
                        "FDA approved HIV-1 capsid inhibitor overview"
                    ]
+    },
+    {
+        "slug":  "proteinuric-kidney-disease-inn",
+        "area":  "Nephrology",
+        "pageKind":  "topic-cluster",
+        "locales":  [
+                        "en"
+                    ],
+        "entityType":  "MedicalEntity",
+        "title":  "Proteinuric kidney disease INN - dual endothelin angiotensin antagonist overview",
+        "description":  "A public-source overview of INN medicines described in proteinuric kidney disease, including FDA approval context for sparsentan.",
+        "h1":  "Proteinuric kidney disease INN: dual endothelin and angiotensin receptor antagonists",
+        "intro":  "This page indexes public-source information on INN medicines described in proteinuric kidney disease, with recorded profiles, FDA approval context and source links.",
+        "answer":  "Dual endothelin and angiotensin receptor antagonists combine endothelin receptor and angiotensin II receptor blockade. According to the US Food and Drug Administration (FDA) approval package dated 17 February 2023, sparsentan was approved under accelerated approval to reduce proteinuria in adults with primary immunoglobulin A nephropathy at risk of rapid disease progression. Approval and clinical appropriateness differ by country.",
+        "sections":  [
+                         {
+                             "h":  "Which INN mechanisms are described in proteinuric kidney disease?",
+                             "p":  "Sparsentan is described in the site INN profile as an oral dual endothelin and angiotensin receptor antagonist used in proteinuric kidney disease. Iptacopan is described as an oral factor B inhibitor of the complement alternative pathway."
+                         },
+                         {
+                             "h":  "What does the FDA approval package describe?",
+                             "p":  "According to the FDA approval package for NDA 216403 dated 17 February 2023, sparsentan received accelerated approval to reduce proteinuria in adults with primary immunoglobulin A nephropathy at risk of rapid progression, generally with a urine protein-to-creatinine ratio of at least 1.5 g/g. Continued approval may depend on verification of clinical benefit in a confirmatory trial; approval status and clinical appropriateness differ by country."
+                         }
+                     ],
+        "drugs":  [
+                      "sparsentan",
+                      "iptacopan"
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216403Orig1s000Approv.pdf",
+        "reviewed":  "2026-12-27",
+        "topics":  [
+                       "proteinuric kidney disease INN",
+                       "dual endothelin angiotensin receptor antagonist",
+                       "sparsentan IgA nephropathy FDA accelerated approval",
+                       "oral factor B inhibitor complement alternative pathway",
+                       "FDA approved proteinuria reduction therapy overview"
+                   ]
+    },
+    {
+        "slug":  "jak1-inhibitors-inflammatory-conditions",
+        "area":  "Immunology",
+        "pageKind":  "topic-cluster",
+        "locales":  [
+                        "en"
+                    ],
+        "entityType":  "MedicalEntity",
+        "title":  "Selective JAK1 inhibitors in inflammatory conditions - public-source overview",
+        "description":  "A public-source overview of selective JAK1 inhibitors in inflammatory conditions, including FDA approval context for upadacitinib.",
+        "h1":  "Selective JAK1 inhibitors in inflammatory conditions: public-source overview",
+        "intro":  "This page indexes public-source information on selective JAK1 inhibitors described in inflammatory conditions, with the recorded INN profile, FDA approval context and source links.",
+        "answer":  "Selective JAK1 inhibitors target Janus kinase 1, an enzyme involved in cytokine signalling. According to the US Food and Drug Administration (FDA), upadacitinib is described as an oral JAK inhibitor approved for adults with moderately to severely active Crohn disease after inadequate response or intolerance to one or more tumour necrosis factor blockers. Approval and clinical appropriateness differ by country.",
+        "sections":  [
+                         {
+                             "h":  "How are selective JAK1 inhibitors described in public sources?",
+                             "p":  "Upadacitinib is described in the site INN profile as an oral selective JAK1 inhibitor used in several inflammatory conditions. The FDA describes JAK inhibitors as a class acting on cytokine signalling pathways involved in inflammation."
+                         },
+                         {
+                             "h":  "Which regulatory and safety context is described by the FDA?",
+                             "p":  "The FDA describes approval of upadacitinib for adults with moderately to severely active Crohn disease following inadequate response or intolerance to one or more TNF blockers. The FDA also notes boxed warnings for JAK inhibitors including serious infections, mortality, malignancy, major adverse cardiovascular events and thrombosis. Approval status, labelled indications and clinical appropriateness differ by country."
+                         }
+                     ],
+        "drugs":  [
+                      "upadacitinib"
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-oral-treatment-moderately-severely-active-crohns-disease",
+        "reviewed":  "2026-12-27",
+        "topics":  [
+                       "selective JAK1 inhibitor inflammatory conditions",
+                       "oral JAK1 inhibitor Crohn disease",
+                       "upadacitinib mechanism of action JAK1",
+                       "FDA approved oral JAK inhibitor overview",
+                       "JAK inhibitor TNF blocker inadequate response"
+                   ]
+    },
+    {
+        "slug":  "s1p-receptor-modulators-ulcerative-colitis",
+        "area":  "Gastroenterology",
+        "pageKind":  "topic-cluster",
+        "locales":  [
+                        "en"
+                    ],
+        "entityType":  "MedicalEntity",
+        "title":  "S1P receptor modulators in ulcerative colitis - public-source overview",
+        "description":  "A public-source overview of sphingosine-1-phosphate receptor modulators in ulcerative colitis, including FDA approval context for etrasimod.",
+        "h1":  "Sphingosine-1-phosphate receptor modulators in ulcerative colitis: public-source overview",
+        "intro":  "This page indexes public-source information on sphingosine-1-phosphate receptor modulators described in ulcerative colitis, with the recorded INN profile, FDA approval context and source links.",
+        "answer":  "Sphingosine-1-phosphate (S1P) receptor modulators act on S1P receptors involved in lymphocyte trafficking. According to the US Food and Drug Administration (FDA) approval package dated 12 October 2023, etrasimod was approved for the treatment of moderately to severely active ulcerative colitis in adults. Approval and clinical appropriateness differ by country.",
+        "sections":  [
+                         {
+                             "h":  "How are S1P receptor modulators described in public sources?",
+                             "p":  "Etrasimod is described in the site INN profile as an oral sphingosine-1-phosphate receptor modulator used in ulcerative colitis. The FDA approval package describes etrasimod tablets as an S1P receptor modulator for adult ulcerative colitis."
+                         },
+                         {
+                             "h":  "Which approval context is described in the FDA approval package?",
+                             "p":  "According to the FDA approval package for NDA 216956 dated 12 October 2023, etrasimod was approved for the treatment of moderately to severely active ulcerative colitis in adults. The FDA label lists pre-treatment assessments and warnings including infections, bradyarrhythmia and atrioventricular conduction delays, and liver injury. Approval status and clinical appropriateness differ by country."
+                         }
+                     ],
+        "drugs":  [
+                      "etrasimod"
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216956Orig1s000Approv.pdf",
+        "reviewed":  "2026-12-27",
+        "topics":  [
+                       "sphingosine-1-phosphate receptor modulator ulcerative colitis",
+                       "S1P receptor modulator mechanism of action",
+                       "etrasimod FDA approval moderately to severely active ulcerative colitis",
+                       "oral S1P modulator adult ulcerative colitis",
+                       "FDA approved S1P receptor modulator overview"
+                   ]
+    },
+    {
+        "slug":  "beta3-agonists-overactive-bladder",
+        "area":  "Urology",
+        "pageKind":  "topic-cluster",
+        "locales":  [
+                        "en"
+                    ],
+        "entityType":  "MedicalEntity",
+        "title":  "Beta-3 adrenergic agonists in overactive bladder - public-source overview",
+        "description":  "A public-source overview of beta-3 adrenergic agonists in overactive bladder, including FDA approval context for vibegron.",
+        "h1":  "Beta-3 adrenergic agonists in overactive bladder: public-source overview",
+        "intro":  "This page indexes public-source information on beta-3 adrenergic agonists described in overactive bladder, with the recorded INN profile, FDA approval context and source links.",
+        "answer":  "Beta-3 adrenergic agonists act on beta-3 adrenergic receptors in the bladder. According to the US Food and Drug Administration (FDA) approval package dated 23 December 2020, vibegron was approved for the treatment of overactive bladder with symptoms of urge urinary incontinence, urgency and urinary frequency in adults. Approval and clinical appropriateness differ by country.",
+        "sections":  [
+                         {
+                             "h":  "How are beta-3 adrenergic agonists described in public sources?",
+                             "p":  "Vibegron is described in the site INN profile as an oral beta-3 adrenergic agonist used for overactive bladder. The FDA approval package describes vibegron tablets for adult overactive bladder symptoms."
+                         },
+                         {
+                             "h":  "Which approval context is described in the FDA approval package?",
+                             "p":  "According to the FDA approval package for NDA 213006 dated 23 December 2020, vibegron was approved for treatment of overactive bladder with symptoms of urge urinary incontinence, urgency and urinary frequency in adults. Approval status, labelled indications and clinical appropriateness differ by country; check the label authorised where you live."
+                         }
+                     ],
+        "drugs":  [
+                      "vibegron"
+                  ],
+        "news":  [
+
+                 ],
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213006Orig1s000Approv.pdf",
+        "reviewed":  "2026-12-27",
+        "topics":  [
+                       "beta-3 adrenergic agonist overactive bladder",
+                       "vibegron overactive bladder FDA approval",
+                       "oral beta-3 agonist urge urinary incontinence",
+                       "beta-3 agonist mechanism of action bladder",
+                       "FDA approved overactive bladder beta-3 agonist overview"
+                   ]
     }
 ]

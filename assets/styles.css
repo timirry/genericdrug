@@ -280,6 +280,8 @@ li { margin-bottom: 0.45em; }
 .geo-answer p { margin: 0 0 8px; }
 .geo-answer p:last-child { margin-bottom: 0; }
 .geo-answer .eyebrow { margin: 0 0 4px; font-size: 0.78rem; }
+.geo-answer .geo-source { margin: 0 0 8px; font-size: 0.8rem; color: var(--ink-3); }
+.geo-answer .geo-source a { color: var(--teal-dark); font-weight: 600; }
 
 .packshot-figure { margin: 0 0 22px; background: var(--soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; text-align: center; }
 .packshot { display: block; width: 100%; max-width: 460px; margin: 0 auto; height: auto; }

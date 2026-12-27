@@ -886,7 +886,7 @@ foreach ($lang in $langs) {
     }
     $tpl = (T $lang 'inn_quick_answer')
     $strengthsText = (@($drug.strengths) | ForEach-Object { [string]$_ }) -join ', '
-    return $tpl.Replace('{name}', [string]$drug.name).Replace('{category}', [string]$drug.category).Replace('{form}', [string]$drug.form).Replace('{strengths}', $strengthsText)
+    return $tpl.Replace('{name}', [string]$drug.name).Replace('{category}', (Cat-Label $lang ([string]$drug.category))).Replace('{intro}', (Drug-Text $lang $drug 'intro')).Replace('{form}', [string]$drug.form).Replace('{strengths}', $strengthsText)
   }
 
   # Medicine detail pages on per-drug hostnames
@@ -952,6 +952,9 @@ foreach ($lang in $langs) {
       foreach ($cslug in $linkedCondSlugs) {
         $cm = @($langConditions | Where-Object { $_.slug -eq $cslug })[0]
         $clHtml += '<li><a href="' + (Esc (PageUrl $lang ('/conditions/' + $cslug + '/'))) + '">' + (Esc (Cond-Text $cm $lang 'h1')) + '</a></li>'
+      }
+      if ($lang -eq 'en' -and @('daraxonrasib', 'dordaviprone', 'vorasidenib') -contains $slug) {
+        $clHtml += '<li><a href="' + (Esc (PageUrl 'en' ('/faq/' + $slug + '/'))) + '">' + (Esc $drug.name) + ' FAQ</a></li>'
       }
       $conditionLinksHtml = '<section class="prose-card"><h2>' + (Esc (T $lang 'conditions_title')) + '</h2><ul>' + $clHtml + '</ul></section>'
     }
@@ -1022,15 +1025,18 @@ foreach ($lang in $langs) {
     $body = $body.Replace('{{DETAIL_BODY}}', $detailBodyHtml)
     $body = $body.Replace('{{SEO_CONTEXT}}', $seoContextHtml)
     $body = $body.Replace('{{CONDITION_LINKS}}', $conditionLinksHtml)
-    $ansText = Drug-Quick-Answer $drug $lang $seo
-    $geoAnswerHtml = '<div class="geo-answer"><p class="eyebrow">' + (Esc (T $lang 'quick_answer_heading')) + '</p><p>' + (Esc $ansText) + '</p><p class="body-notice">' + (Esc (T $lang 'footer_notice_text')) + '</p></div>'
-    $body = $body.Replace('{{GEO_ANSWER}}', $geoAnswerHtml)
-
     $sourceTypeText = Source-Type-Label $lang $drug
     $drugTierAUrl = ''
     if ($drug.PSObject.Properties['tier'] -and [string]$drug.tier -eq 'A' -and $drug.PSObject.Properties['sourceUrl'] -and $drug.sourceUrl) {
       $drugTierAUrl = [string]$drug.sourceUrl
     }
+    $ansText = Drug-Quick-Answer $drug $lang $seo
+    $geoSourceHtml = ''
+    if ($drugTierAUrl -and $null -ne $seo -and $seo.sourceName) {
+      $geoSourceHtml = '<p class="geo-source">' + (Esc (T $lang 'context_attribution')) + ' <a href="' + (Esc $drugTierAUrl) + '" rel="noopener" target="_blank">' + (Esc ([string]$seo.sourceName)) + ' <span aria-hidden="true">&nearr;</span></a> &middot; <time datetime="' + (Esc ([string]$drug.reviewed)) + '">' + (Esc ([string]$drug.reviewed)) + '</time></p>'
+    }
+    $geoAnswerHtml = '<div class="geo-answer"><p class="eyebrow">' + (Esc (T $lang 'quick_answer_heading')) + '</p><p>' + (Esc $ansText) + '</p>' + $geoSourceHtml + '<p class="body-notice">' + (Esc (T $lang 'footer_notice_text')) + '</p></div>'
+    $body = $body.Replace('{{GEO_ANSWER}}', $geoAnswerHtml)
     $sourceTypeCell = (Esc $sourceTypeText)
     if ($drugTierAUrl) {
       $sourceTypeCell = '<a href="' + (Esc $drugTierAUrl) + '" rel="noopener" target="_blank">' + (Esc $sourceTypeText) + ' <span aria-hidden="true">&nearr;</span></a>'
@@ -1355,7 +1361,12 @@ foreach ($lang in $langs) {
       $body = $body.Replace('{{DECISION_BLOCK}}', $decisionHtml)
       $body = $body.Replace('{{SOURCE_BLOCK}}', $sourceHtml)
       $body = $body.Replace('{{NEWS_BLOCK}}', $newsBlockHtml)
-      $body = $body.Replace('{{COND_FAQ}}', $condFaq.Html)
+      $condFaqHtml = $condFaq.Html
+      if ($lang -eq 'en' -and @('pancreatic-cancer', 'diffuse-midline-glioma', 'idh-mutant-glioma') -contains [string]$cond.slug) {
+        $condFaqLink = '<p><a href="' + (Esc (PageUrl 'en' ('/faq/' + [string]$cond.slug + '/'))) + '">Read the ' + (Esc [string]$cond.h1) + ' FAQ topic page <span aria-hidden="true">&rarr;</span></a></p>'
+        $condFaqHtml = $condFaqHtml.Replace('</section>', $condFaqLink + '</section>')
+      }
+      $body = $body.Replace('{{COND_FAQ}}', $condFaqHtml)
       $body = $body.Replace('{{DRUG_LINKS}}', $drugLinks)
       $body = $body.Replace('{{SIBLING_LINKS}}', $siblingHtml)
       $body = $body.Replace('{{HOME_URL}}', (Esc (PageUrl $lang '/')))
@@ -1487,7 +1498,17 @@ foreach ($faqTopic in $faqTopicDefs) {
   $srcLabel = if ($srcName) { $srcName } else { 'Public regulatory source' }
   $faqBody = '<section class="page-hero"><div class="shell"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="' + (Esc ($siteUrl + '/')) + '">Home</a><span aria-hidden="true">/</span><a href="' + (Esc ($siteUrl + '/faq/')) + '">FAQ</a><span aria-hidden="true">/</span><span aria-current="page">' + (Esc $faqTopic.label) + '</span></nav><p class="eyebrow">Frequently asked questions</p><h1>' + (Esc $faqTopic.label) + ' - frequently answered questions</h1><p class="page-lede">' + (Esc $faqDesc) + '</p></div></section>'
   $faqBody += '<section class="section section-compact"><div class="shell">'
-  if ($quick) { $faqBody += '<div class="geo-answer"><p class="eyebrow">Quick answer</p><p>' + (Esc $quick) + '</p></div>' }
+  if ($quick) { $faqBody += '<div class="geo-answer"><p class="eyebrow">Quick answer</p><p>' + (Esc $quick) + '</p><p class="body-notice">' + (Esc (T 'en' 'footer_notice_text')) + '</p></div>' }
+  $keyFactRows = @(
+    @{ K = 'Topic'; V = (Esc $faqTopic.label) },
+    @{ K = 'Curated answers'; V = [string]$items.Count },
+    @{ K = 'Primary public source'; V = $(if ($srcUrl -match '^https?://') { '<a href="' + (Esc $srcUrl) + '" target="_blank" rel="noopener noreferrer">' + (Esc $srcLabel) + ' <span aria-hidden="true">&nearr;</span></a>' } else { 'Source record on file (request through the contact page)' }) },
+    @{ K = 'Last editorial review'; V = '<time datetime="' + (Esc $reviewDate) + '">' + (Esc $reviewDate) + '</time>' },
+    @{ K = 'Related profile'; V = '<a href="' + (Esc $profileUrl) + '">' + (Esc $faqTopic.label) + ' <span aria-hidden="true">&rarr;</span></a>' }
+  )
+  $keyTbody = ''
+  foreach ($row in $keyFactRows) { $keyTbody += '<tr><th scope="row">' + (Esc $row.K) + '</th><td>' + $row.V + '</td></tr>' }
+  $faqBody += '<section aria-labelledby="faq-facts-title"><h2 id="faq-facts-title">Key facts at a glance</h2><div class="table-wrap"><table><tbody>' + $keyTbody + '</tbody></table></div></section>'
   $faqBody += $faqBlock.Html
   $faqBody += '<section class="prose-card"><h2>Source &amp; verification</h2>'
   $faqBody += '<p>These answers summarise recorded public-source information' + $srcClause + ' and were last reviewed on ' + (Esc $reviewDate) + '.</p>'
@@ -1496,20 +1517,31 @@ foreach ($faqTopic in $faqTopicDefs) {
   }
   $faqBody += '<p><a href="' + (Esc $profileUrl) + '">Read the full profile</a> &middot; <a href="' + (Esc ($siteUrl + '/faq/')) + '">All frequently asked questions</a> &middot; <a href="' + (Esc ($siteUrl + '/sources/')) + '">Information sources</a> &middot; <a href="' + (Esc ($siteUrl + '/contact/#enquiry')) + '">Send an enquiry</a></p>'
   $faqBody += '<p class="body-notice">' + (Esc (T 'en' 'faq_hub_note')) + '</p></section></div></section>'
-  $faqLd = [ordered]@{
-    '@context' = 'https://schema.org'
-    '@type' = 'FAQPage'
+  $citeProp = if ($srcUrl -match '^https?://') { [ordered]@{ '@type' = 'CreativeWork'; name = $srcName; url = $srcUrl } } else { $null }
+  $webPageLd = [ordered]@{
+    '@type' = 'MedicalWebPage'
     name = ($faqTopic.label + ' frequently asked questions')
     description = $faqDesc
     url = $faqCanonical
     inLanguage = 'en'
-    mainEntity = $faqBlock.Entities
+    dateModified = $reviewDate
+    publisher = [ordered]@{ '@id' = ($siteUrl + '#organization') }
     about = [ordered]@{ '@type' = 'WebPage'; url = $profileUrl }
   }
-  if ($srcUrl -match '^https?://') {
-    $faqLd['citation'] = [ordered]@{ '@type' = 'CreativeWork'; name = $srcName; url = $srcUrl }
-    $faqLd['isBasedOn'] = $srcUrl
+  $faqPageLd = [ordered]@{
+    '@type' = 'FAQPage'
+    name = ($faqTopic.label + ' frequently asked questions')
+    url = $faqCanonical
+    inLanguage = 'en'
+    mainEntity = $faqBlock.Entities
   }
+  if ($null -ne $citeProp) {
+    $webPageLd['citation'] = $citeProp
+    $webPageLd['isBasedOn'] = $srcUrl
+    $faqPageLd['citation'] = $citeProp
+    $faqPageLd['isBasedOn'] = $srcUrl
+  }
+  $faqLd = [ordered]@{ '@context' = 'https://schema.org'; '@graph' = @($webPageLd, $faqPageLd) }
   Write-Text (OutPath 'en' ('faq\' + $faqTopic.slug + '\index.html')) (Render-Page 'en' $faqTitle $faqDesc $faqCanonical (Alts-For $faqPath @('en')) $faqBody $faqLd 'page-static' 'faq')
   Add-Sitemap $faqCanonical $buildDate
 }

@@ -201,7 +201,7 @@
                "source_type_tier_c":  "Catalogo del produttore (registro della fonte archiviato)",
                "news_explore_profiles":  "Schede di medicinali da esplorare",
                "quick_answer_heading":  "Risposta rapida",
-               "inn_quick_answer":  "{name} è una scheda di medicinale INN registrata in {category}. La forma farmaceutica registrata è {form} e i dosaggi registrati sono {strengths}. La scheda riporta il tipo di fonte pubblica e la data di revisione editoriale, con collegamento diretto a un documento normativo pubblico quando disponibile.",
+               "inn_quick_answer":  "{name} è una scheda di medicinale INN registrata in {category}. {intro} La forma farmaceutica registrata è {form} e i dosaggi registrati sono {strengths}. La scheda riporta il tipo di fonte pubblica e la data di revisione editoriale, con collegamento diretto a un documento normativo pubblico quando disponibile.",
                "source_type_tier_b":  "Etichetta pubblica / guida terapeutica",
                "source_type":  "Tipo di fonte",
                "topic_quick_answer":  "Questa pagina raccoglie informazioni da fonti pubbliche su {topic}: {count} schede INN e {news} notizie normative correlate. Le fonti sono attribuite con data di revisione editoriale; approvazione e appropriatezza clinica variano per Paese.",

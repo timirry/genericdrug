@@ -36,6 +36,10 @@
 - [KRAS G12C inhibitors in oncology - public-source overview](https://genericdrug.world/conditions/kras-g12c-inhibitors-oncology/): US Food and Drug Administration; reviewed 2026-12-11.
 - [BCL-2 inhibitors in blood cancers - public-source overview](https://genericdrug.world/conditions/bcl-2-inhibitors-blood-cancers/): US Food and Drug Administration; reviewed 2026-12-11.
 - [HIV-1 capsid inhibitors - public-source overview](https://genericdrug.world/conditions/hiv-1-capsid-inhibitors/): US Food and Drug Administration; reviewed 2026-12-11.
+- [Proteinuric kidney disease INN - dual endothelin angiotensin antagonist overview](https://genericdrug.world/conditions/proteinuric-kidney-disease-inn/): US Food and Drug Administration; reviewed 2026-12-11.
+- [Selective JAK1 inhibitors in inflammatory conditions - public-source overview](https://genericdrug.world/conditions/jak1-inhibitors-inflammatory-conditions/): US Food and Drug Administration; reviewed 2026-12-11.
+- [S1P receptor modulators in ulcerative colitis - public-source overview](https://genericdrug.world/conditions/s1p-receptor-modulators-ulcerative-colitis/): US Food and Drug Administration; reviewed 2026-12-11.
+- [Beta-3 adrenergic agonists in overactive bladder - public-source overview](https://genericdrug.world/conditions/beta3-agonists-overactive-bladder/): US Food and Drug Administration; reviewed 2026-12-11.
 
 ## Frequently asked questions
 - [FAQ hub](https://genericdrug.world/faq/)

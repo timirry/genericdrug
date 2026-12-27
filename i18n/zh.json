@@ -201,7 +201,7 @@
                "source_type_tier_c":  "厂家公开目录（来源记录留档可索取）",
                "news_explore_profiles":  "可浏览的药品档案",
                "quick_answer_heading":  "快速解答",
-               "inn_quick_answer":  "{name} 是收录于{category}领域的 INN 药品档案。记录剂型为{form}，记录规格为{strengths}。本档案记录公开来源类型与编辑审核日期，有公开监管文件时直接外链。",
+               "inn_quick_answer":  "{name} 是收录于{category}领域的 INN 药品档案。{intro} 记录剂型为{form}，记录规格为{strengths}。本档案记录公开来源类型与编辑审核日期，有公开监管文件时直接外链。",
                "source_type_tier_b":  "公开说明书 / 用药指南",
                "source_type":  "来源类型",
                "topic_quick_answer":  "本页汇总「{topic}」的公开来源信息：收录 {count} 个 INN 药品档案与 {news} 条匹配的监管新闻。所有来源均标注类型与编辑审核日期；各国批准情况与临床适用性存在差异。",

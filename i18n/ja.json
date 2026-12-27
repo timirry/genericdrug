@@ -201,7 +201,7 @@
                "source_type_tier_c":  "製造元カタログ（情報源記録を保管）",
                "news_explore_profiles":  "参照できる医薬品プロファイル",
                "quick_answer_heading":  "クイック回答",
-               "inn_quick_answer":  "{name} は{category}に分類される INN 医薬品プロファイルです。記録された剤形は{form}、記録された規格は{strengths}です。本プロファイルは公開情報源の種類と編集審査日を記録し、公開規制文書がある場合は直接リンクします。",
+               "inn_quick_answer":  "{name} は{category}に分類される INN 医薬品プロファイルです。{intro} 記録された剤形は{form}、記録された規格は{strengths}です。本プロファイルは公開情報源の種類と編集審査日を記録し、公開規制文書がある場合は直接リンクします。",
                "source_type_tier_b":  "公開ラベル / 服薬ガイド",
                "source_type":  "情報源の種類",
                "topic_quick_answer":  "本ページは「{topic}」に関する公開情報源をまとめています：{count} 件の INN 医薬品プロファイルと {news} 件の関連規制ニュース。各情報源には編集審査日を記載しており、承認状況と臨床的な適応は国により異なります。",

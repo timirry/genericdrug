@@ -201,7 +201,7 @@
                "source_type_tier_c":  "Catalogue du fabricant (source conservée sur dossier)",
                "news_explore_profiles":  "Fiches de médicaments à explorer",
                "quick_answer_heading":  "Réponse rapide",
-               "inn_quick_answer":  "{name} est une fiche de médicament INN classée dans {category}. La forme galénique enregistrée est {form} et les dosages enregistrés sont {strengths}. La fiche indique le type de source publique et la date de revue éditoriale, avec un lien direct vers un document réglementaire public lorsqu\u0027il est disponible.",
+               "inn_quick_answer":  "{name} est une fiche de médicament INN classée dans {category}. {intro} La forme galénique enregistrée est {form} et les dosages enregistrés sont {strengths}. La fiche indique le type de source publique et la date de revue éditoriale, avec un lien direct vers un document réglementaire public lorsqu\u0027il est disponible.",
                "source_type_tier_b":  "Étiquette publique / guide de médication",
                "source_type":  "Type de source",
                "topic_quick_answer":  "Cette page rassemble des informations issues de sources publiques sur {topic} : {count} fiches INN et {news} actualités réglementaires associées. Les sources sont attribuées avec leur date de revue éditoriale ; l\u0027approbation et la pertinence clinique varient selon les pays.",

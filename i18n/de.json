@@ -201,7 +201,7 @@
                "source_type_tier_c":  "Herstellerkatalog (Quellennachweis hinterlegt)",
                "news_explore_profiles":  "Arzneimittelprofile zum Entdecken",
                "quick_answer_heading":  "Kurstantwort",
-               "inn_quick_answer":  "{name} ist ein INN-Arzneimittelprofil unter {category}. Die erfasste Darreichungsform ist {form} und die erfassten Stärken sind {strengths}. Das Profil dokumentiert die Art der öffentlichen Quelle und das Datum der redaktionellen Prüfung und verlinkt direkt auf ein öffentliches Zulassungsdokument, sofern verfügbar.",
+               "inn_quick_answer":  "{name} ist ein INN-Arzneimittelprofil unter {category}. {intro} Die erfasste Darreichungsform ist {form} und die erfassten Stärken sind {strengths}. Das Profil dokumentiert die Art der öffentlichen Quelle und das Datum der redaktionellen Prüfung und verlinkt direkt auf ein öffentliches Zulassungsdokument, sofern verfügbar.",
                "source_type_tier_b":  "Öffentliche Kennzeichnung / Medikationsleitfaden",
                "source_type":  "Quellenart",
                "topic_quick_answer":  "Diese Seite bündelt Informationen aus öffentlichen Quellen zu {topic}: {count} INN-Arzneimittelprofile und {news} zugeordnete Zulassungsnews. Quellen sind mit redaktionellem Prüfdatum angegeben; Zulassung und klinische Eignung unterscheiden sich je nach Land.",

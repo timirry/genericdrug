@@ -201,7 +201,7 @@
                "source_type_tier_c":  "Catálogo do fabricante (registo da fonte arquivado)",
                "news_explore_profiles":  "Perfis de medicamentos para explorar",
                "quick_answer_heading":  "Resposta rápida",
-               "inn_quick_answer":  "{name} é um perfil de medicamento INN registado em {category}. A forma farmacêutica registada é {form} e as concentrações registadas são {strengths}. O perfil regista o tipo de fonte pública e a data de revisão editorial, com ligação direta a um documento regulamentar público quando disponível.",
+               "inn_quick_answer":  "{name} é um perfil de medicamento INN registado em {category}. {intro} A forma farmacêutica registada é {form} e as concentrações registadas são {strengths}. O perfil regista o tipo de fonte pública e a data de revisão editorial, com ligação direta a um documento regulamentar público quando disponível.",
                "source_type_tier_b":  "Rótulo público / guia de medicação",
                "source_type":  "Tipo de fonte",
                "topic_quick_answer":  "Esta página reúne informações de fontes públicas sobre {topic}: {count} perfis INN e {news} notícias regulamentares correspondentes. As fontes são atribuídas com datas de revisão editorial; a aprovação e a adequação clínica diferem por país.",

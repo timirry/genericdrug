@@ -51,7 +51,20 @@
 |---|---|---|---|
 | `hiv-1-capsid-inhibitors` | HIV-1 capsid inhibitor / long-acting antiretroviral injection / lenacapavir HIV-1 capsid inhibitor mechanism / twice-yearly HIV PrEP FDA approval / FDA approved HIV-1 capsid inhibitor overview | lenacapavir | FDA NDA 220020 approval package (2025-06-18) |
 
-## Day 5–20 主题日历（每天 1 个英文集群，收录后再翻译）
+## Day 5–8（已完成，2026-12-27）
+
+本轮同步深化 60 INN 页 GEO 答案单元与 6 个 FAQ 主题页，并按 English-first 新增 4 个英文集群（共 4 个 URL，sitemap 2088 → 2092）；全部 Tier A 来源为已核验 FDA 批准文件/公告。
+
+| 天 | Slug | 目标长尾词簇 | 关联 INN | Tier A 来源 |
+|---|---|---|---|---|
+| 5 | `proteinuric-kidney-disease-inn` | proteinuric kidney disease INN / dual endothelin angiotensin receptor antagonist / sparsentan IgA nephropathy FDA accelerated approval / oral factor B inhibitor complement alternative pathway / FDA approved proteinuria reduction therapy overview | sparsentan, iptacopan | FDA NDA 216403 approval package (2023-02-17) |
+| 6 | `jak1-inhibitors-inflammatory-conditions` | selective JAK1 inhibitor inflammatory conditions / oral JAK1 inhibitor Crohn disease / upadacitinib mechanism of action JAK1 / FDA approved oral JAK inhibitor overview / JAK inhibitor TNF blocker inadequate response | upadacitinib | FDA Crohn disease approval announcement |
+| 7 | `s1p-receptor-modulators-ulcerative-colitis` | sphingosine-1-phosphate receptor modulator ulcerative colitis / S1P receptor modulator mechanism of action / etrasimod FDA approval / oral S1P modulator adult ulcerative colitis / FDA approved S1P receptor modulator overview | etrasimod | FDA NDA 216956 approval package (2023-10-12) |
+| 8 | `beta3-agonists-overactive-bladder` | beta-3 adrenergic agonist overactive bladder / vibegron overactive bladder FDA approval / oral beta-3 agonist urge urinary incontinence / beta-3 agonist mechanism of action bladder / FDA approved overactive bladder beta-3 agonist overview | vibegron | FDA NDA 213006 approval package (2020-12-23) |
+
+已生成 `geo-audit/growmind-keywords.csv`（Day 1–8 共 12 个集群、60 条长尾词，可直接导入 GrowMind 周监测）。
+
+## Day 9–20 主题日历（每天 1 个英文集群，收录后再翻译）
 
 | 天 | 建议 slug | 目标长尾词方向 | 数据依据（`data/drugs.json`） |
 |---|---|---|---|
