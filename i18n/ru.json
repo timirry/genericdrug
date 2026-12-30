@@ -78,6 +78,12 @@
                "overview":  "Обзор",
                "active_ingredient":  "Активный ингредиент (МНН)",
                "dosage_form":  "Лекарственная форма",
+
+               "form_label_tablets": "Таблетки",
+
+               "form_label_capsules": "Капсулы",
+
+               "form_label_injection": "Инъекция",
                "strengths":  "Зарегистрированные дозировки",
                "therapeutic_area":  "Терапевтическая область",
                "last_reviewed":  "Последняя проверка",

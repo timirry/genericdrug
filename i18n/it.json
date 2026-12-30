@@ -78,6 +78,12 @@
                "overview":  "Panoramica",
                "active_ingredient":  "Principio attivo (DCI)",
                "dosage_form":  "Forma farmaceutica",
+
+               "form_label_tablets": "Compresse",
+
+               "form_label_capsules": "Capsule",
+
+               "form_label_injection": "Iniezione",
                "strengths":  "Dosaggi registrati",
                "therapeutic_area":  "Area terapeutica",
                "last_reviewed":  "Ultima revisione",

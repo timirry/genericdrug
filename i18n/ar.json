@@ -78,6 +78,12 @@
                "overview":  "نظرة عامة",
                "active_ingredient":  "المكون الفعال (INN)",
                "dosage_form":  "الشكل الصيدلاني",
+
+               "form_label_tablets": "أقراص",
+
+               "form_label_capsules": "كبسولات",
+
+               "form_label_injection": "حقن",
                "strengths":  "الجرعات المسجلة",
                "therapeutic_area":  "المجال العلاجي",
                "last_reviewed":  "آخر مراجعة",

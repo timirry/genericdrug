@@ -1,7 +1,7 @@
 {
   "orforglipron": {
     "title": "Orforglipron Tablets: Uses, Side Effects & FDA Status",
-    "description": "Orforglipron is an oral non-peptide GLP-1 receptor agonist tablet described in FDA public sources. Read recorded uses, safety warnings, review date and source links.",
+    "description": "Orforglipron is an oral GLP-1 receptor agonist tablet. Read FDA-described uses, side effects, safety warnings, recorded strengths and review date.",
     "h1": "Orforglipron tablets: uses, safety warnings and public-source status",
     "answer": "Orforglipron is an oral non-peptide glucagon-like peptide-1 (GLP-1) receptor agonist taken as a tablet. According to the US Food and Drug Administration (FDA), it was approved in 2026 to reduce excess body weight in adults with obesity and for type 2 diabetes mellitus. Approval and clinical appropriateness differ by country.",
     "answer_i18n": {
@@ -25,7 +25,9 @@
       { "q": "What dosage form is orforglipron available in?", "a": "Public regulatory information describes orforglipron as an oral tablet. This site does not provide dosing instructions; consult the official prescribing information and a healthcare provider." },
       { "q": "What safety warnings should be considered with GLP-1 receptor agonists?", "a": "Public prescribing information for GLP-1 receptor agonists describes warnings and precautions that may include thyroid C-cell tumour findings in animal studies, pancreatitis, gallbladder disease and hypoglycaemia when used with insulin or sulfonylureas. Always consult the official label for the approved product in your country and a healthcare provider. This is informational and is not professional medical advice." },
       { "q": "Does FDA approval mean orforglipron is approved in other countries?", "a": "No. The approval described here is a US FDA decision. Approval, availability and clinical appropriateness differ by country; national regulators make their own assessments." },
-      { "q": "Does this page provide prices or supply information?", "a": "No. This site publishes source-attributed general information only, with no prices, quotations, purchase links or supplier names. For general questions about generic medicines, please use the contact page." }
+      { "q": "What side effects and safety warnings are described for orforglipron?", "a": "Public prescribing information for GLP-1 receptor agonists describes warnings and precautions that may include thyroid C-cell tumour findings in animal studies, pancreatitis, gallbladder disease and hypoglycaemia when used with insulin or sulfonylureas. Consult the official label approved in your country and a healthcare professional for current safety information. This is informational and is not medical advice." },
+      { "q": "Is orforglipron an INN or a brand name?", "a": "Orforglipron is the international nonproprietary name (INN) of the active substance. This profile uses the INN only and does not list brand names, prices, quotations, suppliers or purchase options." },
+      { "q": "How is an oral GLP-1 tablet described compared with injectable GLP-1 medicines?", "a": "According to the US Food and Drug Administration (FDA), orforglipron is a non-peptide GLP-1 receptor agonist taken by mouth as a tablet. This page records dosage form and strengths only; it does not compare efficacy, recommend a treatment or provide dosing instructions. Consult the authorised label and a healthcare professional." },      { "q": "Does this page provide prices or supply information?", "a": "No. This site publishes source-attributed general information only, with no prices, quotations, purchase links or supplier names. For general questions about generic medicines, please use the contact page." }
     ],
     "topics": ["orforglipron tablet", "oral GLP-1 receptor agonist", "orforglipron weight loss", "non-peptide GLP-1", "what is orforglipron"]
   },
@@ -274,5 +276,36 @@
       {"q":"What safety warnings are listed in the FDA label for tucatinib?","a":"The FDA label includes a boxed warning for severe and fatal hepatotoxicity, particularly after rechallenge, and warnings for severe diarrhoea and embryo-fetal toxicity, with liver function test monitoring described in the label."},
       {"q":"Does tucatinib approval differ between countries?","a":"Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional."}
     ]
+  }
+  ,
+  "baloxavir-marboxil": {
+    "title": "Baloxavir Marboxil Tablets: INN Profile, Form & Source Status",
+    "description": "Baloxavir marboxil is an oral cap-dependent endonuclease inhibitor recorded under Infectious disease. Read recorded tablet strengths, public source type and editorial review date.",
+    "topics": ["baloxavir marboxil tablets", "baloxavir marboxil INN", "cap-dependent endonuclease inhibitor influenza", "what is baloxavir marboxil", "baloxavir marboxil public source profile"]
+  },
+  "sotorasib": {
+    "title": "Sotorasib Tablets: KRAS G12C INN Profile & Source Status",
+    "description": "Sotorasib is an oral selective KRAS G12C inhibitor recorded under Oncology. Read recorded tablet strength, public source type and editorial review date.",
+    "topics": ["sotorasib tablets", "KRAS G12C inhibitor", "what is sotorasib", "sotorasib INN profile", "sotorasib public source status"]
+  },
+  "elacestrant": {
+    "title": "Elacestrant Tablets: SERD INN Profile & Source Status",
+    "description": "Elacestrant is an oral selective oestrogen receptor degrader recorded under Oncology. Read recorded tablet strength, public source type and editorial review date.",
+    "topics": ["elacestrant tablets", "selective oestrogen receptor degrader", "what is elacestrant", "elacestrant INN profile", "elacestrant public source status"]
+  },
+  "ruxolitinib": {
+    "title": "Ruxolitinib Tablets: JAK1/JAK2 INN Profile & Source Status",
+    "description": "Ruxolitinib is an oral JAK1/JAK2 inhibitor recorded under Oncology. Read recorded tablet strengths, public source type and editorial review date.",
+    "topics": ["ruxolitinib tablets", "ruxolitinib drug class", "JAK1 JAK2 inhibitor", "what is ruxolitinib", "ruxolitinib INN profile"]
+  },
+  "momelotinib": {
+    "title": "Momelotinib Tablets: JAK1/2 & ACVR1 INN Profile & Source Status",
+    "description": "Momelotinib is an oral JAK1/2 and ACVR1 inhibitor recorded under Oncology. Read recorded tablet strength, public source type and editorial review date.",
+    "topics": ["momelotinib tablets", "momelotinib drug information", "JAK1/2 ACVR1 inhibitor myelofibrosis", "what is momelotinib", "momelotinib INN profile"]
+  },
+  "everolimus": {
+    "title": "Everolimus Tablets: mTOR Inhibitor INN Profile & Source Status",
+    "description": "Everolimus is an oral mTOR inhibitor recorded under Oncology. Read recorded tablet strengths, public source type and editorial review date.",
+    "topics": ["everolimus tablets", "everolimus cancer drug", "mTOR inhibitor", "what is everolimus", "everolimus INN profile"]
   }
 }

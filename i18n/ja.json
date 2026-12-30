@@ -78,6 +78,12 @@
                "overview":  "概要",
                "active_ingredient":  "有効成分（INN）",
                "dosage_form":  "剤形",
+
+               "form_label_tablets": "錠剤",
+
+               "form_label_capsules": "カプセル",
+
+               "form_label_injection": "注射剤",
                "strengths":  "記録されている用量",
                "therapeutic_area":  "治療分野",
                "last_reviewed":  "最終レビュー",

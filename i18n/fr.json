@@ -78,6 +78,12 @@
                "overview":  "Aperçu",
                "active_ingredient":  "Ingrédient actif (DCI)",
                "dosage_form":  "Forme galénique",
+
+               "form_label_tablets": "Comprimés",
+
+               "form_label_capsules": "Gélules",
+
+               "form_label_injection": "Injection",
                "strengths":  "Dosages enregistrés",
                "therapeutic_area":  "Aire thérapeutique",
                "last_reviewed":  "Dernière révision",

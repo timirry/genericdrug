@@ -78,6 +78,12 @@
                "overview":  "概述",
                "active_ingredient":  "活性成分（INN）",
                "dosage_form":  "剂型",
+
+               "form_label_tablets": "片剂",
+
+               "form_label_capsules": "胶囊",
+
+               "form_label_injection": "注射剂",
                "strengths":  "记录规格",
                "therapeutic_area":  "治疗领域",
                "last_reviewed":  "最后审核",

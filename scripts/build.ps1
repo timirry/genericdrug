@@ -492,6 +492,21 @@ function Cat-Label([string]$lang, [string]$name) {
   }
   return $name
 }
+function Form-Label([string]$lang, [string]$form) {
+  if ($lang -ne 'en') {
+    $key = switch ([string]$form) {
+      'Tablets' { 'form_label_tablets'; break }
+      'Capsules' { 'form_label_capsules'; break }
+      'Injection' { 'form_label_injection'; break }
+      default { '' }
+    }
+    if ($key) {
+      $v = [string](T $lang $key)
+      if ($v -and $v -ne $key) { return $v }
+    }
+  }
+  return $form
+}
 $sitemapEntries = @()
 
 $newsByDrug = @{}
@@ -596,7 +611,7 @@ foreach ($lang in $langs) {
       name = $_.name
       slug = $_.slug
       category = $_.category
-      form = $_.form
+      form = (Form-Label $lang ([string]$_.form))
       strengths = $_.strengths
       intro = (Drug-Text $lang $_ 'intro')
       use = (Drug-Text $lang $_ 'use')
@@ -886,7 +901,7 @@ foreach ($lang in $langs) {
     }
     $tpl = (T $lang 'inn_quick_answer')
     $strengthsText = (@($drug.strengths) | ForEach-Object { [string]$_ }) -join ', '
-    return $tpl.Replace('{name}', [string]$drug.name).Replace('{category}', (Cat-Label $lang ([string]$drug.category))).Replace('{intro}', (Drug-Text $lang $drug 'intro')).Replace('{form}', [string]$drug.form).Replace('{strengths}', $strengthsText)
+    return $tpl.Replace('{name}', [string]$drug.name).Replace('{category}', (Cat-Label $lang ([string]$drug.category))).Replace('{intro}', (Drug-Text $lang $drug 'intro')).Replace('{form}', (Form-Label $lang ([string]$drug.form))).Replace('{strengths}', $strengthsText)
   }
 
   # Medicine detail pages on per-drug hostnames
@@ -1044,7 +1059,7 @@ foreach ($lang in $langs) {
     $strengthsPlain = (@($drug.strengths) | ForEach-Object { [string]$_ }) -join ', '
     $keyRows = @(
       @{ K = (T $lang 'active_ingredient'); V = (Esc ([string]$drug.name)) },
-      @{ K = (T $lang 'dosage_form'); V = (Esc ([string]$drug.form)) },
+      @{ K = (T $lang 'dosage_form'); V = (Esc (Form-Label $lang ([string]$drug.form))) },
       @{ K = (T $lang 'strengths'); V = (Esc $strengthsPlain) },
       @{ K = (T $lang 'therapeutic_area'); V = (Esc (Cat-Label $lang $drug.category)) },
       @{ K = (T $lang 'last_reviewed'); V = '<time datetime="' + (Esc ([string]$drug.reviewed)) + '">' + (Esc ([string]$drug.reviewed)) + '</time>' },
@@ -1056,7 +1071,7 @@ foreach ($lang in $langs) {
     $body = $body.Replace('{{KEY_FACTS}}', $keyFactsHtml)
     $body = $body.Replace('{{NAME}}', (Esc $drug.name))
     $body = $body.Replace('{{CATEGORY}}', (Esc (Cat-Label $lang $drug.category)))
-    $body = $body.Replace('{{FORM}}', (Esc $drug.form))
+    $body = $body.Replace('{{FORM}}', (Esc (Form-Label $lang ([string]$drug.form))))
     $body = $body.Replace('{{STRENGTHS}}', $strengthHtml.Trim())
     $body = $body.Replace('{{INTRO}}', (Esc $drug.intro))
     $body = $body.Replace('{{USE}}', (Esc $drug.use))
@@ -1283,7 +1298,7 @@ foreach ($lang in $langs) {
 
       $innRows = ''
       foreach ($d in $condDrugs) {
-        $innRows += '<tr><td>' + (Esc $d.name) + '</td><td>' + (Esc $d.form) + '</td><td>' + (Esc ($d.strengths -join ', ')) + '</td><td><a href="' + (Esc (DrugUrl $d $lang)) + '">' + (Esc (T $lang 'news_profile')) + ' <span aria-hidden="true">&rarr;</span></a></td></tr>'
+        $innRows += '<tr><td>' + (Esc $d.name) + '</td><td>' + (Esc (Form-Label $lang ([string]$d.form))) + '</td><td>' + (Esc ($d.strengths -join ', ')) + '</td><td><a href="' + (Esc (DrugUrl $d $lang)) + '">' + (Esc (T $lang 'news_profile')) + ' <span aria-hidden="true">&rarr;</span></a></td></tr>'
       }
       $innTableHtml = ''
       if ($innRows) {

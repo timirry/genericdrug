@@ -78,6 +78,12 @@
                "overview":  "Überblick",
                "active_ingredient":  "Wirkstoff (INN)",
                "dosage_form":  "Darreichungsform",
+
+               "form_label_tablets": "Tabletten",
+
+               "form_label_capsules": "Kapseln",
+
+               "form_label_injection": "Injektion",
                "strengths":  "Erfasste Dosierungen",
                "therapeutic_area":  "Therapeutischer Bereich",
                "last_reviewed":  "Zuletzt überprüft",
