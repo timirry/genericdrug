@@ -16,36 +16,36 @@
 - [Pancreatic cancer treatment - targeted therapy and public-source overview](https://genericdrug.world/conditions/pancreatic-cancer/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Diffuse midline glioma treatment - H3 K27M and public-source overview](https://genericdrug.world/conditions/diffuse-midline-glioma/): US Food and Drug Administration; reviewed 2026-12-11.
 - [IDH-mutant glioma treatment - grade 2 glioma and public-source overview](https://genericdrug.world/conditions/idh-mutant-glioma/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Infectious disease INN medicine profiles - public-source overview](https://genericdrug.world/conditions/infectious-disease/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Nephrology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/nephrology/): European Medicines Agency (CHMP); reviewed 2026-12-11.
-- [Neurology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/neurology/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Cardiology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/cardiology/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Gynecology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/gynecology/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Rare disease INN medicine profiles - public-source overview](https://genericdrug.world/conditions/rare-disease/): European Medicines Agency (CHMP); reviewed 2026-12-11.
-- [Urology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/urology/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Hepatology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/hepatology/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Metabolism INN medicine profiles - public-source overview](https://genericdrug.world/conditions/metabolism/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Supportive care INN medicine profiles - public-source overview](https://genericdrug.world/conditions/supportive-care/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Immunology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/immunology/): European Medicines Agency (CHMP); reviewed 2026-12-11.
-- [Gastroenterology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/gastroenterology/): US Food and Drug Administration; reviewed 2026-12-11.
-- [RAS inhibitors for pancreatic cancer - public-source overview](https://genericdrug.world/conditions/ras-inhibitors-pancreatic-cancer/): US Food and Drug Administration; reviewed 2026-12-11.
-- [H3 K27M diffuse midline glioma treatments - public-source overview](https://genericdrug.world/conditions/h3-k27m-diffuse-midline-glioma/): US Food and Drug Administration; reviewed 2026-12-11.
-- [IDH-mutant grade 2 glioma treatments - public-source overview](https://genericdrug.world/conditions/idh-mutant-grade-2-glioma/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Oral GLP-1 receptor agonists - public-source overview](https://genericdrug.world/conditions/oral-glp-1-receptor-agonists/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Datopotamab deruxtecan for NSCLC and breast cancer - public-source overview](https://genericdrug.world/conditions/datopotamab-deruxtecan-nsclc-breast-cancer/): US Food and Drug Administration; reviewed 2026-12-11.
-- [KRAS G12C inhibitors in oncology - public-source overview](https://genericdrug.world/conditions/kras-g12c-inhibitors-oncology/): US Food and Drug Administration; reviewed 2026-12-11.
-- [BCL-2 inhibitors in blood cancers - public-source overview](https://genericdrug.world/conditions/bcl-2-inhibitors-blood-cancers/): US Food and Drug Administration; reviewed 2026-12-11.
-- [HIV-1 capsid inhibitors - public-source overview](https://genericdrug.world/conditions/hiv-1-capsid-inhibitors/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Proteinuric kidney disease INN - dual endothelin angiotensin antagonist overview](https://genericdrug.world/conditions/proteinuric-kidney-disease-inn/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Selective JAK1 inhibitors in inflammatory conditions - public-source overview](https://genericdrug.world/conditions/jak1-inhibitors-inflammatory-conditions/): US Food and Drug Administration; reviewed 2026-12-11.
-- [S1P receptor modulators in ulcerative colitis - public-source overview](https://genericdrug.world/conditions/s1p-receptor-modulators-ulcerative-colitis/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Beta-3 adrenergic agonists in overactive bladder - public-source overview](https://genericdrug.world/conditions/beta3-agonists-overactive-bladder/): US Food and Drug Administration; reviewed 2026-12-11.
-- [Menin, FLT3 and IDH1 inhibitors in acute myeloid leukaemia - public-source overview](https://genericdrug.world/conditions/menin-flt3-idh1-inhibitors-aml/): US Food and Drug Administration; reviewed 2026-12-11.
-- [BCR-ABL1 myristoyl-pocket inhibitors in chronic myeloid leukaemia - public-source overview](https://genericdrug.world/conditions/bcr-abl-myristoyl-pocket-inhibitors-cml/): US Food and Drug Administration; reviewed 2026-12-11.
-- [ROS1 and NTRK inhibitors in solid tumours - public-source overview](https://genericdrug.world/conditions/ros1-ntrk-inhibitors-solid-tumours/): US Food and Drug Administration; reviewed 2026-12-11.
-- [HER2-directed kinase inhibitors in solid tumours - public-source overview](https://genericdrug.world/conditions/her2-directed-kinase-inhibitors/): US Food and Drug Administration; reviewed 2026-12-11.
-- [KIT and PDGFRA inhibitors in gastrointestinal stromal tumour - public-source overview](https://genericdrug.world/conditions/kit-pdgfra-inhibitors-gist/): US Food and Drug Administration; reviewed 2026-12-11.
-- [XPO1 nuclear export inhibitors in multiple myeloma - public-source overview](https://genericdrug.world/conditions/xpo1-nuclear-export-inhibitors-myeloma/): US Food and Drug Administration; reviewed 2026-12-11.
+- [Infectious disease INN medicine profiles - public-source overview](https://genericdrug.world/conditions/infectious-disease/): US Food and Drug Administration; reviewed 2026-12-25.
+- [Nephrology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/nephrology/): European Medicines Agency (CHMP); reviewed 2026-12-25.
+- [Neurology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/neurology/): US Food and Drug Administration; reviewed 2026-12-25.
+- [Cardiology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/cardiology/): US Food and Drug Administration; reviewed 2026-12-25.
+- [Gynecology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/gynecology/): US Food and Drug Administration; reviewed 2026-12-25.
+- [Rare disease INN medicine profiles - public-source overview](https://genericdrug.world/conditions/rare-disease/): European Medicines Agency (CHMP); reviewed 2026-12-25.
+- [Urology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/urology/): US Food and Drug Administration; reviewed 2026-12-25.
+- [Hepatology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/hepatology/): US Food and Drug Administration; reviewed 2026-12-25.
+- [Metabolism INN medicine profiles - public-source overview](https://genericdrug.world/conditions/metabolism/): US Food and Drug Administration; reviewed 2026-12-25.
+- [Supportive care INN medicine profiles - public-source overview](https://genericdrug.world/conditions/supportive-care/): US Food and Drug Administration; reviewed 2026-12-25.
+- [Immunology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/immunology/): European Medicines Agency (CHMP); reviewed 2026-12-25.
+- [Gastroenterology INN medicine profiles - public-source overview](https://genericdrug.world/conditions/gastroenterology/): US Food and Drug Administration; reviewed 2026-12-25.
+- [RAS inhibitors for pancreatic cancer - public-source overview](https://genericdrug.world/conditions/ras-inhibitors-pancreatic-cancer/): US Food and Drug Administration; reviewed 2026-12-25.
+- [H3 K27M diffuse midline glioma treatments - public-source overview](https://genericdrug.world/conditions/h3-k27m-diffuse-midline-glioma/): US Food and Drug Administration; reviewed 2026-12-25.
+- [IDH-mutant grade 2 glioma treatments - public-source overview](https://genericdrug.world/conditions/idh-mutant-grade-2-glioma/): US Food and Drug Administration; reviewed 2026-12-25.
+- [Oral GLP-1 receptor agonists - public-source overview](https://genericdrug.world/conditions/oral-glp-1-receptor-agonists/): US Food and Drug Administration; reviewed 2026-12-25.
+- [Datopotamab deruxtecan for NSCLC and breast cancer - public-source overview](https://genericdrug.world/conditions/datopotamab-deruxtecan-nsclc-breast-cancer/): US Food and Drug Administration; reviewed 2026-12-25.
+- [KRAS G12C inhibitors in oncology - public-source overview](https://genericdrug.world/conditions/kras-g12c-inhibitors-oncology/): US Food and Drug Administration; reviewed 2026-12-25.
+- [BCL-2 inhibitors in blood cancers - public-source overview](https://genericdrug.world/conditions/bcl-2-inhibitors-blood-cancers/): US Food and Drug Administration; reviewed 2026-12-26.
+- [HIV-1 capsid inhibitors - public-source overview](https://genericdrug.world/conditions/hiv-1-capsid-inhibitors/): US Food and Drug Administration; reviewed 2026-12-26.
+- [Proteinuric kidney disease INN - dual endothelin angiotensin antagonist overview](https://genericdrug.world/conditions/proteinuric-kidney-disease-inn/): US Food and Drug Administration; reviewed 2026-12-27.
+- [Selective JAK1 inhibitors in inflammatory conditions - public-source overview](https://genericdrug.world/conditions/jak1-inhibitors-inflammatory-conditions/): US Food and Drug Administration; reviewed 2026-12-27.
+- [S1P receptor modulators in ulcerative colitis - public-source overview](https://genericdrug.world/conditions/s1p-receptor-modulators-ulcerative-colitis/): US Food and Drug Administration; reviewed 2026-12-27.
+- [Beta-3 adrenergic agonists in overactive bladder - public-source overview](https://genericdrug.world/conditions/beta3-agonists-overactive-bladder/): US Food and Drug Administration; reviewed 2026-12-27.
+- [Menin, FLT3 and IDH1 inhibitors in acute myeloid leukaemia - public-source overview](https://genericdrug.world/conditions/menin-flt3-idh1-inhibitors-aml/): US Food and Drug Administration; reviewed 2026-12-30.
+- [BCR-ABL1 myristoyl-pocket inhibitors in chronic myeloid leukaemia - public-source overview](https://genericdrug.world/conditions/bcr-abl-myristoyl-pocket-inhibitors-cml/): US Food and Drug Administration; reviewed 2026-12-30.
+- [ROS1 and NTRK inhibitors in solid tumours - public-source overview](https://genericdrug.world/conditions/ros1-ntrk-inhibitors-solid-tumours/): US Food and Drug Administration; reviewed 2026-12-30.
+- [HER2-directed kinase inhibitors in solid tumours - public-source overview](https://genericdrug.world/conditions/her2-directed-kinase-inhibitors/): US Food and Drug Administration; reviewed 2026-12-30.
+- [KIT and PDGFRA inhibitors in gastrointestinal stromal tumour - public-source overview](https://genericdrug.world/conditions/kit-pdgfra-inhibitors-gist/): US Food and Drug Administration; reviewed 2026-12-30.
+- [XPO1 nuclear export inhibitors in multiple myeloma - public-source overview](https://genericdrug.world/conditions/xpo1-nuclear-export-inhibitors-myeloma/): US Food and Drug Administration; reviewed 2026-12-30.
 
 ## Frequently asked questions
 - [FAQ hub](https://genericdrug.world/faq/)

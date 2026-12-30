@@ -7,6 +7,7 @@
   var formFilter = document.getElementById('form-filter');
   var count = document.getElementById('result-count');
   var empty = document.getElementById('empty-state');
+  var resultSuffix = count ? (count.textContent || '').replace(/^\s*\d+\s*/, '') : 'medicine profiles';
   var state = { q: '', category: '', form: '' };
 
   function normalise(value) {
@@ -24,7 +25,7 @@
       card.hidden = !visible;
       if (visible) shown += 1;
     });
-    if (count) count.textContent = shown + (shown === 1 ? ' medicine profile' : ' medicine profiles');
+    if (count) count.textContent = (resultSuffix ? shown + ' ' + resultSuffix : String(shown));
     if (empty) empty.hidden = shown !== 0;
   }
 

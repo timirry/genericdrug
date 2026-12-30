@@ -8,8 +8,8 @@ It publishes INN-keyed generic medicine profiles and sourced innovative-medicine
 
 | Path | Purpose |
 | --- | --- |
-| `data/drugs.json` | 60 medicine profiles. Edit names, category, form, strengths, English intro, use and review date here. The `source` field is internal only and is not published. |
-| `data/news.json` | 100 sourced innovative-medicine news items. Edit title, slug, date, category, summary, sourceName and sourceUrl here. |
+| `data/drugs.json` | 72 medicine profiles. Edit names, category, form, strengths, English intro, use and review date here. The `source` field is internal only and is not published. |
+| `data/news.json` | 112 sourced innovative-medicine news items. Edit title, slug, date, category, summary, sourceName and sourceUrl here. |
 | `i18n/<lang>.json` | UI strings and translated policy pages for en, es, fr, zh, de, pt, it, ja, ar, ru. |
 | `i18n/content-<lang>.json` | Translated news titles/summaries and medicine intro/use for each non-English language. English uses the source data files. |
 | `content/*.html` | English page templates: home, medicine index/detail, news index/detail, policies and sources. Non-English policy pages come from the `pages` object in each `i18n` file. |
@@ -33,7 +33,7 @@ On Windows PowerShell:
 powershell -ExecutionPolicy Bypass -File .\scripts\build.ps1
 ```
 
-Expected summary: `60 profiles, 100 news items x 10 languages, 13 categories, 1830 sitemap URLs`. Never edit files inside `dist/` directly; the script recreates it from scratch.
+Expected summary: `72 profiles, 112 news items x 10 languages, 13 categories, 2338 sitemap URLs`. Never edit files inside `dist/` directly; the script recreates it from scratch.
 
 ## Languages
 
@@ -56,8 +56,8 @@ Cloudflare Pages serves the same `dist/` files on every custom hostname, so a pe
 
 ## Newsroom
 
-- `/news/` lists all 100 sourced items with search and category filters; each item has a detail page at `/news/<slug>/`, in all four languages.
-- Items whose title or summary mentions a medicine in `data/drugs.json` show a **drug tag** under the article that links directly to that medicine's canonical profile, for example `https://genericdrug.world/drugs/orforglipron/`. Seven items currently have such exact matches; all four language versions are generated (28 tag links).
+- `/news/` lists all 112 sourced items with search and category filters; each item has a detail page at `/news/<slug>/`, in all ten languages.
+- Items whose title or summary mentions a medicine in `data/drugs.json` show a **drug tag** under the article that links directly to that medicine's canonical profile, for example `https://genericdrug.world/drugs/orforglipron/`. 19 English items currently have such exact matches; all ten language versions are generated (190 tag links).
 - Every news article also links to up to three medicine profiles in the mapped therapeutic area, plus four related news items, so crawler-discoverable internal links flow to the canonical `/drugs/<slug>/` profiles.
 - Medicine pages with matching news show a "Related news" card linking back to the articles.
 - Article dates are the original public-source dates. Do not rewrite them to artificially refresh stories.
@@ -74,7 +74,7 @@ A browser-based local admin is included for editing news and medicine profiles. 
 powershell -ExecutionPolicy Bypass -File .\admin\server.ps1
 ```
 
-Open `http://localhost:8770/` and sign in with the demo credentials `admin` / `wgda-demo-2026`. The page lists all 100 news items and 60 medicine profiles, supports add/edit/delete, writes changes back to the JSON files, and has a **Rebuild site** button. Credentials can be overridden with `WGDA_ADMIN_USER` and `WGDA_ADMIN_PASS`.
+Open `http://localhost:8770/` and sign in with the demo credentials `admin` / `wgda-demo-2026`. The page lists all 112 news items and 72 medicine profiles, supports add/edit/delete, writes changes back to the JSON files, and has a **Rebuild site** button. Credentials can be overridden with `WGDA_ADMIN_USER` and `WGDA_ADMIN_PASS`.
 
 This is a **local demo only**: no HTTPS, fixed demo credentials, no audit log or role management. Do not expose it publicly. For production, use Git-backed Decap CMS with GitHub login, or a Cloudflare Workers + D1 admin with HTTPS and real authentication.
 
@@ -128,13 +128,13 @@ Do **not** use GitHub Pages. GitHub's Pages limits state it is not intended for 
 
 ## SEO notes
 
-- 732 sitemap URLs cover all four languages, all medicine profiles and all news pages on the main domain. Submit `https://genericdrug.world/sitemap.xml` in Google Search Console.
-- Every page has a unique title, description, self-referencing canonical URL and four reciprocal `hreflang` alternates plus `x-default`.
-- Medicine pages use `MedicalWebPage` + `Drug` JSON-LD; category/index pages use `CollectionPage`; news detail pages use `NewsArticle` + `BreadcrumbList` with `about` pointing at matched `Drug` entities on their canonical main-domain URLs; the home page uses `Organization` + `WebSite`.
+- 2338 sitemap URLs cover all ten languages, all medicine profiles, condition/topic clusters, FAQ pages and all news pages on the main domain. Submit `https://genericdrug.world/sitemap.xml` in Google Search Console.
+- Every canonical page has a self-referencing canonical URL and ten reciprocal `hreflang` alternates plus `x-default`. English canonical pages use localized titles and descriptions; some non-English static/policy pages still reuse English titles (see `i18n/content-<lang>.json` for translated news and drug text).
+- Medicine pages use `MedicalWebPage` + `MedicalEntity` JSON-LD (not `Drug`, which triggers Google's empty rich-result warning when offers/reviews are absent); category/index pages use `CollectionPage`; news detail pages use `NewsArticle` + `BreadcrumbList` with `about` pointing at matched `MedicalEntity` profiles; the home page uses `Organization` + `WebSite`.
 - Google's current Article guidance says structured-data properties are recommended, not required. The generated markup still includes headline, description, ISO 8601 `datePublished`/`dateModified` with timezone, organization author, publisher, article section, breadcrumbs and an absolute `image` URL on every news detail page. Matched-drug articles use the drug packaging illustration; other articles use `news-default.svg` (1200x675). News pages also emit `og:type="article"` and `article:published_time`/`article:modified_time`; other pages keep `og:type="website"` and the LOGO as `og:image`.
 - Visible publication dates match the structured dates. Do not change item dates to make old stories look new; Google warns against artificial refreshing.
-- Google removed breadcrumb trails from mobile results in January 2025; markup is still valid for desktop. FAQ rich results ended for all sites in May 2026, so no FAQ markup is used.
-- No Google news sitemap is generated: Google limits it to URLs published in the last two days and 1,000 entries. These 100 items are historical and remain in the regular sitemap with their original dates.
+- Google removed breadcrumb trails from mobile results in January 2025; markup is still valid for desktop. FAQ rich results ended for all sites in May 2026 for Google, but `FAQPage` JSON-LD is still emitted for GEO/answer-engine parsing and sits alongside `MedicalWebPage`.
+- No Google news sitemap is generated: Google limits it to URLs published in the last two days and 1,000 entries. These 112 items are historical and remain in the regular sitemap with their original dates.
 - Title and meta description have no official Google length limit; the generator keeps decisive words early and only appends the brand to news titles of 45 characters or fewer, so longer headlines are not pushed past practical display width. Simplified Chinese uses `hreflang="zh-Hans"`, which Google's docs explicitly list as a supported ISO 15924 script code.
 - Medicine and news content is server-rendered; client-side JavaScript only filters cards. Medicine profiles are keyed to INN only; manufacturer and supplier names are deliberately absent.
 - **Ranking is not guaranteed.** Google states there is no way to automatically rank first; keyword-in-domain has little effect, `changefreq`/`priority` are ignored, and health content is held to higher accuracy expectations. Clear canonical URLs and internal links improve crawlability, not a guaranteed position.

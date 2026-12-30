@@ -654,7 +654,8 @@ foreach ($lang in $langs) {
     [ordered]@{ q = (T $lang 'fq4_q'); a = (T $lang 'fq4_a') }
   )
   $homeFaq = Faq-Items $lang $homePairs
-  $homeBody = $homeTemplate.Replace('{{CATEGORY_CARDS}}', $categoryCards).Replace('{{FEATURED}}', $featuredHtml).Replace('{{HOME_FAQ}}', $homeFaq.Html)
+  $audienceCount = @([regex]::Matches($homeTemplate, '<article class="audience-card">')).Count
+  $homeBody = $homeTemplate.Replace('{{STAT_PROFILES}}', [string]$drugs.Count).Replace('{{STAT_AREAS}}', [string]$categories.Count).Replace('{{STAT_AUDIENCES}}', [string]$audienceCount).Replace('{{CATEGORY_CARDS}}', $categoryCards).Replace('{{FEATURED}}', $featuredHtml).Replace('{{HOME_FAQ}}', $homeFaq.Html)
   $homeLdForLang = With-FaqLd $homeLd $homeFaq.Entities
   Write-Text (OutPath $lang 'index.html') (Render-Page $lang ('Generic medicines information worldwide | ' + $siteName) (T $lang 'hero_lede') (PageUrl $lang '/') $alt $homeBody $homeLdForLang 'page-home' 'home')
   Add-Sitemap (PageUrl $lang '/') $buildDate
@@ -1604,7 +1605,8 @@ foreach ($slug in @('daraxonrasib', 'dordaviprone', 'vorasidenib', 'orforglipron
   }
 }
 foreach ($c in $conditions) {
-  $llmsLines += ('- [' + [string]$c.title + '](' + $siteUrl + '/conditions/' + [string]$c.slug + '/): ' + [string]$c.sourceName + '; reviewed ' + $reviewDate + '.')
+  $cReviewed = if ($c.PSObject.Properties['reviewed'] -and $c.reviewed) { [string]$c.reviewed } else { $reviewDate }
+  $llmsLines += ('- [' + [string]$c.title + '](' + $siteUrl + '/conditions/' + [string]$c.slug + '/): ' + [string]$c.sourceName + '; reviewed ' + $cReviewed + '.')
 }
 $llmsLines += ''
 $llmsLines += '## Frequently asked questions'
@@ -1633,7 +1635,7 @@ Copy-Item -LiteralPath (Join-Path $assetsDir 'app.js') -Destination (Join-Path $
 Copy-Item -LiteralPath (Join-Path $assetsDir 'enquiry.js') -Destination (Join-Path $distDir 'enquiry.js') -Force
 Copy-Item -LiteralPath (Join-Path $assetsDir 'chat.js') -Destination (Join-Path $distDir 'chat.js') -Force
 Copy-Item -LiteralPath (Join-Path $assetsDir 'logo.png') -Destination (Join-Path $distDir 'logo.png') -Force
-$publicDrugs = $drugs | Select-Object name, slug, category, form, strengths, intro, use, reviewed
+$publicDrugs = $drugs | Select-Object name, slug, category, form, strengths, intro, use, reviewed, sourceUrl
 $publicJson = $publicDrugs | ConvertTo-Json -Depth 6
 Write-Text (Join-Path $distDir 'data\drugs.json') $publicJson
 $publicNews = $news | Select-Object title, slug, date, category, summary, sourceName, sourceUrl

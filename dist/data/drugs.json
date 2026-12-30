@@ -9,7 +9,8 @@
                       ],
         "intro":  "Фиксированная пероральная комбинация ингибитора интегральной транскриптазы и двух нуклеозидных ингибиторов обратной транскриптазы, применяемая в схемах лечения ВИЧ-1.",
         "use":  "Каталог производителя-источника указывает эту комбинацию как часть полной схемы для взрослых и педиатрических пациентов массой не менее 14 kg.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Orforglipron",
@@ -26,7 +27,8 @@
                       ],
         "intro":  "Пероральный низкомолекулярный агонист рецептора глюкагоноподобного пептида-1, описанный в общедоступных материалах производителя для контроля массы тела.",
         "use":  "Каталог-источник описывает orforglipron для применения вместе с диетой с пониженной калорийностью и повышенной физической активностью у взрослых с ожирением или избыточной массой тела.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program"
     },
     {
         "name":  "Daraxonrasib",
@@ -39,7 +41,8 @@
                       ],
         "intro":  "Пероральный низкомолекулярный ингибитор Ras, описанный в каталоге-источнике как кандидат в разработке при раке поджелудочной железы.",
         "use":  "Общедоступная информация производителя включает daraxonrasib в недавно добавленный онкологический ассортимент; статус одобрения в разных юрисдикциях различается.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-daraxonrasib-metastatic-pancreatic-adenocarcinoma"
     },
     {
         "name":  "Dordaviprone",
@@ -51,7 +54,8 @@
                       ],
         "intro":  "Пероральный низкомолекулярный агонист дофаминовых рецепторов и активатор ClpP, изучаемый в исследованиях опухолей головного мозга.",
         "use":  "Каталог-источник включает dordaviprone в недавно добавленный онкологический ассортимент; регуляторный статус следует проверять по местной инструкции.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma"
     },
     {
         "name":  "Sotorasib",
@@ -63,7 +67,8 @@
                       ],
         "intro":  "Пероральный селективный ингибитор KRAS G12C, применяемый в прецизионной онкологии.",
         "use":  "Каталог производителя-источника указывает sotorasib для определённых случаев немелкоклеточного рака лёгких и метастатического колоректального рака при наличии мутации KRAS G12C.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Mobocertinib",
@@ -75,7 +80,8 @@
                       ],
         "intro":  "Пероральный ингибитор тирозинкиназы, разработанный с учётом изменений вставки в экзоне 20 гена EGFR.",
         "use":  "Общедоступная информация производителя описывает mobocertinib при немелкоклеточном раке лёгких, связанном с мутациями-вставками в экзоне 20 гена EGFR.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Selumetinib",
@@ -88,7 +94,8 @@
                       ],
         "intro":  "Пероральный ингибитор MEK1/2, применяемый при нейрофиброматозе 1 типа.",
         "use":  "Каталог-источник указывает selumetinib для взрослых и педиатрических пациентов с нейрофиброматозом 1 типа.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Stiripentol",
@@ -100,7 +107,8 @@
                       ],
         "intro":  "Пероральное противосудорожное лекарство, применяемое как вспомогательная терапия при синдроме Драве.",
         "use":  "Производитель-источник описывает stiripentol при судорожных эпизодах, связанных с синдромом Драве, у пациентов с шести месяцев, которые также принимают clobazam.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Fidaxomicin",
@@ -112,7 +120,8 @@
                       ],
         "intro":  "Узкоспектральный пероральный макролидный антибиотик, активный в отношении Clostridioides difficile.",
         "use":  "Каталог-источник указывает fidaxomicin при диарее, вызванной инфекцией Clostridioides difficile.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Vigabatrin",
@@ -124,7 +133,8 @@
                       ],
         "intro":  "Пероральный ингибитор ГАМК-трансферазы, применяемый как вспомогательное лечение при рефрактерных судорогах.",
         "use":  "Общедоступная информация производителя описывает vigabatrin при рефрактерных сложных парциальных судорогах и инфантильных спазмах в указанных возрастных группах.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Entrectinib",
@@ -137,7 +147,8 @@
                       ],
         "intro":  "Пероральный ингибитор TRK и ROS1, применяемый при опухолях со специфическими генетическими изменениями.",
         "use":  "Каталог-источник указывает entrectinib при определённых раках лёгких и других солидных опухолях с соответствующими генетическими изменениями.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Upadacitinib",
@@ -149,7 +160,8 @@
                       ],
         "intro":  "Пероральный селективный ингибитор JAK1, применяемый при ряде воспалительных заболеваний.",
         "use":  "Производитель-источник указывает upadacitinib при активном полиартикулярном ювенильном идиопатическом артрите и псориатическом артрите в указанных возрастных группах.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Erdafitinib",
@@ -163,7 +175,8 @@
                       ],
         "intro":  "Пероральный пан-FGFR ингибитор тирозинкиназы, применяемый при уротелиальном раке.",
         "use":  "Каталог-источник описывает erdafitinib для взрослых пациентов с локально прогрессирующим или метастатическим уротелиальным раком.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Alpelisib",
@@ -175,7 +188,8 @@
                       ],
         "intro":  "Пероральный ингибитор PI3K-альфа, применяемый при раке молочной железы с изменением PIK3CA и связанном спектре гиперплазии.",
         "use":  "Общедоступная информация производителя указывает alpelisib при определённых прогрессирующих или метастатических раках молочной железы и при спектре гиперплазии, связанном с PIK3CA.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Anamorelin",
@@ -187,7 +201,8 @@
                       ],
         "intro":  "Пероральный агонист рецептора грелина, изучаемый при раковой кахексии.",
         "use":  "Каталог-источник указывает anamorelin для взрослых пациентов с раковой кахексией при ряде солидных опухолей.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Mitotane",
@@ -199,7 +214,8 @@
                       ],
         "intro":  "Пероральный адренолитический препарат, применяемый при раке коры надпочечников.",
         "use":  "Производитель-источник описывает mitotane при неоперабельном, функциональном или нефункциональном раке коры надпочечников.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Capmatinib",
@@ -211,7 +227,8 @@
                       ],
         "intro":  "Пероральный ингибитор MET, применяемый при немелкоклеточном раке лёгких с пропуском экзона 14 гена MET.",
         "use":  "Каталог-источник указывает capmatinib для пациентов, опухоли которых несут мутации с пропуском экзона 14 гена MET.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Venetoclax",
@@ -223,7 +240,8 @@
                       ],
         "intro":  "Пероральный ингибитор BCL-2, применяемый при определённых гематологических опухолях.",
         "use":  "Общедоступная информация производителя описывает venetoclax для взрослых пациентов с хроническим лимфоцитарным лейкозом или малой лимфоцитарной лимфомой.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Pemigatinib",
@@ -235,7 +253,8 @@
                       ],
         "intro":  "Пероральный ингибитор FGFR1-3, применяемый при холангиокарциноме с изменениями FGFR2.",
         "use":  "Каталог-источник указывает pemigatinib при ранее леченном неоперабельном локально прогрессирующем или метастатическом заболевании с изменениями FGFR2.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Selpercatinib",
@@ -247,7 +266,8 @@
                       ],
         "intro":  "Пероральный высокоселективный ингибитор RET, применяемый при опухолях с изменениями RET.",
         "use":  "Производитель-источник указывает selpercatinib при RET-положительном прогрессирующем немелкоклеточном раке лёгких и раке щитовидной железы.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Belzutifan",
@@ -259,7 +279,8 @@
                       ],
         "intro":  "Пероральный ингибитор фактора, индуцируемого гипоксией, 2 альфа, применяемый при почечноклеточном раке и связанных синдромах.",
         "use":  "Общедоступные материалы производителя описывают belzutifan при определённых случаях почечноклеточного рака и опухолях, связанных с болезнью фон Гиппеля — Линдау.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Encorafenib",
@@ -271,7 +292,8 @@
                       ],
         "intro":  "Пероральный ингибитор BRAF, применяемый с ингибитором MEK при опухолях с мутацией BRAF.",
         "use":  "Каталог-источник указывает encorafenib в схемах при метастатическом колоректальном раке и меланоме с мутацией BRAF V600.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Revumenib",
@@ -285,7 +307,8 @@
                       ],
         "intro":  "Пероральный ингибитор менина, изучаемый при острых лейкемиях с перестройками KMT2A.",
         "use":  "Производитель-источник включает revumenib в недавно добавленный онкологический ассортимент; статус одобрения в разных юрисдикциях различается.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Vorasidenib",
@@ -297,7 +320,8 @@
                       ],
         "intro":  "Пероральный двойной ингибитор IDH1/2, применяемый при глиоме с мутацией IDH.",
         "use":  "Общедоступная информация производителя описывает vorasidenib при IDH-мутированной диффузной глиоме в случаях, указанных источником.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
     },
     {
         "name":  "Tazemetostat",
@@ -309,7 +333,8 @@
                       ],
         "intro":  "Пероральный ингибитор EZH2, применяемый при эпителиоидной саркоме и фолликулярной лимфоме.",
         "use":  "Каталог-источник указывает tazemetostat при заболеваниях с изменением EZH2 или рецидивирующих, как описано производителем.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Binimetinib",
@@ -321,7 +346,8 @@
                       ],
         "intro":  "Пероральный ингибитор MEK1/2, применяемый в комбинации при меланоме с мутацией BRAF.",
         "use":  "Производитель-источник описывает binimetinib как часть комбинированных схем при определённых опухолях с мутацией BRAF.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Momelotinib",
@@ -333,7 +359,8 @@
                       ],
         "intro":  "Пероральный ингибитор JAK1/2 и ACVR1, применяемый при миелофиброзе.",
         "use":  "Общедоступная информация производителя указывает momelotinib при миелофиброзе с анемией в случаях, описанных источником.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Elacestrant",
@@ -345,7 +372,8 @@
                       ],
         "intro":  "Пероральный селективный деградатор эстрогеновых рецепторов, применяемый при ER-положительном раке молочной железы.",
         "use":  "Каталог-источник указывает elacestrant при ER-положительном, HER2-отрицательном прогрессирующем раке молочной железы после предшествующей эндокринной терапии.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Sparsentan",
@@ -358,7 +386,8 @@
                       ],
         "intro":  "Пероральный двойной антагонист рецепторов эндотелина и ангиотензина, применяемый при протеинурической болезни почек.",
         "use":  "Производитель-источник описывает sparsentan при IgA-нефропатии и фокально-сегментарном гломерулосклерозе в указанных случаях.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Capivasertib",
@@ -371,7 +400,8 @@
                       ],
         "intro":  "Пероральный пан-AKT ингибитор, применяемый с эндокринной терапией при HR-положительном раке молочной железы.",
         "use":  "Общедоступная информация производителя указывает capivasertib при определённых HR-положительных, HER2-отрицательных раках молочной железы с изменениями PIK3CA, AKT1 или PTEN.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Pacritinib",
@@ -383,7 +413,8 @@
                       ],
         "intro":  "Пероральный ингибитор JAK2/FLT3, применяемый при миелофиброзе с тромбоцитопенией.",
         "use":  "Каталог-источник описывает pacritinib для взрослых пациентов с миелофиброзом и низким уровнем тромбоцитов.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Iptacopan",
@@ -395,7 +426,8 @@
                       ],
         "intro":  "Пероральный ингибитор фактора B альтернативного пути комплемента.",
         "use":  "Производитель-источник указывает iptacopan при опосредованных комплементом болезнях почек, таких как пароксизмальная ночная гемоглобинурия и IgA-нефропатия.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Talazoparib",
@@ -407,7 +439,8 @@
                       ],
         "intro":  "Пероральный ингибитор PARP, применяемый при раке молочной железы с изменением BRCA.",
         "use":  "Общедоступная информация производителя описывает talazoparib при HER2-отрицательном прогрессирующем раке молочной железы с герминативной мутацией BRCA.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Ibrutinib",
@@ -419,7 +452,8 @@
                       ],
         "intro":  "Пероральный ковалентный ингибитор тирозинкиназы Брутона, применяемый при B-клеточных опухолях.",
         "use":  "Каталог-источник указывает ibrutinib при хроническом лимфоцитарном лейкозе и других B-клеточных опухолях в случаях, описанных производителем.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Etrasimod",
@@ -431,7 +465,8 @@
                       ],
         "intro":  "Пероральный модулятор рецептора сфингозин-1-фосфата, применяемый при язвенном колите.",
         "use":  "Производитель-источник описывает etrasimod при умеренно и тяжёло активном язвенном колите у взрослых.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Inavolisib",
@@ -444,7 +479,8 @@
                       ],
         "intro":  "Пероральный ингибитор PI3K-альфа, применяемый при раке молочной железы с мутацией PIK3CA.",
         "use":  "Общедоступная информация производителя указывает inavolisib при определённых случаях рака молочной железы с мутацией PIK3CA и HR-положительным статусом.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Acoramidis",
@@ -456,7 +492,8 @@
                       ],
         "intro":  "Пероральный стабилизатор транстиретина, применяемый при транстиретиновой амилоидной кардиомиопатии.",
         "use":  "Каталог-источник описывает acoramidis для взрослых с транстиретиновой амилоидной кардиомиопатией.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Lenacapavir",
@@ -468,7 +505,8 @@
                       ],
         "intro":  "Длительнодействующий ингибитор капсида, применяемый при лечении ВИЧ-1.",
         "use":  "Производитель-источник указывает инъекцию lenacapavir в своём ассортименте антиретровирусных препаратов; подробности формы следует проверять по местной инструкции.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Vosoritide",
@@ -480,7 +518,8 @@
                       ],
         "intro":  "Аналог натрийуретического пептида типа C, применяемый при ахондроплазии.",
         "use":  "Общедоступная информация производителя описывает vosoritide для детей с ахондроплазией в случаях, указанных источником.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Cabozantinib",
@@ -492,7 +531,8 @@
                       ],
         "intro":  "Пероральный мультикиназный ингибитор, нацеленный на пути VEGFR, MET и AXL.",
         "use":  "Каталог-источник указывает cabozantinib при почечноклеточном и гепатоцеллюлярном раке в указанных случаях.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Vadadustat",
@@ -506,7 +546,8 @@
                       ],
         "intro":  "Пероральный ингибитор пролилгидроксилазы фактора, индуцируемого гипоксией, применяемый при анемии при хронической болезни почек.",
         "use":  "Производитель-источник описывает vadadustat при анемии, связанной с хронической болезнью почек, в случаях, указанных источником.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Lemborexant",
@@ -519,7 +560,8 @@
                       ],
         "intro":  "Пероральный антагонист рецепторов орексина, применяемый при бессоннице.",
         "use":  "Общедоступная информация производителя описывает lemborexant для взрослых пациентов с бессонницей в указанных дозах.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Elagolix",
@@ -532,7 +574,8 @@
                       ],
         "intro":  "Пероральный антагонист рецептора гонадотропин-рилизинг гормона, применяемый при боли, связанной с эндометриозом.",
         "use":  "Каталог-источник указывает elagolix при боли, связанной с эндометриозом, у женщин в пременопаузе.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Bempedoic acid",
@@ -544,7 +587,8 @@
                       ],
         "intro":  "Пероральный ингибитор АТФ-цитратлиазы, применяемый для снижения уровня ЛПНП-холестерина.",
         "use":  "Производитель-источник описывает bempedoic acid для взрослых с повышенным уровнем ЛПНП-холестерина в случаях, указанных источником.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Baloxavir marboxil",
@@ -557,7 +601,8 @@
                       ],
         "intro":  "Пероральный ингибитор эндонуклеазы, зависимой от кэпа, применяемый при гриппе.",
         "use":  "Общедоступная информация производителя указывает baloxavir marboxil при гриппе A и B в случаях, описанных источником.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Pomalidomide",
@@ -572,7 +617,8 @@
                       ],
         "intro":  "Пероральный иммуномодулирующий препарат, применяемый при множественной миеломе.",
         "use":  "Каталог-источник описывает pomalidomide при рецидивирующей или рефрактерной множественной миеломе в указанных схемах.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Ruxolitinib",
@@ -587,7 +633,8 @@
                       ],
         "intro":  "Пероральный ингибитор JAK1/JAK2, применяемый при миелопролиферативных новообразованиях.",
         "use":  "Общедоступная информация производителя описывает ruxolitinib при миелофиброзе и истинной полицитемии в случаях, указанных источником.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Letermovir",
@@ -600,7 +647,8 @@
                       ],
         "intro":  "Пероральный ингибитор терминазы цитомегаловируса, применяемый для профилактики у реципиентов трансплантата.",
         "use":  "Каталог-источник указывает letermovir для профилактики цитомегаловирусной инфекции при трансплантации в случаях, описанных производителем.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Pretomanid",
@@ -612,7 +660,8 @@
                       ],
         "intro":  "Пероральный противомикобактериальный препарат, применяемый в схемах при лекарственно-устойчивом туберкулёзе.",
         "use":  "Производитель-источник описывает pretomanid как часть комбинированной терапии при экстенсивно лекарственно-устойчивом туберкулёзе или непереносимости лечения.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Seladelpar",
@@ -625,7 +674,8 @@
                       ],
         "intro":  "Пероральный селективный агонист PPAR-дельта, изучаемый при первичном билиарном холангите.",
         "use":  "Общедоступная информация производителя указывает seladelpar при первичном билиарном холангите в случаях, описанных источником.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Vandetanib",
@@ -638,7 +688,8 @@
                       ],
         "intro":  "Пероральный ингибитор тирозинкиназы, нацеленный на RET, VEGFR и EGFR.",
         "use":  "Каталог-источник описывает vandetanib при медуллярном раке щитовидной железы в указанных случаях.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Tenofovir disoproxil",
@@ -650,7 +701,8 @@
                       ],
         "intro":  "Пероральный нуклеотидный ингибитор обратной транскриптазы, применяемый в схемах при ВИЧ и гепатите B.",
         "use":  "Производитель-источник указывает tenofovir disoproxil в своём ассортименте противовирусных препаратов; одобренные комбинации указаны в местных инструкциях.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Sorafenib",
@@ -662,7 +714,8 @@
                       ],
         "intro":  "Пероральный мультикиназный ингибитор, применяемый при гепатоцеллюлярном и почечноклеточном раке.",
         "use":  "Общедоступная информация производителя описывает sorafenib при прогрессирующем гепатоцеллюлярном и почечноклеточном раке.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Regorafenib",
@@ -676,7 +729,8 @@
                       ],
         "intro":  "Пероральный мультикиназный ингибитор, применяемый при метастатическом колоректальном раке и гастроинтестинальных стромальных опухолях.",
         "use":  "Производитель-источник описывает regorafenib при ранее леченном метастатическом колоректальном раке и гастроинтестинальных стромальных опухолях.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Ribociclib",
@@ -690,7 +744,8 @@
                       ],
         "intro":  "Пероральный ингибитор CDK4/6, применяемый с эндокринной терапией при HR-положительном раке молочной железы.",
         "use":  "Общедоступная информация производителя указывает ribociclib при HR-положительном, HER2-отрицательном прогрессирующем или метастатическом раке молочной железы.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Vibegron",
@@ -702,7 +757,8 @@
                       ],
         "intro":  "Пероральный агонист бета-3 адренергических рецепторов, применяемый при гиперактивном мочевом пузыре.",
         "use":  "Каталог-источник описывает vibegron при симптомах гиперактивного мочевого пузыря у взрослых.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Apalutamide",
@@ -714,7 +770,8 @@
                       ],
         "intro":  "Пероральный нестероидный ингибитор андрогеновых рецепторов, применяемый при раке предстательной железы.",
         "use":  "Производитель-источник указывает apalutamide при неместатическом кастрационно-резистентном и метастатическом кастрационно-чувствительном раке предстательной железы.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Dasatinib",
@@ -729,7 +786,8 @@
                       ],
         "intro":  "Пероральный ингибитор тирозинкиназы Src/Abl, применяемый при лейкемиях с хромосомой Филадельфии.",
         "use":  "Общедоступная информация производителя описывает dasatinib при хроническом миелоидном лейкозе и остром лимфобластном лейкозе в указанных случаях.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Everolimus",
@@ -743,7 +801,8 @@
                       ],
         "intro":  "Пероральный ингибитор mTOR, применяемый при ряде опухолей и в трансплантологии.",
         "use":  "Каталог-источник указывает everolimus при определённых нейроэндокринных опухолях, почечноклеточном раке и раке молочной железы.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Avapritinib",
@@ -759,7 +818,8 @@
                       ],
         "intro":  "Пероральный селективный ингибитор KIT и PDGFRA, применяемый при гастроинтестинальных стромальных опухолях.",
         "use":  "Производитель-источник описывает avapritinib при гастроинтестинальных стромальных опухолях с мутацией в экзоне 18 PDGFRA и прогрессирующем системном мастоцитозе.",
-        "reviewed":  "2026-12-11"
+        "reviewed":  "2026-12-11",
+        "sourceUrl":  ""
     },
     {
         "name":  "Ziftomenib",
@@ -771,7 +831,8 @@
                       ],
         "intro":  "An oral small-molecule menin inhibitor described in US Food and Drug Administration (FDA) information for NPM1-mutated acute myeloid leukaemia.",
         "use":  "The FDA approval describes ziftomenib for adults with relapsed or refractory acute myeloid leukaemia with a susceptible nucleophosmin 1 (NPM1) mutation who have no satisfactory alternative treatment options. Approval and clinical appropriateness differ by country.",
-        "reviewed":  "2026-12-30"
+        "reviewed":  "2026-12-30",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-ziftomenib-relapsed-or-refractory-acute-myeloid-leukemia-npm1-mutation"
     },
     {
         "name":  "Ripretinib",
@@ -783,7 +844,8 @@
                       ],
         "intro":  "An oral kinase inhibitor targeting KIT and PDGFRA signalling described in US Food and Drug Administration (FDA) information for advanced gastrointestinal stromal tumour.",
         "use":  "The FDA approval describes ripretinib for adults with advanced gastrointestinal stromal tumour after prior treatment with three or more kinase inhibitors, including imatinib. Approval and clinical appropriateness differ by country.",
-        "reviewed":  "2026-12-30"
+        "reviewed":  "2026-12-30",
+        "sourceUrl":  "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-ripretinib-advanced-gastrointestinal-stromal-tumor"
     },
     {
         "name":  "Asciminib",
@@ -797,7 +859,8 @@
                       ],
         "intro":  "An oral BCR-ABL1 kinase inhibitor that binds the myristoyl pocket, described in US Food and Drug Administration (FDA) information for Philadelphia chromosome-positive chronic myeloid leukaemia.",
         "use":  "The FDA approval package describes asciminib for adults with Philadelphia chromosome-positive chronic myeloid leukaemia in chronic phase previously treated with two or more tyrosine kinase inhibitors and for chronic phase disease with the T315I mutation; later FDA action added newly diagnosed chronic phase disease. Approval and clinical appropriateness differ by country.",
-        "reviewed":  "2026-12-30"
+        "reviewed":  "2026-12-30",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215358Orig1s000,Orig2s000Approv.pdf"
     },
     {
         "name":  "Larotrectinib",
@@ -810,7 +873,8 @@
                       ],
         "intro":  "An oral tropomyosin receptor kinase (TRK) inhibitor described in US Food and Drug Administration (FDA) information for NTRK gene fusion solid tumours.",
         "use":  "The FDA approval describes larotrectinib for adult and paediatric patients with solid tumours harbouring an NTRK gene fusion without a known acquired resistance mutation, where disease is metastatic or surgical resection is likely to result in severe morbidity and no satisfactory alternative treatment exists. Approval and clinical appropriateness differ by country.",
-        "reviewed":  "2026-12-30"
+        "reviewed":  "2026-12-30",
+        "sourceUrl":  "https://www.fda.gov/drugs/fda-approves-larotrectinib-solid-tumors-ntrk-gene-fusions"
     },
     {
         "name":  "Quizartinib",
@@ -823,7 +887,8 @@
                       ],
         "intro":  "An oral FLT3 kinase inhibitor described in US Food and Drug Administration (FDA) information for FLT3-ITD-positive acute myeloid leukaemia.",
         "use":  "The FDA approval describes quizartinib with standard induction and consolidation chemotherapy and as maintenance monotherapy for adults with newly diagnosed FLT3 internal tandem duplication (ITD)-positive acute myeloid leukaemia. The label includes a boxed warning for QT prolongation, torsades de pointes and cardiac arrest and a restricted REMS programme. Approval and clinical appropriateness differ by country.",
-        "reviewed":  "2026-12-30"
+        "reviewed":  "2026-12-30",
+        "sourceUrl":  "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-quizartinib-newly-diagnosed-acute-myeloid-leukemia"
     },
     {
         "name":  "Selinexor",
@@ -838,7 +903,8 @@
                       ],
         "intro":  "An oral selective inhibitor of nuclear export (XPO1) described in US Food and Drug Administration (FDA) information for multiple myeloma.",
         "use":  "The FDA approval package describes selinexor with dexamethasone for adults with relapsed or refractory multiple myeloma after at least four prior therapies; later FDA labelling added use with bortezomib and dexamethasone after at least one prior therapy. Approval and clinical appropriateness differ by country.",
-        "reviewed":  "2026-12-30"
+        "reviewed":  "2026-12-30",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/212306Orig1s000Approv.pdf"
     },
     {
         "name":  "Ivosidenib",
@@ -850,7 +916,8 @@
                       ],
         "intro":  "An oral isocitrate dehydrogenase-1 (IDH1) inhibitor described in US Food and Drug Administration (FDA) information for IDH1-mutated acute myeloid leukaemia and cholangiocarcinoma.",
         "use":  "The FDA approval package describes ivosidenib for adults with relapsed or refractory acute myeloid leukaemia with a susceptible IDH1 mutation; subsequent FDA labelling added newly diagnosed AML, myelodysplastic syndromes and previously treated locally advanced or metastatic cholangiocarcinoma with a susceptible IDH1 mutation. Approval and clinical appropriateness differ by country.",
-        "reviewed":  "2026-12-30"
+        "reviewed":  "2026-12-30",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/211192Orig1s000Approv.pdf"
     },
     {
         "name":  "Zongertinib",
@@ -862,7 +929,8 @@
                       ],
         "intro":  "An oral HER2 (ERBB2) tyrosine kinase domain inhibitor described in US Food and Drug Administration (FDA) information for HER2-mutant non-small cell lung cancer.",
         "use":  "The FDA accelerated approval describes zongertinib for adults with unresectable or metastatic non-squamous non-small cell lung cancer whose tumours have HER2 (ERBB2) tyrosine kinase domain activating mutations. Approval and clinical appropriateness differ by country.",
-        "reviewed":  "2026-12-30"
+        "reviewed":  "2026-12-30",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-non-squamous-nsclc-her2-tkd-activating-mutations"
     },
     {
         "name":  "Repotrectinib",
@@ -875,7 +943,8 @@
                       ],
         "intro":  "An oral ROS1 and NTRK kinase inhibitor described in US Food and Drug Administration (FDA) information for ROS1-positive non-small cell lung cancer and NTRK fusion solid tumours.",
         "use":  "The FDA approval letter describes repotrectinib for adults with locally advanced or metastatic ROS1-positive non-small cell lung cancer; a subsequent accelerated approval added adult and paediatric patients aged 12 years and older with NTRK gene fusion solid tumours. Approval and clinical appropriateness differ by country.",
-        "reviewed":  "2026-12-30"
+        "reviewed":  "2026-12-30",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/218213Orig1s000ltr.pdf"
     },
     {
         "name":  "Tivozanib",
@@ -888,7 +957,8 @@
                       ],
         "intro":  "An oral vascular endothelial growth factor receptor (VEGFR) tyrosine kinase inhibitor described in US Food and Drug Administration (FDA) information for renal cell carcinoma.",
         "use":  "The FDA approval describes tivozanib for adults with relapsed or refractory advanced renal cell carcinoma following two or more prior systemic therapies. Approval and clinical appropriateness differ by country.",
-        "reviewed":  "2026-12-30"
+        "reviewed":  "2026-12-30",
+        "sourceUrl":  "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process\u0026ApplNo=212904"
     },
     {
         "name":  "Gilteritinib",
@@ -900,7 +970,8 @@
                       ],
         "intro":  "An oral FLT3 kinase inhibitor described in US Food and Drug Administration (FDA) information for FLT3-mutated acute myeloid leukaemia.",
         "use":  "The FDA approval package describes gilteritinib for adults with relapsed or refractory acute myeloid leukaemia with a FLT3 mutation as detected by an FDA-approved test. The label includes a boxed warning for differentiation syndrome. Approval and clinical appropriateness differ by country.",
-        "reviewed":  "2026-12-30"
+        "reviewed":  "2026-12-30",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/211349Orig1s000Approv.pdf"
     },
     {
         "name":  "Tucatinib",
@@ -913,6 +984,7 @@
                       ],
         "intro":  "An oral HER2-selective tyrosine kinase inhibitor described in US Food and Drug Administration (FDA) information for HER2-positive breast cancer and colorectal cancer.",
         "use":  "The FDA approval package describes tucatinib with trastuzumab and capecitabine for adults with advanced unresectable or metastatic HER2-positive breast cancer, including brain metastases, after one or more prior anti-HER2 regimens; later labelling added further HER2-positive settings. Approval and clinical appropriateness differ by country.",
-        "reviewed":  "2026-12-30"
+        "reviewed":  "2026-12-30",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213411Orig1s000Approv.pdf"
     }
 ]
