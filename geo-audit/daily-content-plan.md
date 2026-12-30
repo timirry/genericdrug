@@ -66,26 +66,25 @@
 
 ## Day 9–20 主题日历（每天 1 个英文集群，收录后再翻译）
 
-| 天 | 建议 slug | 目标长尾词方向 | 数据依据（`data/drugs.json`） |
-|---|---|---|---|
-| 4 | `hiv-1-capsid-inhibitors` | HIV-1 capsid inhibitor / long-acting antiretroviral | lenacapavir |
-| 5 | `proteinuric-kidney-disease-inn` | proteinuric kidney disease INN / dual endothelin angiotensin antagonist | sparsentan, iptacopan, vadadustat |
-| 6 | `jak1-inhibitors-inflammatory-conditions` | selective JAK1 inhibitor / inflammatory conditions | upadacitinib |
-| 7 | `s1p-receptor-modulators-ulcerative-colitis` | sphingosine-1-phosphate receptor modulator / ulcerative colitis | etrasimod |
-| 8 | `gnrh-receptor-antagonists-endometriosis` | GnRH receptor antagonist / endometriosis-associated pain | elagolix |
-| 9 | `beta3-agonists-overactive-bladder` | beta-3 adrenergic agonist / overactive bladder | vibegron |
-| 10 | `ghrelin-agonists-cancer-cachexia` | ghrelin receptor agonist / cancer cachexia | anamorelin |
-| 11 | `c-type-natriuretic-peptide-achondroplasia` | C-type natriuretic peptide analogue / achondroplasia | vosoritide |
-| 12 | `transthyretin-stabilisers-amyloid-cardiomyopathy` | transthyretin stabiliser / amyloid cardiomyopathy | acoramidis |
-| 13 | `atp-citrate-lyase-inhibitors-ldl` | ATP citrate lyase inhibitor / LDL cholesterol | bempedoic acid |
-| 14 | `pppar-delta-agonists-primary-biliary-cholangitis` | PPAR-delta agonist / primary biliary cholangitis | seladelpar |
-| 15 | `orexin-antagonists-insomnia` | orexin receptor antagonist / insomnia | lemborexant |
-| 16 | `fda-2026-oncology-approvals-index` | FDA 2026 novel drug approvals oncology | 监管新闻聚合 |
-| 17 | `ema-chmp-2026-opinions-index` | EMA CHMP 2026 meeting highlights | 监管新闻聚合 |
-| 18 | `nmpa-2026-innovative-drug-approvals` | NMPA 2026 innovative drug approvals | 监管新闻聚合 |
-| 19 | `who-prequalified-api-2026` | WHO prequalified API 2026 / API prequalification | 监管新闻聚合 |
-| 20 | `inn-vs-brand-name-source-verification` | INN vs brand name / how to verify a medicine profile source | 编辑政策与 `/sources/` |
+> **2026-12-30 更新**：Day 9–14 已随 12 个新增 INN 品种一次性落地（6 个英文集群，覆盖 12 个新 INN + 3 个已有 INN），均与 FDA Tier A 直链绑定并同步生成监管新闻与双向内链。下方 Day 15–20 为待核验排期。
 
+| 天 | 已落地 slug | 目标长尾词方向 | 对应 INN |
+|---|---|---|---|
+| 9 | `menin-flt3-idh1-inhibitors-aml` | menin / FLT3 / IDH1 inhibitor NPM1 FLT3-ITD AML | ziftomenib, gilteritinib, quizartinib, ivosidenib |
+| 10 | `bcr-abl-myristoyl-pocket-inhibitors-cml` | BCR-ABL myristoyl pocket inhibitor CML T315I | asciminib |
+| 11 | `ros1-ntrk-inhibitors-solid-tumours` | ROS1 positive NSCLC / NTRK fusion tissue agnostic TKI | repotrectinib, larotrectinib |
+| 12 | `her2-directed-kinase-inhibitors` | HER2 TKD mutant NSCLC / HER2-positive breast cancer brain metastases | zongertinib, tucatinib |
+| 13 | `kit-pdgfra-inhibitors-gist` | KIT PDGFRA inhibitor advanced GIST fourth line | ripretinib, avapritinib |
+| 14 | `xpo1-nuclear-export-inhibitors-myeloma` | XPO1 selective inhibitor of nuclear export multiple myeloma | selinexor |
+
+| 天 | 建议 slug | 目标长尾词方向 | 数据依据 / 前置条件 |
+|---|---|---|---|
+| 15 | `gnrh-receptor-antagonists-endometriosis` | GnRH receptor antagonist / endometriosis-associated pain | elagolix；需先核实 FDA NDA 210450 直链 |
+| 16 | `ghrelin-agonists-cancer-cachexia` | ghrelin receptor agonist / cancer cachexia | anamorelin；需先核实 PMDA 审批文件直链并扩展 Tier A 域名白名单 |
+| 17 | `c-type-natriuretic-peptide-achondroplasia` | C-type natriuretic peptide analogue / achondroplasia | vosoritide；需先核实 FDA NDA 214938/S-002 直链 |
+| 18 | `transthyretin-stabilisers-amyloid-cardiomyopathy` | transthyretin stabiliser / amyloid cardiomyopathy | acoramidis；需先核实 FDA NDA 216540 直链 |
+| 19 | `fda-oncology-approvals-index` | FDA oncology approvals index / targeted therapy decisions | 监管新闻聚合；仅列已核验条目 |
+| 20 | `inn-vs-brand-name-source-verification` | INN vs brand name / how to verify a medicine profile source | 编辑政策与 `/sources/` |
 > 每个日历项在动手前须先核实对应的 Tier A 监管 URL；无对应监管文件时，只使用 `data/drugs.json` 已有字段与 `/sources/` 留档口径，不编造批准信息。
 
 ## Day 21–30：数据驱动加深（不盲目加新页）

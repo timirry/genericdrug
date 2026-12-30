@@ -155,7 +155,7 @@ function findCuratedFaq(faqs, question, lang) {
   return best;
 }
 
-function buildCorpus(drugs, seo, conditions) {
+function buildCorpus(drugs, seo, conditions, faqs) {
   const corpus = [];
   for (const d of drugs) {
     corpus.push({
@@ -188,6 +188,30 @@ function buildCorpus(drugs, seo, conditions) {
       sourceName: c.sourceName || '',
       sourceUrl: c.sourceUrl || ''
     });
+  }
+  if (Array.isArray(faqs)) {
+    const byUrl = {};
+    for (const f of faqs) {
+      const key = f.url && String(f.url).startsWith('/faq/') ? String(f.url) : '';
+      if (!key) continue;
+      if (!byUrl[key]) byUrl[key] = { title: '', parts: [], sourceName: '', sourceUrl: '' };
+      byUrl[key].title = f.group === 'drug' ? key.split('/')[2].replace(/-/g, ' ') : (f.q || byUrl[key].title);
+      byUrl[key].parts.push((f.q || '') + ' ' + (f.a || ''));
+      if (!byUrl[key].sourceUrl && f.sourceUrl) {
+        byUrl[key].sourceName = f.sourceName || '';
+        byUrl[key].sourceUrl = String(f.sourceUrl);
+      }
+    }
+    for (const url of Object.keys(byUrl)) {
+      const entry = byUrl[url];
+      corpus.push({
+        title: 'FAQ: ' + entry.title,
+        text: entry.parts.join(' '),
+        url: url,
+        sourceName: entry.sourceName,
+        sourceUrl: entry.sourceUrl
+      });
+    }
   }
   return corpus;
 }
@@ -283,7 +307,12 @@ export async function onRequestPost(context) {
 
     // 2) Grounded LLM answer from expanded, scored profiles.
     const seo = seoObj && typeof seoObj === 'object' ? seoObj : {};
-    const corpus = buildCorpus(Array.isArray(drugs) ? drugs : [], seo, Array.isArray(conditions) ? conditions : []);
+    const corpus = buildCorpus(
+      Array.isArray(drugs) ? drugs : [],
+      seo,
+      Array.isArray(conditions) ? conditions : [],
+      Array.isArray(faqs) ? faqs : []
+    );
     const selected = selectProfiles(corpus, question);
 
     if (!env.AI) {

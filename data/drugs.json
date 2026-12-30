@@ -19,7 +19,7 @@
     "category": "Metabolism",
     "form": "Tablets",
     "strengths": ["0.8 mg", "2.5 mg", "5.5 mg", "9 mg", "14.5 mg", "17.2 mg"],
-    "intro": "An orally administered small-molecule glucagon-like peptide-1 receptor agonist described in public manufacturer materials for weight management.",
+    "intro": "An orally administered small-molecule glucagon-like peptide-1 receptor agonist described in public regulatory sources for weight management.",
     "use": "The source catalogue describes orforglipron for use alongside reduced-calorie diet and increased physical activity in adults with obesity or overweight.",
     "source": "https://www.laoslucius.com/",
     "tier": "A",
@@ -838,5 +838,89 @@
     "sourceType": "manufacturer catalogue",
     "sourceUrl": "",
     "reviewed": "2026-12-11"
+  },
+{
+    "name": "Ziftomenib", "slug": "ziftomenib", "category": "Oncology", "form": "Capsules", "strengths": ["200 mg"],
+    "intro": "An oral small-molecule menin inhibitor described in US Food and Drug Administration (FDA) information for NPM1-mutated acute myeloid leukaemia.",
+    "use": "The FDA approval describes ziftomenib for adults with relapsed or refractory acute myeloid leukaemia with a susceptible nucleophosmin 1 (NPM1) mutation who have no satisfactory alternative treatment options. Approval and clinical appropriateness differ by country.",
+    "source": "https://www.fda.gov/", "tier": "A", "sourceType": "regulatory document",
+    "sourceUrl": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-ziftomenib-relapsed-or-refractory-acute-myeloid-leukemia-npm1-mutation", "reviewed": "2026-12-30"
+  },
+  {
+    "name": "Ripretinib", "slug": "ripretinib", "category": "Oncology", "form": "Tablets", "strengths": ["50 mg"],
+    "intro": "An oral kinase inhibitor targeting KIT and PDGFRA signalling described in US Food and Drug Administration (FDA) information for advanced gastrointestinal stromal tumour.",
+    "use": "The FDA approval describes ripretinib for adults with advanced gastrointestinal stromal tumour after prior treatment with three or more kinase inhibitors, including imatinib. Approval and clinical appropriateness differ by country.",
+    "source": "https://www.fda.gov/", "tier": "A", "sourceType": "regulatory document",
+    "sourceUrl": "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-ripretinib-advanced-gastrointestinal-stromal-tumor", "reviewed": "2026-12-30"
+  },
+  {
+    "name": "Asciminib", "slug": "asciminib", "category": "Oncology", "form": "Tablets", "strengths": ["20 mg", "40 mg", "100 mg"],
+    "intro": "An oral BCR-ABL1 kinase inhibitor that binds the myristoyl pocket, described in US Food and Drug Administration (FDA) information for Philadelphia chromosome-positive chronic myeloid leukaemia.",
+    "use": "The FDA approval package describes asciminib for adults with Philadelphia chromosome-positive chronic myeloid leukaemia in chronic phase previously treated with two or more tyrosine kinase inhibitors and for chronic phase disease with the T315I mutation; later FDA action added newly diagnosed chronic phase disease. Approval and clinical appropriateness differ by country.",
+    "source": "https://www.fda.gov/", "tier": "A", "sourceType": "regulatory document",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215358Orig1s000,Orig2s000Approv.pdf", "reviewed": "2026-12-30"
+  },
+  {
+    "name": "Larotrectinib", "slug": "larotrectinib", "category": "Oncology", "form": "Capsules", "strengths": ["25 mg", "100 mg"],
+    "intro": "An oral tropomyosin receptor kinase (TRK) inhibitor described in US Food and Drug Administration (FDA) information for NTRK gene fusion solid tumours.",
+    "use": "The FDA approval describes larotrectinib for adult and paediatric patients with solid tumours harbouring an NTRK gene fusion without a known acquired resistance mutation, where disease is metastatic or surgical resection is likely to result in severe morbidity and no satisfactory alternative treatment exists. Approval and clinical appropriateness differ by country.",
+    "source": "https://www.fda.gov/", "tier": "A", "sourceType": "regulatory document",
+    "sourceUrl": "https://www.fda.gov/drugs/fda-approves-larotrectinib-solid-tumors-ntrk-gene-fusions", "reviewed": "2026-12-30"
+  },
+  {
+    "name": "Quizartinib", "slug": "quizartinib", "category": "Oncology", "form": "Tablets", "strengths": ["17.7 mg", "26.5 mg"],
+    "intro": "An oral FLT3 kinase inhibitor described in US Food and Drug Administration (FDA) information for FLT3-ITD-positive acute myeloid leukaemia.",
+    "use": "The FDA approval describes quizartinib with standard induction and consolidation chemotherapy and as maintenance monotherapy for adults with newly diagnosed FLT3 internal tandem duplication (ITD)-positive acute myeloid leukaemia. The label includes a boxed warning for QT prolongation, torsades de pointes and cardiac arrest and a restricted REMS programme. Approval and clinical appropriateness differ by country.",
+    "source": "https://www.fda.gov/", "tier": "A", "sourceType": "regulatory document",
+    "sourceUrl": "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-quizartinib-newly-diagnosed-acute-myeloid-leukemia", "reviewed": "2026-12-30"
+  },
+  {
+    "name": "Selinexor", "slug": "selinexor", "category": "Oncology", "form": "Tablets", "strengths": ["20 mg", "40 mg", "50 mg", "60 mg"],
+    "intro": "An oral selective inhibitor of nuclear export (XPO1) described in US Food and Drug Administration (FDA) information for multiple myeloma.",
+    "use": "The FDA approval package describes selinexor with dexamethasone for adults with relapsed or refractory multiple myeloma after at least four prior therapies; later FDA labelling added use with bortezomib and dexamethasone after at least one prior therapy. Approval and clinical appropriateness differ by country.",
+    "source": "https://www.fda.gov/", "tier": "A", "sourceType": "regulatory document",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/212306Orig1s000Approv.pdf", "reviewed": "2026-12-30"
+  },
+  {
+    "name": "Ivosidenib", "slug": "ivosidenib", "category": "Oncology", "form": "Tablets", "strengths": ["250 mg"],
+    "intro": "An oral isocitrate dehydrogenase-1 (IDH1) inhibitor described in US Food and Drug Administration (FDA) information for IDH1-mutated acute myeloid leukaemia and cholangiocarcinoma.",
+    "use": "The FDA approval package describes ivosidenib for adults with relapsed or refractory acute myeloid leukaemia with a susceptible IDH1 mutation; subsequent FDA labelling added newly diagnosed AML, myelodysplastic syndromes and previously treated locally advanced or metastatic cholangiocarcinoma with a susceptible IDH1 mutation. Approval and clinical appropriateness differ by country.",
+    "source": "https://www.fda.gov/", "tier": "A", "sourceType": "regulatory document",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/211192Orig1s000Approv.pdf", "reviewed": "2026-12-30"
+  },
+  {
+    "name": "Zongertinib", "slug": "zongertinib", "category": "Oncology", "form": "Tablets", "strengths": ["60 mg"],
+    "intro": "An oral HER2 (ERBB2) tyrosine kinase domain inhibitor described in US Food and Drug Administration (FDA) information for HER2-mutant non-small cell lung cancer.",
+    "use": "The FDA accelerated approval describes zongertinib for adults with unresectable or metastatic non-squamous non-small cell lung cancer whose tumours have HER2 (ERBB2) tyrosine kinase domain activating mutations. Approval and clinical appropriateness differ by country.",
+    "source": "https://www.fda.gov/", "tier": "A", "sourceType": "regulatory document",
+    "sourceUrl": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-non-squamous-nsclc-her2-tkd-activating-mutations", "reviewed": "2026-12-30"
+  },
+  {
+    "name": "Repotrectinib", "slug": "repotrectinib", "category": "Oncology", "form": "Capsules", "strengths": ["40 mg", "160 mg"],
+    "intro": "An oral ROS1 and NTRK kinase inhibitor described in US Food and Drug Administration (FDA) information for ROS1-positive non-small cell lung cancer and NTRK fusion solid tumours.",
+    "use": "The FDA approval letter describes repotrectinib for adults with locally advanced or metastatic ROS1-positive non-small cell lung cancer; a subsequent accelerated approval added adult and paediatric patients aged 12 years and older with NTRK gene fusion solid tumours. Approval and clinical appropriateness differ by country.",
+    "source": "https://www.fda.gov/", "tier": "A", "sourceType": "regulatory document",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/218213Orig1s000ltr.pdf", "reviewed": "2026-12-30"
+  },
+  {
+    "name": "Tivozanib", "slug": "tivozanib", "category": "Oncology", "form": "Capsules", "strengths": ["0.89 mg", "1.34 mg"],
+    "intro": "An oral vascular endothelial growth factor receptor (VEGFR) tyrosine kinase inhibitor described in US Food and Drug Administration (FDA) information for renal cell carcinoma.",
+    "use": "The FDA approval describes tivozanib for adults with relapsed or refractory advanced renal cell carcinoma following two or more prior systemic therapies. Approval and clinical appropriateness differ by country.",
+    "source": "https://www.fda.gov/", "tier": "A", "sourceType": "regulatory document",
+    "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212904", "reviewed": "2026-12-30"
+  },
+  {
+    "name": "Gilteritinib", "slug": "gilteritinib", "category": "Oncology", "form": "Tablets", "strengths": ["40 mg"],
+    "intro": "An oral FLT3 kinase inhibitor described in US Food and Drug Administration (FDA) information for FLT3-mutated acute myeloid leukaemia.",
+    "use": "The FDA approval package describes gilteritinib for adults with relapsed or refractory acute myeloid leukaemia with a FLT3 mutation as detected by an FDA-approved test. The label includes a boxed warning for differentiation syndrome. Approval and clinical appropriateness differ by country.",
+    "source": "https://www.fda.gov/", "tier": "A", "sourceType": "regulatory document",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/211349Orig1s000Approv.pdf", "reviewed": "2026-12-30"
+  },
+  {
+    "name": "Tucatinib", "slug": "tucatinib", "category": "Oncology", "form": "Tablets", "strengths": ["50 mg", "150 mg"],
+    "intro": "An oral HER2-selective tyrosine kinase inhibitor described in US Food and Drug Administration (FDA) information for HER2-positive breast cancer and colorectal cancer.",
+    "use": "The FDA approval package describes tucatinib with trastuzumab and capecitabine for adults with advanced unresectable or metastatic HER2-positive breast cancer, including brain metastases, after one or more prior anti-HER2 regimens; later labelling added further HER2-positive settings. Approval and clinical appropriateness differ by country.",
+    "source": "https://www.fda.gov/", "tier": "A", "sourceType": "regulatory document",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213411Orig1s000Approv.pdf", "reviewed": "2026-12-30"
   }
 ]

@@ -1254,5 +1254,114 @@
                        "beta-3 agonist mechanism of action bladder",
                        "FDA approved overactive bladder beta-3 agonist overview"
                    ]
-    }
+    },
+{
+    "slug": "menin-flt3-idh1-inhibitors-aml", "area": "Oncology", "pageKind": "topic-cluster", "locales": ["en"], "entityType": "MedicalEntity",
+    "title": "Menin, FLT3 and IDH1 inhibitors in acute myeloid leukaemia - public-source overview",
+    "description": "A public-source overview of menin, FLT3 and IDH1 inhibitors described in FDA information for genetically defined acute myeloid leukaemia.",
+    "h1": "Menin, FLT3 and IDH1 inhibitors in acute myeloid leukaemia: public-source overview",
+    "intro": "This page indexes public-source information on precision inhibitors described for genetically defined acute myeloid leukaemia, with recorded INN profiles, FDA decision context and source links.",
+    "answer": "Menin, FLT3 and IDH1 inhibitors target distinct molecular drivers in acute myeloid leukaemia. According to US Food and Drug Administration (FDA) decisions, ziftomenib was approved in November 2025 for susceptible NPM1-mutated AML, gilteritinib in November 2018 for FLT3-mutated relapsed or refractory AML, quizartinib in July 2023 for newly diagnosed FLT3-ITD-positive AML and ivosidenib in July 2018 for susceptible IDH1-mutated relapsed or refractory AML. Approval and clinical appropriateness differ by country.",
+    "sections": [
+      {"h":"How are menin inhibitors described in public FDA sources?","p":"The FDA approval for ziftomenib describes a menin inhibitor that disrupts the menin-KMT2A interaction in susceptible NPM1-mutated acute myeloid leukaemia, with a boxed-warning-level caution for differentiation syndrome in the prescribing information."},
+      {"h":"How are FLT3 inhibitors described in public FDA sources?","p":"FDA documents describe gilteritinib for relapsed or refractory FLT3-mutated AML and quizartinib for newly diagnosed FLT3-ITD-positive AML with chemotherapy and maintenance. Both labels include serious cardiac or differentiation-syndrome warnings requiring monitoring."},
+      {"h":"How are IDH1 inhibitors described in public FDA sources?","p":"FDA documents describe ivosidenib as an IDH1 inhibitor for susceptible IDH1-mutated AML and, in later labelling, cholangiocarcinoma. The label includes a boxed warning for differentiation syndrome."}
+    ],
+    "drugs": ["ziftomenib", "gilteritinib", "quizartinib", "ivosidenib", "revumenib"],
+    "news": ["ziftomenib-npm1-aml-fda-2025", "gilteritinib-flt3-aml-fda-2018", "quizartinib-flt3-itd-aml-fda-2023", "ivosidenib-idh1-aml-fda-2018"],
+    "sourceName": "US Food and Drug Administration",
+    "sourceUrl": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-ziftomenib-relapsed-or-refractory-acute-myeloid-leukemia-npm1-mutation",
+    "reviewed": "2026-12-30",
+    "topics": ["menin inhibitor NPM1 AML", "FLT3 inhibitor AML FDA approval", "IDH1 inhibitor AML", "ziftomenib gilteritinib quizartinib ivosidenib", "targeted therapy acute myeloid leukaemia mutation"]
+  },
+  {
+    "slug": "bcr-abl-myristoyl-pocket-inhibitors-cml", "area": "Oncology", "pageKind": "topic-cluster", "locales": ["en"], "entityType": "MedicalEntity",
+    "title": "BCR-ABL1 myristoyl-pocket inhibitors in chronic myeloid leukaemia - public-source overview",
+    "description": "A public-source overview of the myristoyl-pocket BCR-ABL1 inhibitor class described in FDA documents for Philadelphia chromosome-positive CML.",
+    "h1": "BCR-ABL1 myristoyl-pocket inhibitors in chronic myeloid leukaemia: public-source overview",
+    "intro": "This page indexes public-source information on myristoyl-pocket BCR-ABL1 inhibition in chronic myeloid leukaemia, including the recorded INN profile and FDA approval context.",
+    "answer": "Asciminib is an oral BCR-ABL1 kinase inhibitor that binds the myristoyl pocket of ABL1 rather than the ATP-binding site. According to US Food and Drug Administration (FDA) approval documents, it was approved on 29 October 2021 for adults with Philadelphia chromosome-positive chronic myeloid leukaemia in chronic phase previously treated with two or more tyrosine kinase inhibitors and for chronic phase disease with the T315I mutation, with later FDA action adding newly diagnosed chronic phase disease. Approval and clinical appropriateness differ by country.",
+    "sections": [
+      {"h":"What distinguishes myristoyl-pocket inhibition in public FDA reviews?","p":"FDA approval summaries describe asciminib as targeting the myristoyl pocket of ABL1, a distinct allosteric site from the ATP-binding pocket used by earlier BCR-ABL1 tyrosine kinase inhibitors, with activity described against mutant forms including T315I."},
+      {"h":"Which CML settings are described in FDA approval documents?","p":"FDA documents describe use in chronic phase Philadelphia chromosome-positive CML after two or more prior tyrosine kinase inhibitors, in chronic phase disease with the T315I mutation, and in newly diagnosed chronic phase disease following later FDA action."}
+    ],
+    "drugs": ["asciminib"],
+    "news": ["asciminib-newly-diagnosed-cml-fda-2024"],
+    "sourceName": "US Food and Drug Administration",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215358Orig1s000,Orig2s000Approv.pdf",
+    "reviewed": "2026-12-30",
+    "topics": ["BCR-ABL myristoyl pocket inhibitor", "asciminib T315I CML", "allosteric ABL1 inhibitor chronic myeloid leukaemia", "asciminib FDA approval package", "Philadelphia chromosome positive CML targeted therapy"]
+  },
+  {
+    "slug": "ros1-ntrk-inhibitors-solid-tumours", "area": "Oncology", "pageKind": "topic-cluster", "locales": ["en"], "entityType": "MedicalEntity",
+    "title": "ROS1 and NTRK inhibitors in solid tumours - public-source overview",
+    "description": "A public-source overview of ROS1 and NTRK kinase inhibitors described in FDA decisions for ROS1-positive NSCLC and NTRK fusion solid tumours.",
+    "h1": "ROS1 and NTRK inhibitors in solid tumours: public-source overview",
+    "intro": "This page indexes public-source information on ROS1 and NTRK fusion-targeted kinase inhibitors, with recorded INN profiles, FDA decision context and source links.",
+    "answer": "ROS1 and NTRK inhibitors target fusion-driven kinase signalling in selected solid tumours. According to US Food and Drug Administration (FDA) decisions, larotrectinib received accelerated approval in November 2018 for NTRK gene fusion solid tumours, and repotrectinib was approved in November 2023 for ROS1-positive non-small cell lung cancer and later accelerated for NTRK fusion solid tumours. Approval and clinical appropriateness differ by country.",
+    "sections": [
+      {"h":"How is tissue-agnostic NTRK inhibition described by the FDA?","p":"The FDA describes larotrectinib as a TRK inhibitor for adult and paediatric patients with solid tumours harbouring an NTRK gene fusion without a known acquired resistance mutation, with eligibility determined by the fusion rather than tumour origin."},
+      {"h":"How are next-generation ROS1 and NTRK inhibitors described in FDA letters?","p":"FDA approval documents describe repotrectinib as a kinase inhibitor designed to bind the ATP pocket of ROS1 and NTRK targets, approved for locally advanced or metastatic ROS1-positive NSCLC and later accelerated for NTRK gene fusion solid tumours in patients aged 12 years and older."}
+    ],
+    "drugs": ["repotrectinib", "larotrectinib", "entrectinib"],
+    "news": ["repotrectinib-ros1-nsclc-fda-2023", "larotrectinib-ntrk-solid-tumors-fda-2018"],
+    "sourceName": "US Food and Drug Administration",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/218213Orig1s000ltr.pdf",
+    "reviewed": "2026-12-30",
+    "topics": ["ROS1 positive NSCLC targeted therapy", "NTRK gene fusion solid tumours", "tissue agnostic TRK inhibitor", "repotrectinib larotrectinib overview", "next generation ROS1 TKI"]
+  },
+  {
+    "slug": "her2-directed-kinase-inhibitors", "area": "Oncology", "pageKind": "topic-cluster", "locales": ["en"], "entityType": "MedicalEntity",
+    "title": "HER2-directed kinase inhibitors in solid tumours - public-source overview",
+    "description": "A public-source overview of HER2-directed small-molecule kinase inhibitors described in FDA decisions for HER2-mutant NSCLC and HER2-positive breast cancer.",
+    "h1": "HER2-directed kinase inhibitors in solid tumours: public-source overview",
+    "intro": "This page indexes public-source information on HER2-directed small-molecule kinase inhibitors, with recorded INN profiles, FDA decision context and source links.",
+    "answer": "HER2-directed kinase inhibitors act on human epidermal growth factor receptor 2 (HER2) in defined solid-tumour settings. According to US Food and Drug Administration (FDA) decisions, tucatinib was approved in April 2020 with trastuzumab and capecitabine for pretreated HER2-positive metastatic breast cancer, and zongertinib received accelerated approval in August 2025 for HER2 tyrosine kinase domain-mutant non-squamous NSCLC. Approval and clinical appropriateness differ by country.",
+    "sections": [
+      {"h":"How is HER2-positive breast cancer targeted in FDA documents?","p":"The FDA approval package for tucatinib describes a reversible, highly selective HER2 inhibitor used with trastuzumab and capecitabine for adults with advanced unresectable or metastatic HER2-positive breast cancer, including brain metastases, after prior anti-HER2 therapy."},
+      {"h":"How is HER2 tyrosine kinase domain-mutant NSCLC described in FDA documents?","p":"FDA accelerated approval information describes zongertinib as a HER2 kinase inhibitor for adults with unresectable or metastatic non-squamous NSCLC whose tumours have HER2 (ERBB2) tyrosine kinase domain activating mutations detected by an FDA-approved test."}
+    ],
+    "drugs": ["zongertinib", "tucatinib"],
+    "news": ["zongertinib-her2-nsclc-fda-2025", "tucatinib-her2-breast-cancer-fda-2020"],
+    "sourceName": "US Food and Drug Administration",
+    "sourceUrl": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-non-squamous-nsclc-her2-tkd-activating-mutations",
+    "reviewed": "2026-12-30",
+    "topics": ["HER2 TKD mutant NSCLC", "HER2 positive breast cancer brain metastases", "HER2 selective kinase inhibitor", "zongertinib tucatinib overview", "FDA HER2 targeted therapy decisions"]
+  },
+  {
+    "slug": "kit-pdgfra-inhibitors-gist", "area": "Oncology", "pageKind": "topic-cluster", "locales": ["en"], "entityType": "MedicalEntity",
+    "title": "KIT and PDGFRA inhibitors in gastrointestinal stromal tumour - public-source overview",
+    "description": "A public-source overview of KIT and PDGFRA kinase inhibitors described in FDA decisions for gastrointestinal stromal tumour.",
+    "h1": "KIT and PDGFRA inhibitors in gastrointestinal stromal tumour: public-source overview",
+    "intro": "This page indexes public-source information on KIT and PDGFRA inhibitors in gastrointestinal stromal tumour, with recorded INN profiles, FDA decision context and source links.",
+    "answer": "KIT and PDGFRA inhibitors target kinase signalling driving gastrointestinal stromal tumour (GIST). According to US Food and Drug Administration (FDA) decisions, avapritinib was approved in January 2020 for PDGFRA exon 18-mutant GIST and ripretinib was approved in May 2020 for advanced GIST after three or more prior kinase inhibitors including imatinib. Approval and clinical appropriateness differ by country.",
+    "sections": [
+      {"h":"How is PDGFRA exon 18-mutant GIST described in public sources?","p":"The site INN profile for avapritinib records its description as a selective KIT and PDGFRA inhibitor for PDGFRA exon 18-mutant gastrointestinal stromal tumours and advanced systemic mastocytosis."},
+      {"h":"How is later-line KIT and PDGFRA inhibition described in FDA information?","p":"FDA review and approval material describes ripretinib as binding both the switch pocket and activation loop of KIT and PDGFRA kinases, approved for adults with advanced GIST after prior treatment with three or more kinase inhibitors including imatinib."}
+    ],
+    "drugs": ["ripretinib", "avapritinib"],
+    "news": ["ripretinib-gist-fda-2020"],
+    "sourceName": "US Food and Drug Administration",
+    "sourceUrl": "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-ripretinib-advanced-gastrointestinal-stromal-tumor",
+    "reviewed": "2026-12-30",
+    "topics": ["KIT PDGFRA inhibitor GIST", "advanced GIST fourth line therapy", "ripretinib avapritinib GIST", "PDGFRA exon 18 mutation", "FDA GIST targeted therapy"]
+  },
+  {
+    "slug": "xpo1-nuclear-export-inhibitors-myeloma", "area": "Oncology", "pageKind": "topic-cluster", "locales": ["en"], "entityType": "MedicalEntity",
+    "title": "XPO1 nuclear export inhibitors in multiple myeloma - public-source overview",
+    "description": "A public-source overview of exportin 1 (XPO1) inhibition described in FDA documents for multiple myeloma.",
+    "h1": "XPO1 nuclear export inhibitors in multiple myeloma: public-source overview",
+    "intro": "This page indexes public-source information on selective inhibitors of nuclear export in multiple myeloma, including the recorded INN profile and FDA approval context.",
+    "answer": "Selective inhibitors of nuclear export block exportin 1 (XPO1), promoting nuclear accumulation of tumour suppressor proteins. According to US Food and Drug Administration (FDA) approval documents, selinexor received accelerated approval on 3 July 2019 with dexamethasone for adults with relapsed or refractory multiple myeloma after at least four prior therapies, with later labelling adding use with bortezomib and dexamethasone after at least one prior therapy. Approval and clinical appropriateness differ by country.",
+    "sections": [
+      {"h":"How is XPO1 inhibition described in FDA review material?","p":"FDA approval documents describe selinexor as reversibly inhibiting nuclear export of tumour suppressor proteins, growth regulators and oncogenic mRNAs by blocking exportin 1 (XPO1), leading to cell cycle arrest and apoptosis in preclinical myeloma models."},
+      {"h":"Which multiple myeloma settings and warnings are described by the FDA?","p":"FDA labelling describes selinexor with dexamethasone in heavily pretreated relapsed or refractory multiple myeloma and with bortezomib and dexamethasone after at least one prior therapy, with warnings for thrombocytopenia, neutropenia, gastrointestinal toxicity, hyponatremia, infection and cataract."}
+    ],
+    "drugs": ["selinexor"],
+    "news": ["selinexor-multiple-myeloma-fda-2019"],
+    "sourceName": "US Food and Drug Administration",
+    "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/212306Orig1s000Approv.pdf",
+    "reviewed": "2026-12-30",
+    "topics": ["XPO1 inhibitor multiple myeloma", "selective inhibitor of nuclear export", "selinexor FDA approval 2019", "exportin 1 inhibition cancer", "relapsed refractory multiple myeloma targeted therapy"]
+  }
 ]

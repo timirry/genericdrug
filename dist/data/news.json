@@ -1,86 +1,5 @@
 [
     {
-        "title":  "CHMP дал отрицательное заключение по Pimjetmi",
-        "slug":  "pimjetmi-pimicotinib-chmp-negative-2026",
-        "date":  "2026-12-11",
-        "category":  "Regulatory",
-        "summary":  "EMA CHMP дал отрицательное заключение по pimicotinib при гигантоклеточной опухоли сухожильной оболочки у пациентов в возрасте 12 лет и старше.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
-    },
-    {
-        "title":  "CHMP рекомендовал биосимиляр Bevqolva (bevacizumab)",
-        "slug":  "bevqolva-bevacizumab-chmp-2026",
-        "date":  "2026-12-11",
-        "category":  "Biosimilar",
-        "summary":  "EMA CHMP рекомендовал биосимиляр bevacizumab для взрослых с прогрессирующим или метастатическим раком.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
-    },
-    {
-        "title":  "CHMP рекомендовал Yorlivi при первичном склерозирующем холангите",
-        "slug":  "yorlivi-norucholic-chmp-2026",
-        "date":  "2026-12-11",
-        "category":  "Rare liver disease",
-        "summary":  "EMA CHMP рекомендовал условное одобрение norucholic acid для взрослых с крупнопротоковым первичным склерозирующим холангитом и недостаточной эффективностью существующего лечения.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/new-medicine-rare-progressive-bile-duct-disease-recommended-authorisation"
-    },
-    {
-        "title":  "CHMP рекомендовал контрастное средство Ambelvist для МРТ",
-        "slug":  "ambelvist-gadoquatrane-chmp-2026",
-        "date":  "2026-12-11",
-        "category":  "Diagnostics",
-        "summary":  "EMA CHMP рекомендовал gadoquatrane для контрастированной МРТ у взрослых и детей любого возраста.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
-    },
-    {
-        "title":  "Заявитель отозвал изменение показаний Verquvo при сердечной недостаточности",
-        "slug":  "verquvo-withdrawal-chmp-2026",
-        "date":  "2026-12-11",
-        "category":  "Regulatory",
-        "summary":  "Заявка на изменение показаний vericiguat при хронической сердечной недостаточности была отозвана.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
-    },
-    {
-        "title":  "CHMP рекомендовал Gazyvaro при мембранозной нефропатии",
-        "slug":  "gazyvaro-membranous-nephropathy-chmp-2026",
-        "date":  "2026-12-11",
-        "category":  "Nephrology",
-        "summary":  "EMA CHMP рекомендовал расширить показания obinutuzumab для взрослых со средним и высоким риском прогрессирования первичной мембранозной нефропатии.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
-    },
-    {
-        "title":  "CHMP рекомендовал условное одобрение Beqalzi",
-        "slug":  "beqalzi-chmp-mcl-2026",
-        "date":  "2026-12-11",
-        "category":  "Haematological oncology",
-        "summary":  "EMA CHMP рекомендовал условное одобрение sonrotoclax при рецидивирующей или рефрактерной мантоклеточной лимфоме после терапии анти-CD20 и ингибиторами BTK.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
-    },
-    {
-        "title":  "CHMP рекомендовал Secorzio — вторую заявку enlicitide",
-        "slug":  "secorzio-chmp-2026",
-        "date":  "2026-12-11",
-        "category":  "Cardiology",
-        "summary":  "EMA CHMP дал положительное заключение по второй заявке на то же активное вещество enlicitide.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
-    },
-    {
-        "title":  "CHMP рекомендовал Lipfendra при гиперхолестеринемии",
-        "slug":  "lipfendra-chmp-2026",
-        "date":  "2026-12-11",
-        "category":  "Cardiology",
-        "summary":  "EMA CHMP рекомендовал пероральный enlicitide для взрослых с первичной гиперхолестеринемией или смешанной дислипидемией.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
-    },
-    {
         "title":  "CHMP рекомендовал Talemqi при НМРЛ с ROS1-положительным статусом",
         "slug":  "talemqi-taletrectinib-chmp-2026",
         "date":  "2026-12-11",
@@ -95,6 +14,60 @@
         "date":  "2026-12-11",
         "category":  "Cardiology",
         "summary":  "EMA CHMP рекомендовал etripamil для восстановления синусового ритма при пароксизмальной суправентрикулярной тахикардии у взрослых.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP рекомендовал Yorlivi при первичном склерозирующем холангите",
+        "slug":  "yorlivi-norucholic-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Rare liver disease",
+        "summary":  "EMA CHMP рекомендовал условное одобрение norucholic acid для взрослых с крупнопротоковым первичным склерозирующим холангитом и недостаточной эффективностью существующего лечения.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/new-medicine-rare-progressive-bile-duct-disease-recommended-authorisation"
+    },
+    {
+        "title":  "CHMP дал отрицательное заключение по Pimjetmi",
+        "slug":  "pimjetmi-pimicotinib-chmp-negative-2026",
+        "date":  "2026-12-11",
+        "category":  "Regulatory",
+        "summary":  "EMA CHMP дал отрицательное заключение по pimicotinib при гигантоклеточной опухоли сухожильной оболочки у пациентов в возрасте 12 лет и старше.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP рекомендовал Secorzio — вторую заявку enlicitide",
+        "slug":  "secorzio-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Cardiology",
+        "summary":  "EMA CHMP дал положительное заключение по второй заявке на то же активное вещество enlicitide.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP рекомендовал условное одобрение Beqalzi",
+        "slug":  "beqalzi-chmp-mcl-2026",
+        "date":  "2026-12-11",
+        "category":  "Haematological oncology",
+        "summary":  "EMA CHMP рекомендовал условное одобрение sonrotoclax при рецидивирующей или рефрактерной мантоклеточной лимфоме после терапии анти-CD20 и ингибиторами BTK.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP рекомендовал Lipfendra при гиперхолестеринемии",
+        "slug":  "lipfendra-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Cardiology",
+        "summary":  "EMA CHMP рекомендовал пероральный enlicitide для взрослых с первичной гиперхолестеринемией или смешанной дислипидемией.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP рекомендовал контрастное средство Ambelvist для МРТ",
+        "slug":  "ambelvist-gadoquatrane-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Diagnostics",
+        "summary":  "EMA CHMP рекомендовал gadoquatrane для контрастированной МРТ у взрослых и детей любого возраста.",
         "sourceName":  "EMA CHMP",
         "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
     },
@@ -117,6 +90,33 @@
         "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
     },
     {
+        "title":  "Заявитель отозвал изменение показаний Verquvo при сердечной недостаточности",
+        "slug":  "verquvo-withdrawal-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Regulatory",
+        "summary":  "Заявка на изменение показаний vericiguat при хронической сердечной недостаточности была отозвана.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP рекомендовал биосимиляр Bevqolva (bevacizumab)",
+        "slug":  "bevqolva-bevacizumab-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Biosimilar",
+        "summary":  "EMA CHMP рекомендовал биосимиляр bevacizumab для взрослых с прогрессирующим или метастатическим раком.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
+        "title":  "CHMP рекомендовал Gazyvaro при мембранозной нефропатии",
+        "slug":  "gazyvaro-membranous-nephropathy-chmp-2026",
+        "date":  "2026-12-11",
+        "category":  "Nephrology",
+        "summary":  "EMA CHMP рекомендовал расширить показания obinutuzumab для взрослых со средним и высоким риском прогрессирования первичной мембранозной нефропатии.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026"
+    },
+    {
         "title":  "FDA предоставила ускоренное одобрение Velexbru при первичной лимфоме ЦНС",
         "slug":  "velexbru-tirabrutinib-fda-2026",
         "date":  "2026-12-03",
@@ -124,24 +124,6 @@
         "summary":  "FDA США предоставила ускоренное одобрение tirabrutinib при первичной лимфоме центральной нервной системы после как минимум одной предыдущей линии терапии, включая высокие дозы метотрексата.",
         "sourceName":  "FDA",
         "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma"
-    },
-    {
-        "title":  "NMPA одобрила bepirovirsen sodium при хроническом гепатите B",
-        "slug":  "nmpa-bepirovirsen-2026",
-        "date":  "2026-11-26",
-        "category":  "Antiviral",
-        "summary":  "NMPA Китая одобрила инъекцию bepirovirsen sodium в рамках приоритетного рассмотрения для функционального излечения хронического гепатита B у определённых категорий взрослых.",
-        "sourceName":  "NMPA",
-        "sourceUrl":  "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20261126172235108.html"
-    },
-    {
-        "title":  "NMPA одобрила дейтерированные таблетки baloxavir marboxil",
-        "slug":  "nmpa-deuterated-baloxavir-2026",
-        "date":  "2026-11-26",
-        "category":  "Antiviral",
-        "summary":  "NMPA Китая одобрила дейтерированные таблетки baloxavir marboxil при неосложнённом гриппе A и B у ранее здоровых пациентов в возрасте 12 лет и старше.",
-        "sourceName":  "NMPA",
-        "sourceUrl":  "https://ypjgj.qinghai.gov.cn/Article/FormDetailsYJJ?Article_ID=680F65A2-073B-4F79-9ACE-D26E89177A98"
     },
     {
         "title":  "NMPA одобрила инъекцию contezolid при инфекции кожи",
@@ -160,6 +142,24 @@
         "summary":  "NMPA Китая одобрила таблетки linerixibat в рамках приоритетного рассмотрения при холестатическом зуде у взрослых с первичным билиарным холангитом.",
         "sourceName":  "NMPA",
         "sourceUrl":  "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20261126172322112.html"
+    },
+    {
+        "title":  "NMPA одобрила bepirovirsen sodium при хроническом гепатите B",
+        "slug":  "nmpa-bepirovirsen-2026",
+        "date":  "2026-11-26",
+        "category":  "Antiviral",
+        "summary":  "NMPA Китая одобрила инъекцию bepirovirsen sodium в рамках приоритетного рассмотрения для функционального излечения хронического гепатита B у определённых категорий взрослых.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20261126172235108.html"
+    },
+    {
+        "title":  "NMPA одобрила дейтерированные таблетки baloxavir marboxil",
+        "slug":  "nmpa-deuterated-baloxavir-2026",
+        "date":  "2026-11-26",
+        "category":  "Antiviral",
+        "summary":  "NMPA Китая одобрила дейтерированные таблетки baloxavir marboxil при неосложнённом гриппе A и B у ранее здоровых пациентов в возрасте 12 лет и старше.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://ypjgj.qinghai.gov.cn/Article/FormDetailsYJJ?Article_ID=680F65A2-073B-4F79-9ACE-D26E89177A98"
     },
     {
         "title":  "FDA одобрила Ekitna с sunitinib при GIST",
@@ -234,56 +234,11 @@
         "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
     },
     {
-        "title":  "CHMP рекомендовал дженерик Evumed (fondaparinux)",
-        "slug":  "fondaparinux-evumed-chmp-2026",
-        "date":  "2026-11-13",
-        "category":  "Anticoagulation",
-        "summary":  "EMA CHMP рекомендовал дженерик fondaparinux sodium для профилактики ВТЭ и лечения ТГВ и ТЭЛА.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
-    },
-    {
-        "title":  "CHMP рекомендовал биосимиляр Donrafylix (insulin aspart)",
-        "slug":  "donrafylix-insulin-aspart-chmp-2026",
-        "date":  "2026-11-13",
-        "category":  "Biosimilar",
-        "summary":  "EMA CHMP дал положительное заключение по второму биосимиляру insulin aspart при диабете с возраста одного года.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
-    },
-    {
-        "title":  "CHMP рекомендовал Gazyvaro при системной красной волчанке",
-        "slug":  "gazyvaro-sle-chmp-2026",
-        "date":  "2026-11-13",
-        "category":  "Immunology",
-        "summary":  "EMA CHMP рекомендовал расширить показания obinutuzumab для взрослых с умеренной и тяжёлой активной системной красной волчанкой.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/ema-recommends-extending-gazyvaros-use-systemic-lupus-erythematosus"
-    },
-    {
-        "title":  "CHMP рекомендовал дженерик ruxolitinib Krka",
-        "slug":  "ruxolitinib-krka-chmp-2026",
-        "date":  "2026-11-13",
-        "category":  "Haematology",
-        "summary":  "EMA CHMP рекомендовал дженерик ruxolitinib при миелофиброзе, истинной полицитемии и ГВП.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
-    },
-    {
-        "title":  "CHMP рекомендовал Baxfendy при неконтролируемой артериальной гипертензии",
-        "slug":  "baxfendy-chmp-hypertension-2026",
-        "date":  "2026-11-13",
-        "category":  "Cardiology",
-        "summary":  "EMA CHMP рекомендовал одобрить baxdrostat для взрослых с неконтролируемой артериальной гипертензией.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
-    },
-    {
-        "title":  "CHMP рекомендовал Aumseqa при немелкоклеточном раке лёгких",
-        "slug":  "aumseqa-aumolertinib-chmp-2026",
+        "title":  "CHMP рекомендовал Zybrivo при неплоскоклеточном НМРЛ",
+        "slug":  "zybrivo-sintilimab-chmp-2026",
         "date":  "2026-11-13",
         "category":  "Oncology",
-        "summary":  "EMA CHMP рекомендовал одобрить aumolertinib для взрослых с немелкоклеточным раком лёгких.",
+        "summary":  "EMA CHMP рекомендовал sintilimab в сочетании с pemetrexed и препаратами платины для терапии первой линии неплоскоклеточного НМРЛ без изменений EGFR или ALK.",
         "sourceName":  "EMA CHMP",
         "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
     },
@@ -297,29 +252,20 @@
         "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
     },
     {
-        "title":  "CHMP рекомендовал Zybrivo при неплоскоклеточном НМРЛ",
-        "slug":  "zybrivo-sintilimab-chmp-2026",
+        "title":  "CHMP рекомендовал биосимиляр Donrafylix (insulin aspart)",
+        "slug":  "donrafylix-insulin-aspart-chmp-2026",
         "date":  "2026-11-13",
-        "category":  "Oncology",
-        "summary":  "EMA CHMP рекомендовал sintilimab в сочетании с pemetrexed и препаратами платины для терапии первой линии неплоскоклеточного НМРЛ без изменений EGFR или ALK.",
+        "category":  "Biosimilar",
+        "summary":  "EMA CHMP дал положительное заключение по второму биосимиляру insulin aspart при диабете с возраста одного года.",
         "sourceName":  "EMA CHMP",
         "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
     },
     {
-        "title":  "CHMP рекомендовал Isturisa для детей с синдромом Кушинга",
-        "slug":  "isturisa-cushing-chmp-2026",
+        "title":  "CHMP рекомендовал Baxfendy при неконтролируемой артериальной гипертензии",
+        "slug":  "baxfendy-chmp-hypertension-2026",
         "date":  "2026-11-13",
-        "category":  "Rare endocrine",
-        "summary":  "EMA CHMP рекомендовал расширить показания osilodrostat для детей и подростков в возрасте от шести лет с эндогенным синдромом Кушинга.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
-    },
-    {
-        "title":  "Заявитель отозвал заявку Qezzaqar",
-        "slug":  "qezzaqar-withdrawal-chmp-2026",
-        "date":  "2026-11-13",
-        "category":  "Regulatory",
-        "summary":  "Заявитель отозвал первоначальную заявку на регистрацию catequentinib при лейомиосаркоме и синовиальной саркоме.",
+        "category":  "Cardiology",
+        "summary":  "EMA CHMP рекомендовал одобрить baxdrostat для взрослых с неконтролируемой артериальной гипертензией.",
         "sourceName":  "EMA CHMP",
         "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
     },
@@ -333,20 +279,20 @@
         "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
     },
     {
-        "title":  "NMPA одобрила комбинацию imipenem, cilastatin и relebactam",
-        "slug":  "nmpa-imipenem-cilastatin-fonobactam-2026",
+        "title":  "CHMP сохранил отказ KemSu при острой боли у детей",
+        "slug":  "kemsu-chmp-refusal-2026",
         "date":  "2026-11-13",
-        "category":  "Anti-infective",
-        "summary":  "NMPA Китая одобрила imipenem cilastatin sodium и fonobactam для инъекций — комбинацию бета-лактама и ингибитора бета-лактамаз класса 1.",
-        "sourceName":  "NMPA",
-        "sourceUrl":  "https://da.jiangsu.gov.cn/art/2026/11/13/art_84604_11859830.html"
+        "category":  "Regulatory",
+        "summary":  "После повторного рассмотрения CHMP сохранил отказ в отношении sufentanil и ketamine при острой боли у детей в возрасте от одного года до 18 лет.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
     },
     {
-        "title":  "CHMP выпустил DHPC по Mounjaro и пероральным контрацептивам",
-        "slug":  "mounjaro-dhpc-chmp-2026",
+        "title":  "CHMP рекомендовал Aumseqa при немелкоклеточном раке лёгких",
+        "slug":  "aumseqa-aumolertinib-chmp-2026",
         "date":  "2026-11-13",
-        "category":  "Safety communication",
-        "summary":  "CHMP рекомендовал прямое сообщение для медицинских работников о tirzepatide и возможном влиянии на надёжность пероральных контрацептивов.",
+        "category":  "Oncology",
+        "summary":  "EMA CHMP рекомендовал одобрить aumolertinib для взрослых с немелкоклеточным раком лёгких.",
         "sourceName":  "EMA CHMP",
         "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
     },
@@ -360,11 +306,65 @@
         "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
     },
     {
+        "title":  "CHMP рекомендовал дженерик ruxolitinib Krka",
+        "slug":  "ruxolitinib-krka-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Haematology",
+        "summary":  "EMA CHMP рекомендовал дженерик ruxolitinib при миелофиброзе, истинной полицитемии и ГВП.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "Заявитель отозвал заявку Qezzaqar",
+        "slug":  "qezzaqar-withdrawal-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Regulatory",
+        "summary":  "Заявитель отозвал первоначальную заявку на регистрацию catequentinib при лейомиосаркоме и синовиальной саркоме.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP выпустил DHPC по Mounjaro и пероральным контрацептивам",
+        "slug":  "mounjaro-dhpc-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Safety communication",
+        "summary":  "CHMP рекомендовал прямое сообщение для медицинских работников о tirzepatide и возможном влиянии на надёжность пероральных контрацептивов.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP рекомендовал Gazyvaro при системной красной волчанке",
+        "slug":  "gazyvaro-sle-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Immunology",
+        "summary":  "EMA CHMP рекомендовал расширить показания obinutuzumab для взрослых с умеренной и тяжёлой активной системной красной волчанкой.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/ema-recommends-extending-gazyvaros-use-systemic-lupus-erythematosus"
+    },
+    {
+        "title":  "CHMP рекомендовал дженерик Evumed (fondaparinux)",
+        "slug":  "fondaparinux-evumed-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Anticoagulation",
+        "summary":  "EMA CHMP рекомендовал дженерик fondaparinux sodium для профилактики ВТЭ и лечения ТГВ и ТЭЛА.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
         "title":  "CHMP рекомендовал Cosentyx для подростков с hidradenitis suppurativa",
         "slug":  "cosentyx-hs-chmp-2026",
         "date":  "2026-11-13",
         "category":  "Immunology",
         "summary":  "EMA CHMP дал положительное заключение о расширении показаний secukinumab для подростков в возрасте 12 лет и старше с умеренной и тяжёлой hidradenitis suppurativa.",
+        "sourceName":  "EMA CHMP",
+        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+    },
+    {
+        "title":  "CHMP рекомендовал Isturisa для детей с синдромом Кушинга",
+        "slug":  "isturisa-cushing-chmp-2026",
+        "date":  "2026-11-13",
+        "category":  "Rare endocrine",
+        "summary":  "EMA CHMP рекомендовал расширить показания osilodrostat для детей и подростков в возрасте от шести лет с эндогенным синдромом Кушинга.",
         "sourceName":  "EMA CHMP",
         "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
     },
@@ -378,13 +378,13 @@
         "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
     },
     {
-        "title":  "CHMP сохранил отказ KemSu при острой боли у детей",
-        "slug":  "kemsu-chmp-refusal-2026",
+        "title":  "NMPA одобрила комбинацию imipenem, cilastatin и relebactam",
+        "slug":  "nmpa-imipenem-cilastatin-fonobactam-2026",
         "date":  "2026-11-13",
-        "category":  "Regulatory",
-        "summary":  "После повторного рассмотрения CHMP сохранил отказ в отношении sufentanil и ketamine при острой боли у детей в возрасте от одного года до 18 лет.",
-        "sourceName":  "EMA CHMP",
-        "sourceUrl":  "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026"
+        "category":  "Anti-infective",
+        "summary":  "NMPA Китая одобрила imipenem cilastatin sodium и fonobactam для инъекций — комбинацию бета-лактама и ингибитора бета-лактамаз класса 1.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://da.jiangsu.gov.cn/art/2026/11/13/art_84604_11859830.html"
     },
     {
         "title":  "NMPA одобрила таблетки orforglipron кальция для контроля массы тела",
@@ -414,20 +414,20 @@
         "sourceUrl":  "https://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk"
     },
     {
-        "title":  "ВОЗ предварительно квалифицировала комбинированную упаковку Cipla (nirmatrelvir и ritonavir)",
-        "slug":  "who-nirmatrelvir-ritonavir-cipla-pq-2026",
-        "date":  "2026-11-02",
-        "category":  "Antiviral",
-        "summary":  "ВОЗ предварительно квалифицировала комбинированную упаковку nirmatrelvir 150 mg и ritonavir 100 mg для пациентов с нетяжёлым COVID-19 и высоким риском прогрессирования.",
-        "sourceName":  "WHO PQ",
-        "sourceUrl":  "https://extranet.who.int/prequal/news/ciplas-nirmatrelvir-ritonavir-and-getzs-moxifloxacin-tablet-products-prequalified"
-    },
-    {
         "title":  "ВОЗ предварительно квалифицировала таблетку Getz moxifloxacin",
         "slug":  "who-moxifloxacin-getz-pq-2026",
         "date":  "2026-11-02",
         "category":  "Tuberculosis",
         "summary":  "ВОЗ предварительно квалифицировала таблетку moxifloxacin hydrochloride 400 mg компании Getz Pharma для применения в комбинированных схемах при лекарственно-устойчивом туберкулёзе.",
+        "sourceName":  "WHO PQ",
+        "sourceUrl":  "https://extranet.who.int/prequal/news/ciplas-nirmatrelvir-ritonavir-and-getzs-moxifloxacin-tablet-products-prequalified"
+    },
+    {
+        "title":  "ВОЗ предварительно квалифицировала комбинированную упаковку Cipla (nirmatrelvir и ritonavir)",
+        "slug":  "who-nirmatrelvir-ritonavir-cipla-pq-2026",
+        "date":  "2026-11-02",
+        "category":  "Antiviral",
+        "summary":  "ВОЗ предварительно квалифицировала комбинированную упаковку nirmatrelvir 150 mg и ritonavir 100 mg для пациентов с нетяжёлым COVID-19 и высоким риском прогрессирования.",
         "sourceName":  "WHO PQ",
         "sourceUrl":  "https://extranet.who.int/prequal/news/ciplas-nirmatrelvir-ritonavir-and-getzs-moxifloxacin-tablet-products-prequalified"
     },
@@ -567,6 +567,15 @@
         "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
     },
     {
+        "title":  "NMPA одобрила капсулы andaitinib",
+        "slug":  "nmpa-andaitinib-2026",
+        "date":  "2026-04-15",
+        "category":  "Oncology",
+        "summary":  "NMPA Китая одобрила капсулы бензамида andaitinib — таргетный онкологический препарат класса 1 — в апреле 2026 года.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://www.nmpa.gov.cn/zwfw/sdxx/sdxxyp/yppjfb/20260506133426184.html"
+    },
+    {
         "title":  "NMPA одобрила таблетки bezoselutinib",
         "slug":  "nmpa-bezoselutinib-2026",
         "date":  "2026-04-15",
@@ -581,15 +590,6 @@
         "date":  "2026-04-15",
         "category":  "Biologic",
         "summary":  "NMPA Китая одобрила инъекцию vusolizumab — инновационный биологический препарат класса 1 — в апреле 2026 года.",
-        "sourceName":  "NMPA",
-        "sourceUrl":  "https://www.nmpa.gov.cn/zwfw/sdxx/sdxxyp/yppjfb/20260506133426184.html"
-    },
-    {
-        "title":  "NMPA одобрила капсулы andaitinib",
-        "slug":  "nmpa-andaitinib-2026",
-        "date":  "2026-04-15",
-        "category":  "Oncology",
-        "summary":  "NMPA Китая одобрила капсулы бензамида andaitinib — таргетный онкологический препарат класса 1 — в апреле 2026 года.",
         "sourceName":  "NMPA",
         "sourceUrl":  "https://www.nmpa.gov.cn/zwfw/sdxx/sdxxyp/yppjfb/20260506133426184.html"
     },
@@ -693,15 +693,6 @@
         "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
     },
     {
-        "title":  "NMPA одобрила инъекцию relafalp alfa",
-        "slug":  "nmpa-relafalp-alfa-2026",
-        "date":  "2026-01-15",
-        "category":  "Oncology",
-        "summary":  "NMPA Китая одобрила инъекцию relafalp alfa — инновационный препарат класса 1 — в январе 2026 года.",
-        "sourceName":  "NMPA",
-        "sourceUrl":  "https://www.nmpa.gov.cn/zwfw/sdxx/sdxxyp/yppjfb/20260108162640188.html"
-    },
-    {
         "title":  "NMPA одобрила инъекцию enoglutide",
         "slug":  "nmpa-enoglutide-2026",
         "date":  "2026-01-15",
@@ -709,6 +700,15 @@
         "summary":  "NMPA Китая одобрила инъекцию enoglutide — инновационный препарат класса 1 в области метаболизма — в январе 2026 года.",
         "sourceName":  "NMPA",
         "sourceUrl":  "https://www.nmpa.gov.cn/zwfw/sdxx/sdxxyp/yppjfb/20260130163219137.html"
+    },
+    {
+        "title":  "NMPA одобрила инъекцию relafalp alfa",
+        "slug":  "nmpa-relafalp-alfa-2026",
+        "date":  "2026-01-15",
+        "category":  "Oncology",
+        "summary":  "NMPA Китая одобрила инъекцию relafalp alfa — инновационный препарат класса 1 — в январе 2026 года.",
+        "sourceName":  "NMPA",
+        "sourceUrl":  "https://www.nmpa.gov.cn/zwfw/sdxx/sdxxyp/yppjfb/20260108162640188.html"
     },
     {
         "title":  "NMPA одобрила инъекцию plurasiran sodium",
@@ -745,6 +745,15 @@
         "summary":  "FDA США одобрила sibeprenlimab-szsi для снижения протеинурии у взрослых с первичной IgA-нефропатией.",
         "sourceName":  "FDA",
         "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves ziftomenib for NPM1-mutated acute myeloid leukemia",
+        "slug":  "ziftomenib-npm1-aml-fda-2025",
+        "date":  "2025-11-13",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved ziftomenib, a menin inhibitor, for adults with relapsed or refractory acute myeloid leukemia with a susceptible NPM1 mutation and no satisfactory alternative treatment options.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-ziftomenib-relapsed-or-refractory-acute-myeloid-leukemia-npm1-mutation"
     },
     {
         "title":  "FDA одобрила Lynkuet при вазомоторных симптомах менопаузы",
@@ -790,6 +799,15 @@
         "summary":  "FDA США одобрила brensocatib — первый ингибитор DPP1 — при бронхоэктазах без муковисцидоза.",
         "sourceName":  "FDA",
         "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA approves zongertinib for HER2 TKD-mutant non-squamous NSCLC",
+        "slug":  "zongertinib-her2-nsclc-fda-2025",
+        "date":  "2025-08-08",
+        "category":  "Oncology",
+        "summary":  "The US FDA granted accelerated approval to zongertinib, a HER2 kinase inhibitor, for adults with unresectable or metastatic non-squamous NSCLC with HER2 tyrosine kinase domain activating mutations after prior systemic therapy.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-non-squamous-nsclc-her2-tkd-activating-mutations"
     },
     {
         "title":  "FDA одобрила Modeyso при глиоме с мутацией H3 K27M",
@@ -898,5 +916,95 @@
         "summary":  "FDA США одобрила datopotamab deruxtecan-dlnk при неоперабельном или метастатическом раке молочной железы с HR-положительным, HER2-отрицательным статусом после эндокринной терапии и химиотерапии.",
         "sourceName":  "US Food and Drug Administration",
         "sourceUrl":  "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025"
+    },
+    {
+        "title":  "FDA grants accelerated approval to asciminib for newly diagnosed CML",
+        "slug":  "asciminib-newly-diagnosed-cml-fda-2024",
+        "date":  "2024-10-29",
+        "category":  "Oncology",
+        "summary":  "The US FDA granted accelerated approval to asciminib, a BCR-ABL1 myristoyl-pocket inhibitor, for adults with newly diagnosed Philadelphia chromosome-positive chronic myeloid leukemia in chronic phase.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-asciminib-newly-diagnosed-chronic-myeloid-leukemia"
+    },
+    {
+        "title":  "FDA approves repotrectinib for ROS1-positive non-small cell lung cancer",
+        "slug":  "repotrectinib-ros1-nsclc-fda-2023",
+        "date":  "2023-11-15",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved repotrectinib, a ROS1 and NTRK kinase inhibitor, for adults with locally advanced or metastatic ROS1-positive non-small cell lung cancer.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/218213Orig1s000ltr.pdf"
+    },
+    {
+        "title":  "FDA approves quizartinib for newly diagnosed FLT3-ITD AML",
+        "slug":  "quizartinib-flt3-itd-aml-fda-2023",
+        "date":  "2023-07-20",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved quizartinib with induction and consolidation chemotherapy and as maintenance monotherapy for adults with newly diagnosed FLT3-ITD-positive acute myeloid leukemia.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-quizartinib-newly-diagnosed-acute-myeloid-leukemia"
+    },
+    {
+        "title":  "FDA approves tivozanib for relapsed or refractory advanced renal cell carcinoma",
+        "slug":  "tivozanib-renal-cell-carcinoma-fda-2021",
+        "date":  "2021-03-10",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved tivozanib, a VEGFR tyrosine kinase inhibitor, for adults with relapsed or refractory advanced renal cell carcinoma after two or more prior systemic therapies.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process\u0026ApplNo=212904"
+    },
+    {
+        "title":  "FDA approves ripretinib for advanced gastrointestinal stromal tumor",
+        "slug":  "ripretinib-gist-fda-2020",
+        "date":  "2020-05-15",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved ripretinib, a KIT and PDGFRA kinase inhibitor, for adults with advanced gastrointestinal stromal tumor after three or more prior kinase inhibitors including imatinib.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-ripretinib-advanced-gastrointestinal-stromal-tumor"
+    },
+    {
+        "title":  "FDA approves tucatinib for HER2-positive metastatic breast cancer",
+        "slug":  "tucatinib-her2-breast-cancer-fda-2020",
+        "date":  "2020-04-17",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved tucatinib with trastuzumab and capecitabine for adults with advanced unresectable or metastatic HER2-positive breast cancer, including brain metastases, after prior anti-HER2 therapy.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213411Orig1s000Approv.pdf"
+    },
+    {
+        "title":  "FDA approves selinexor for relapsed or refractory multiple myeloma",
+        "slug":  "selinexor-multiple-myeloma-fda-2019",
+        "date":  "2019-07-03",
+        "category":  "Oncology",
+        "summary":  "The US FDA granted accelerated approval to selinexor, a nuclear export inhibitor, with dexamethasone for adults with relapsed or refractory multiple myeloma after at least four prior therapies.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/212306Orig1s000Approv.pdf"
+    },
+    {
+        "title":  "FDA approves gilteritinib for FLT3-mutated acute myeloid leukemia",
+        "slug":  "gilteritinib-flt3-aml-fda-2018",
+        "date":  "2018-11-28",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved gilteritinib, a FLT3 kinase inhibitor, for adults with relapsed or refractory acute myeloid leukemia with a FLT3 mutation detected by an FDA-approved test.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/211349Orig1s000Approv.pdf"
+    },
+    {
+        "title":  "FDA approves larotrectinib for solid tumors with NTRK gene fusions",
+        "slug":  "larotrectinib-ntrk-solid-tumors-fda-2018",
+        "date":  "2018-11-26",
+        "category":  "Oncology",
+        "summary":  "The US FDA granted accelerated approval to larotrectinib, a TRK inhibitor, for adult and paediatric patients with solid tumors harbouring an NTRK gene fusion without a known acquired resistance mutation.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.fda.gov/drugs/fda-approves-larotrectinib-solid-tumors-ntrk-gene-fusions"
+    },
+    {
+        "title":  "FDA approves ivosidenib for IDH1-mutated acute myeloid leukemia",
+        "slug":  "ivosidenib-idh1-aml-fda-2018",
+        "date":  "2018-07-20",
+        "category":  "Oncology",
+        "summary":  "The US FDA approved ivosidenib, an IDH1 inhibitor, for adults with relapsed or refractory acute myeloid leukemia with a susceptible IDH1 mutation detected by an FDA-approved test.",
+        "sourceName":  "FDA",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/211192Orig1s000Approv.pdf"
     }
 ]

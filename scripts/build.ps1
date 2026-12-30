@@ -1627,5 +1627,21 @@ Copy-Item -LiteralPath (Join-Path $dataDir 'assistant-faq.json') -Destination (J
 Copy-Item -LiteralPath $seoPath -Destination (Join-Path $distDir 'data\seo.json') -Force
 Copy-Item -LiteralPath $conditionsPath -Destination (Join-Path $distDir 'data\conditions.json') -Force
 
+# Build self-check (fail fast on broken output before committing).
+$htmlFiles = @(Get-ChildItem -LiteralPath $distDir -Filter '*.html' -Recurse -File)
+$placeholders = 0
+$emptyHreflang = 0
+$badLd = 0
+foreach ($f in $htmlFiles) {
+  $content = [System.IO.File]::ReadAllText($f.FullName, [System.Text.Encoding]::UTF8)
+  if ($content -match '\{\{[A-Za-z0-9_]+\}\}') { $placeholders++ }
+  if ($content -match 'hreflang="[a-zA-Z-]+" href=""') { $emptyHreflang++ }
+  foreach ($m in [regex]::Matches($content, '<script type="application/ld\+json">([\s\S]*?)</script>')) {
+    try { $null = $m.Groups[1].Value | ConvertFrom-Json } catch { $badLd++ }
+  }
+}
+$tierACount = @($drugs | Where-Object { $_.tier -eq 'A' -and $_.sourceUrl }).Count
+Write-Host ('Self-check: html=' + $htmlFiles.Count + ' placeholders=' + $placeholders + ' emptyHreflang=' + $emptyHreflang + ' badLD=' + $badLd + ' sitemap=' + $sitemapEntries.Count + ' tierA=' + $tierACount)
+if ($placeholders -gt 0 -or $emptyHreflang -gt 0 -or $badLd -gt 0) { throw 'Build self-check failed: unresolved placeholders, empty hreflang or invalid JSON-LD.' }
 Write-Host ('Build complete: ' + $drugs.Count + ' profiles, ' + $news.Count + ' news items x ' + $langs.Count + ' languages, ' + $categories.Count + ' categories, ' + $sitemapEntries.Count + ' sitemap URLs.')
 Write-Host ('Output: ' + $distDir)

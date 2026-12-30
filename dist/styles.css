@@ -307,6 +307,8 @@ li { margin-bottom: 0.45em; }
 @media (max-width: 680px) {
   .lang-menu a { padding: 9px 10px; font-size: 0.9rem; }
   .nav-wrap { flex-wrap: wrap; }
+  .drug-layout .packshot-figure { padding: 10px; margin: 0 auto 14px; max-width: 190px; }
+  .drug-layout .packshot-figure figcaption { margin-top: 6px; font-size: 0.72rem; }
   .chat-launcher { right: 14px; bottom: 14px; }
   .chat-panel { right: 14px; bottom: 70px; }
 }

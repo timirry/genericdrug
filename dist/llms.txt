@@ -11,7 +11,7 @@
 - [Daraxonrasib for pancreatic cancer - mechanism and public-source overview](https://genericdrug.world/drugs/daraxonrasib/): public regulatory documentation; reviewed 2026-12-11.
 - [Dordaviprone for H3 K27M glioma - mechanism and public-source overview](https://genericdrug.world/drugs/dordaviprone/): public regulatory documentation; reviewed 2026-12-11.
 - [Vorasidenib for IDH-mutant glioma - mechanism and public-source overview](https://genericdrug.world/drugs/vorasidenib/): public regulatory documentation; reviewed 2026-12-11.
-- [Orforglipron tablets - oral GLP-1 receptor agonist overview](https://genericdrug.world/drugs/orforglipron/): public regulatory documentation; reviewed 2026-12-11.
+- [Orforglipron Tablets: Uses, Side Effects & FDA Status](https://genericdrug.world/drugs/orforglipron/): public regulatory documentation; reviewed 2026-12-11.
 - [Datopotamab deruxtecan FDA approval 2025 - breast cancer and NSCLC overview](https://genericdrug.world/conditions/datopotamab-deruxtecan/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Pancreatic cancer treatment - targeted therapy and public-source overview](https://genericdrug.world/conditions/pancreatic-cancer/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Diffuse midline glioma treatment - H3 K27M and public-source overview](https://genericdrug.world/conditions/diffuse-midline-glioma/): US Food and Drug Administration; reviewed 2026-12-11.
@@ -40,6 +40,12 @@
 - [Selective JAK1 inhibitors in inflammatory conditions - public-source overview](https://genericdrug.world/conditions/jak1-inhibitors-inflammatory-conditions/): US Food and Drug Administration; reviewed 2026-12-11.
 - [S1P receptor modulators in ulcerative colitis - public-source overview](https://genericdrug.world/conditions/s1p-receptor-modulators-ulcerative-colitis/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Beta-3 adrenergic agonists in overactive bladder - public-source overview](https://genericdrug.world/conditions/beta3-agonists-overactive-bladder/): US Food and Drug Administration; reviewed 2026-12-11.
+- [Menin, FLT3 and IDH1 inhibitors in acute myeloid leukaemia - public-source overview](https://genericdrug.world/conditions/menin-flt3-idh1-inhibitors-aml/): US Food and Drug Administration; reviewed 2026-12-11.
+- [BCR-ABL1 myristoyl-pocket inhibitors in chronic myeloid leukaemia - public-source overview](https://genericdrug.world/conditions/bcr-abl-myristoyl-pocket-inhibitors-cml/): US Food and Drug Administration; reviewed 2026-12-11.
+- [ROS1 and NTRK inhibitors in solid tumours - public-source overview](https://genericdrug.world/conditions/ros1-ntrk-inhibitors-solid-tumours/): US Food and Drug Administration; reviewed 2026-12-11.
+- [HER2-directed kinase inhibitors in solid tumours - public-source overview](https://genericdrug.world/conditions/her2-directed-kinase-inhibitors/): US Food and Drug Administration; reviewed 2026-12-11.
+- [KIT and PDGFRA inhibitors in gastrointestinal stromal tumour - public-source overview](https://genericdrug.world/conditions/kit-pdgfra-inhibitors-gist/): US Food and Drug Administration; reviewed 2026-12-11.
+- [XPO1 nuclear export inhibitors in multiple myeloma - public-source overview](https://genericdrug.world/conditions/xpo1-nuclear-export-inhibitors-myeloma/): US Food and Drug Administration; reviewed 2026-12-11.
 
 ## Frequently asked questions
 - [FAQ hub](https://genericdrug.world/faq/)
