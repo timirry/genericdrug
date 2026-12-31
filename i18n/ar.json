@@ -2,6 +2,12 @@
     "name":  "العربية",
     "code":  "ar",
     "ui":  {
+               "drug_title_tpl":  "{name} - ملف دواء INN ({category}) | World Generic Drug Alliance",
+               "drug_desc_tpl":  "{intro} ملف INN مع مصدر موثق: الشكل الصيدلاني، التراكيز، تاريخ المراجعة ونوع المصدر.",
+               "cat_title_tpl":  "ملفات أدوية INN في {category} | World Generic Drug Alliance",
+               "cat_desc_tpl":  "{desc} فهرس يضم {count} ملف دواء INN مع أنواع المصادر وتواريخ المراجعة التحريرية.",
+               "cond_title_tpl":  "{h1} | World Generic Drug Alliance",
+               "cond_desc_tpl":  "ملخص موثق المصادر حول {area}: {count} ملف دواء INN، نوع المصدر وتاريخ المراجعة.",
                "legal_strip":  "معلومات فقط · ليست استشارة طبية مهنية · لأي أسئلة حول الأدوية الجنيسة، يُرجى التواصل معنا",
                "brand_sub":  "مورد معلومات مستقل",
                "nav_medicines":  "الأدوية",

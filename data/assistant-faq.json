@@ -766,5 +766,365 @@
         "url":  "/conditions/idh-mutant-glioma/",
         "sourceName":  "US Food and Drug Administration",
         "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-vorasidenib-grade-2-astrocytoma-or-oligodendroglioma-susceptible-idh1-or-idh2-mutation"
+    },
+    {
+        "id":  "seo-ziftomenib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is ziftomenib and how is it described in public sources?",
+        "a":  "Ziftomenib is an oral small-molecule menin inhibitor described in US Food and Drug Administration (FDA) information. The FDA approval describes it for adults with relapsed or refractory acute myeloid leukaemia with a susceptible NPM1 mutation who have no satisfactory alternative treatment options. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/ziftomenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-ziftomenib-relapsed-or-refractory-acute-myeloid-leukemia-npm1-mutation"
+    },
+    {
+        "id":  "seo-ziftomenib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What safety warnings appear in the FDA description of ziftomenib?",
+        "a":  "The FDA prescribing information includes warnings and precautions for differentiation syndrome, QTc interval prolongation and embryo-fetal toxicity. Consult the authorised local label and a qualified healthcare professional for current risk information.",
+        "url":  "/drugs/ziftomenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-ziftomenib-relapsed-or-refractory-acute-myeloid-leukemia-npm1-mutation"
+    },
+    {
+        "id":  "seo-ziftomenib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does ziftomenib approval differ between countries?",
+        "a":  "Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional.",
+        "url":  "/drugs/ziftomenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-approves-ziftomenib-relapsed-or-refractory-acute-myeloid-leukemia-npm1-mutation"
+    },
+    {
+        "id":  "seo-ripretinib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is ripretinib used for in public FDA information?",
+        "a":  "Ripretinib is an oral kinase inhibitor described by the US FDA for adults with advanced gastrointestinal stromal tumour (GIST) after prior treatment with three or more kinase inhibitors, including imatinib. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/ripretinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-ripretinib-advanced-gastrointestinal-stromal-tumor"
+    },
+    {
+        "id":  "seo-ripretinib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "How is ripretinib described at the target level?",
+        "a":  "Public FDA review material describes ripretinib as inhibiting KIT and PDGFRA kinase signalling by binding both the switch pocket and the activation loop, including primary and secondary mutations.",
+        "url":  "/drugs/ripretinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-ripretinib-advanced-gastrointestinal-stromal-tumor"
+    },
+    {
+        "id":  "seo-ripretinib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does ripretinib approval differ between countries?",
+        "a":  "Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional.",
+        "url":  "/drugs/ripretinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-ripretinib-advanced-gastrointestinal-stromal-tumor"
+    },
+    {
+        "id":  "seo-asciminib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is asciminib and how does it differ from other CML tyrosine kinase inhibitors?",
+        "a":  "Asciminib is an oral BCR-ABL1 kinase inhibitor described in FDA approval packages as binding the myristoyl pocket of ABL1, rather than the ATP-binding site targeted by earlier tyrosine kinase inhibitors. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/asciminib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215358Orig1s000,Orig2s000Approv.pdf"
+    },
+    {
+        "id":  "seo-asciminib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Which chronic myeloid leukaemia settings are described in FDA information?",
+        "a":  "FDA documents describe asciminib for adults with Philadelphia chromosome-positive chronic myeloid leukaemia in chronic phase, including previously treated patients, patients with the T315I mutation and newly diagnosed chronic phase disease.",
+        "url":  "/drugs/asciminib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215358Orig1s000,Orig2s000Approv.pdf"
+    },
+    {
+        "id":  "seo-asciminib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does asciminib approval differ between countries?",
+        "a":  "Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional.",
+        "url":  "/drugs/asciminib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/215358Orig1s000,Orig2s000Approv.pdf"
+    },
+    {
+        "id":  "seo-larotrectinib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is larotrectinib and which patients are described in FDA information?",
+        "a":  "Larotrectinib is an oral TRK inhibitor described by the US FDA for adult and paediatric patients with solid tumours that have an NTRK gene fusion without a known acquired resistance mutation, in advanced or metastatic settings where no satisfactory alternative treatment exists. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/larotrectinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/fda-approves-larotrectinib-solid-tumors-ntrk-gene-fusions"
+    },
+    {
+        "id":  "seo-larotrectinib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What does tissue-agnostic approval mean in this context?",
+        "a":  "The FDA describes this approval as tissue-agnostic: eligibility is based on the presence of an NTRK gene fusion rather than the organ where the tumour started. Testing is required to confirm the fusion.",
+        "url":  "/drugs/larotrectinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/fda-approves-larotrectinib-solid-tumors-ntrk-gene-fusions"
+    },
+    {
+        "id":  "seo-larotrectinib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does larotrectinib approval differ between countries?",
+        "a":  "Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional.",
+        "url":  "/drugs/larotrectinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/fda-approves-larotrectinib-solid-tumors-ntrk-gene-fusions"
+    },
+    {
+        "id":  "seo-quizartinib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is quizartinib and which patients are described in FDA information?",
+        "a":  "Quizartinib is an oral FLT3 kinase inhibitor described by the US FDA for adults with newly diagnosed FLT3-ITD-positive acute myeloid leukaemia, used with standard induction and consolidation chemotherapy and as maintenance monotherapy. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/quizartinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-quizartinib-newly-diagnosed-acute-myeloid-leukemia"
+    },
+    {
+        "id":  "seo-quizartinib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is the boxed warning for quizartinib?",
+        "a":  "The FDA label includes a boxed warning for QT prolongation, torsades de pointes and cardiac arrest, and quizartinib is available only through a restricted REMS programme. ECG and electrolyte monitoring are described in the label.",
+        "url":  "/drugs/quizartinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-quizartinib-newly-diagnosed-acute-myeloid-leukemia"
+    },
+    {
+        "id":  "seo-quizartinib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does quizartinib approval differ between countries?",
+        "a":  "Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional.",
+        "url":  "/drugs/quizartinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/drug-approvals-and-databases/fda-approves-quizartinib-newly-diagnosed-acute-myeloid-leukemia"
+    },
+    {
+        "id":  "seo-selinexor-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is selinexor and how does it work in public FDA sources?",
+        "a":  "Selinexor is an oral selective inhibitor of nuclear export described in FDA documents as blocking exportin 1 (XPO1), leading to nuclear accumulation of tumour suppressor proteins and reduced levels of several oncoproteins. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/selinexor/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/212306Orig1s000Approv.pdf"
+    },
+    {
+        "id":  "seo-selinexor-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Which multiple myeloma settings are described in FDA information?",
+        "a":  "FDA labelling describes selinexor with dexamethasone for relapsed or refractory multiple myeloma after at least four prior therapies, and with bortezomib and dexamethasone for multiple myeloma after at least one prior therapy.",
+        "url":  "/drugs/selinexor/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/212306Orig1s000Approv.pdf"
+    },
+    {
+        "id":  "seo-selinexor-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does selinexor approval differ between countries?",
+        "a":  "Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional.",
+        "url":  "/drugs/selinexor/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/212306Orig1s000Approv.pdf"
+    },
+    {
+        "id":  "seo-ivosidenib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is ivosidenib and which conditions are described in FDA information?",
+        "a":  "Ivosidenib is an oral IDH1 inhibitor. FDA documents describe use in adults with susceptible IDH1-mutated relapsed or refractory acute myeloid leukaemia, with later labelling covering newly diagnosed AML, myelodysplastic syndromes and previously treated locally advanced or metastatic cholangiocarcinoma. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/ivosidenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/211192Orig1s000Approv.pdf"
+    },
+    {
+        "id":  "seo-ivosidenib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What boxed warning appears in the FDA label for ivosidenib?",
+        "a":  "The FDA label carries a boxed warning for differentiation syndrome in AML and MDS, which can be fatal if not treated. The label also describes monitoring for QTc interval prolongation and Guillain-Barre syndrome.",
+        "url":  "/drugs/ivosidenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/211192Orig1s000Approv.pdf"
+    },
+    {
+        "id":  "seo-ivosidenib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does ivosidenib approval differ between countries?",
+        "a":  "Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional.",
+        "url":  "/drugs/ivosidenib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/211192Orig1s000Approv.pdf"
+    },
+    {
+        "id":  "seo-zongertinib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is zongertinib and which patients are described in FDA information?",
+        "a":  "Zongertinib is an oral HER2 kinase inhibitor described in FDA accelerated approval information for adults with unresectable or metastatic non-squamous non-small cell lung cancer whose tumours carry HER2 (ERBB2) tyrosine kinase domain activating mutations. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/zongertinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-non-squamous-nsclc-her2-tkd-activating-mutations"
+    },
+    {
+        "id":  "seo-zongertinib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What safety warnings are listed in the FDA description?",
+        "a":  "FDA information lists warnings and precautions for hepatotoxicity, left ventricular dysfunction, interstitial lung disease/pneumonitis and embryo-fetal toxicity, with laboratory and cardiac monitoring described in the label.",
+        "url":  "/drugs/zongertinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-non-squamous-nsclc-her2-tkd-activating-mutations"
+    },
+    {
+        "id":  "seo-zongertinib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does zongertinib approval differ between countries?",
+        "a":  "Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional.",
+        "url":  "/drugs/zongertinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-zongertinib-non-squamous-nsclc-her2-tkd-activating-mutations"
+    },
+    {
+        "id":  "seo-repotrectinib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is repotrectinib and which indications are described in FDA letters?",
+        "a":  "Repotrectinib is an oral ROS1 and NTRK kinase inhibitor. FDA letters describe approval for adults with locally advanced or metastatic ROS1-positive non-small cell lung cancer and accelerated approval for patients aged 12 years and older with NTRK gene fusion solid tumours. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/repotrectinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/218213Orig1s000ltr.pdf"
+    },
+    {
+        "id":  "seo-repotrectinib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Which warnings are highlighted in the FDA label?",
+        "a":  "The FDA label lists warnings and precautions for central nervous system effects such as dizziness and ataxia, interstitial lung disease/pneumonitis, hepatotoxicity, myalgia with creatine phosphokinase elevation and embryo-fetal toxicity.",
+        "url":  "/drugs/repotrectinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/218213Orig1s000ltr.pdf"
+    },
+    {
+        "id":  "seo-repotrectinib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does repotrectinib approval differ between countries?",
+        "a":  "Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional.",
+        "url":  "/drugs/repotrectinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2023/218213Orig1s000ltr.pdf"
+    },
+    {
+        "id":  "seo-tivozanib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is tivozanib and which patients are described in FDA information?",
+        "a":  "Tivozanib is an oral VEGFR tyrosine kinase inhibitor described in the FDA Drugs@FDA record for adults with relapsed or refractory advanced renal cell carcinoma after two or more prior systemic therapies. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/tivozanib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process\u0026ApplNo=212904"
+    },
+    {
+        "id":  "seo-tivozanib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What safety warnings are described in the FDA label for tivozanib?",
+        "a":  "FDA labelling describes warnings for hypertension and hypertensive crisis, cardiac failure, cardiac ischaemia and arterial thromboembolism, venous thromboembolism, bleeding, proteinuria, gastrointestinal perforation and impaired wound healing.",
+        "url":  "/drugs/tivozanib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process\u0026ApplNo=212904"
+    },
+    {
+        "id":  "seo-tivozanib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does tivozanib approval differ between countries?",
+        "a":  "Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional.",
+        "url":  "/drugs/tivozanib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process\u0026ApplNo=212904"
+    },
+    {
+        "id":  "seo-gilteritinib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is gilteritinib and which patients are described in FDA information?",
+        "a":  "Gilteritinib is an oral kinase inhibitor targeting FLT3. The FDA approval package describes it for adults with relapsed or refractory acute myeloid leukaemia with a FLT3 mutation as detected by an FDA-approved test. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/gilteritinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/211349Orig1s000Approv.pdf"
+    },
+    {
+        "id":  "seo-gilteritinib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What boxed warning appears in the FDA label for gilteritinib?",
+        "a":  "The FDA label includes a boxed warning for differentiation syndrome, which can be fatal if not treated, and additional warnings for posterior reversible encephalopathy syndrome, QT interval prolongation, pancreatitis and embryo-fetal toxicity.",
+        "url":  "/drugs/gilteritinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/211349Orig1s000Approv.pdf"
+    },
+    {
+        "id":  "seo-gilteritinib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does gilteritinib approval differ between countries?",
+        "a":  "Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional.",
+        "url":  "/drugs/gilteritinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/211349Orig1s000Approv.pdf"
+    },
+    {
+        "id":  "seo-tucatinib-1",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What is tucatinib and which patients are described in FDA information?",
+        "a":  "Tucatinib is an oral HER2-selective kinase inhibitor. The FDA approval package describes it with trastuzumab and capecitabine for adults with advanced unresectable or metastatic HER2-positive breast cancer, including brain metastases, after prior anti-HER2 therapy. Approval and clinical appropriateness differ by country.",
+        "url":  "/drugs/tucatinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213411Orig1s000Approv.pdf"
+    },
+    {
+        "id":  "seo-tucatinib-2",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "What safety warnings are listed in the FDA label for tucatinib?",
+        "a":  "The FDA label includes a boxed warning for severe and fatal hepatotoxicity, particularly after rechallenge, and warnings for severe diarrhoea and embryo-fetal toxicity, with liver function test monitoring described in the label.",
+        "url":  "/drugs/tucatinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213411Orig1s000Approv.pdf"
+    },
+    {
+        "id":  "seo-tucatinib-3",
+        "group":  "drug",
+        "lang":  "en",
+        "q":  "Does tucatinib approval differ between countries?",
+        "a":  "Yes. Regulatory decisions, labelled indications and clinical appropriateness differ between countries. Check the label authorised where you live and speak with a qualified healthcare professional.",
+        "url":  "/drugs/tucatinib/",
+        "sourceName":  "US Food and Drug Administration",
+        "sourceUrl":  "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2020/213411Orig1s000Approv.pdf"
     }
 ]

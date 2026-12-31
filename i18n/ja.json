@@ -2,6 +2,12 @@
     "name":  "日本語",
     "code":  "ja",
     "ui":  {
+               "drug_title_tpl":  "{name} - INN 医薬品プロフィール（{category}） | World Generic Drug Alliance",
+               "drug_desc_tpl":  "{intro} 出典を明記した INN プロフィール：剤形、規格、レビュー日、出典タイプを収録。",
+               "cat_title_tpl":  "{category} の INN 医薬品プロフィール | World Generic Drug Alliance",
+               "cat_desc_tpl":  "{desc} 出典タイプと編集レビュー日を記載した {count} 件の INN プロフィール一覧。",
+               "cond_title_tpl":  "{h1} | World Generic Drug Alliance",
+               "cond_desc_tpl":  "{area} に関する出典付き概要：{count} 件の INN プロフィール、出典タイプ、レビュー日。",
                "legal_strip":  "情報提供のみ · 専門的な医療助言ではありません · ジェネリック医薬品に関するすべてのご質問は、お問い合わせください",
                "brand_sub":  "独立した情報リソース",
                "nav_medicines":  "医薬品",

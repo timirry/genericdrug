@@ -55,6 +55,14 @@ function Esc([string]$value) {
   return $value.Replace('&', '&amp;').Replace('<', '&lt;').Replace('>', '&gt;').Replace('"', '&quot;').Replace("'", '&#39;')
 }
 
+function Html-ToText([string]$html) {
+  if ($null -eq $html) { return '' }
+  $s = [regex]::Replace($html, '<[^>]+>', ' ')
+  $s = $s.Replace('&amp;', '&').Replace('&nbsp;', ' ').Replace('&quot;', '"').Replace('&#39;', "'").Replace('&lt;', '<').Replace('&gt;', '>')
+  $s = $s.Replace('&rarr;', '').Replace('&nearr;', '').Replace('&middot;', '-').Replace('&mdash;', '-').Replace('&ndash;', '-')
+  return ([regex]::Replace($s, '\s+', ' ').Trim())
+}
+
 function Category-Slug([string]$name) {
   return $name.ToLower().Replace('&', 'and').Replace(' ', '-').Replace('--', '-')
 }
@@ -657,7 +665,8 @@ foreach ($lang in $langs) {
   $audienceCount = @([regex]::Matches($homeTemplate, '<article class="audience-card">')).Count
   $homeBody = $homeTemplate.Replace('{{STAT_PROFILES}}', [string]$drugs.Count).Replace('{{STAT_AREAS}}', [string]$categories.Count).Replace('{{STAT_AUDIENCES}}', [string]$audienceCount).Replace('{{CATEGORY_CARDS}}', $categoryCards).Replace('{{FEATURED}}', $featuredHtml).Replace('{{HOME_FAQ}}', $homeFaq.Html)
   $homeLdForLang = With-FaqLd $homeLd $homeFaq.Entities
-  Write-Text (OutPath $lang 'index.html') (Render-Page $lang ('Generic medicines information worldwide | ' + $siteName) (T $lang 'hero_lede') (PageUrl $lang '/') $alt $homeBody $homeLdForLang 'page-home' 'home')
+  $homeTitle = if ($lang -eq 'en') { 'Generic medicines information worldwide | ' + $siteName } else { (T $lang 'hero_title') + ' | ' + $siteName }
+  Write-Text (OutPath $lang 'index.html') (Render-Page $lang $homeTitle (T $lang 'hero_lede') (PageUrl $lang '/') $alt $homeBody $homeLdForLang 'page-home' 'home')
   Add-Sitemap (PageUrl $lang '/') $buildDate
 
   # Medicine index
@@ -878,7 +887,7 @@ foreach ($lang in $langs) {
     $catLabel = Cat-Label $lang $category
     $catTitle = $catLabel + ' | ' + $siteName
     $catMetaDesc = $desc
-    if ($lang -in @('es','fr','zh','de')) {
+    if ($lang -ne 'en') {
       $catTitle = Fmt (T $lang 'cat_title_tpl') @{ category = $catLabel }
       $catMetaDesc = Fmt (T $lang 'cat_desc_tpl') @{ desc = $desc; count = $items.Count }
     }
@@ -1145,7 +1154,7 @@ foreach ($lang in $langs) {
     }
     $title = $drug.name + ' - generic medicine profile | ' + $siteName
     $description = $drug.name + ': ' + $drug.intro
-    if ($lang -in @('es','fr','zh','de')) {
+    if ($lang -ne 'en') {
       $title = Fmt (T $lang 'drug_title_tpl') @{ name = $drug.name; category = (Cat-Label $lang $drug.category) }
       $description = Fmt (T $lang 'drug_desc_tpl') @{ intro = (Drug-Text $lang $drug 'intro') }
       $ld['name'] = $title
@@ -1212,8 +1221,11 @@ foreach ($lang in $langs) {
       $tb += '<section class="section section-compact"><div class="shell"><a class="btn btn-primary" href="' + (Esc (PageUrl $lang '/')) + '">' + (Esc (T $lang 'breadcrumb_home')) + '</a></div></section>'
       $pageBody = $tb
     }
-    $title = $key + ' | ' + $siteName
-    $desc = T $lang 'footer_intro'
+    $h1Match = [regex]::Match($pageBody, '(?is)<h1[^>]*>(.*?)</h1>')
+    $ledeMatch = [regex]::Match($pageBody, '(?is)<p class=[''"]page-lede[''"]>(.*?)</p>')
+    $pageLabel = if ($h1Match.Success) { Html-ToText $h1Match.Groups[1].Value } else { $key }
+    $title = $pageLabel + ' | ' + $siteName
+    $desc = if ($ledeMatch.Success) { Html-ToText $ledeMatch.Groups[1].Value } else { T $lang 'footer_intro' }
     $alt = Alts-For $page.Path
     Write-Text (OutPath $lang ($key + '\index.html')) (Render-Page $lang $title $desc (PageUrl $lang $page.Path) $alt $pageBody $null 'page-static' $page.Active)
     Add-Sitemap (PageUrl $lang $page.Path) $buildDate
@@ -1424,7 +1436,7 @@ foreach ($lang in $langs) {
       $hasLocalCond = ($lang -ne 'en' -and $cond.PSObject.Properties['i18n'] -and $cond.i18n.PSObject.Properties[$lang])
       $ttl = if ($lang -eq 'en') { $cond.title + ' | ' + $siteName } else { $condH1 + ' | ' + $siteName }
       $metaDesc = $condDesc
-      if ($lang -in @('es','fr','zh','de') -and -not $hasLocalCond) {
+      if ($lang -ne 'en' -and -not $hasLocalCond) {
         $ttl = Fmt (T $lang 'cond_title_tpl') @{ h1 = $condH1 }
         $metaDesc = Fmt (T $lang 'cond_desc_tpl') @{ area = (Cat-Label $lang $area); count = $condDrugs.Count }
       }
@@ -1483,7 +1495,7 @@ foreach ($lang in $langs) {
   $notFound = @'
 <section class="page-hero"><div class="shell"><p class="eyebrow">{{T_notfound_eyebrow}}</p><h1>{{T_notfound_title}}</h1><p class="page-lede">{{T_notfound_text}}</p></div></section>
 '@
-  Write-Text (OutPath $lang '404.html') (Render-Page $lang ('404 | ' + $siteName) (T $lang 'notfound_text') (PageUrl $lang '/404/') $alt $notFound $null 'page-static' '')
+  Write-Text (OutPath $lang '404.html') (Render-Page $lang ((T $lang 'notfound_title') + ' | ' + $siteName) (T $lang 'notfound_text') (PageUrl $lang '/404/') $alt $notFound $null 'page-static' '')
 }
 
 # ---------------------------------------------------------------------------
@@ -1598,10 +1610,13 @@ $llmsLines = @(
   ('## Priority sourced profiles (editorial review date: ' + $reviewDate + ')'),
   ''
 )
-foreach ($slug in @('daraxonrasib', 'dordaviprone', 'vorasidenib', 'orforglipron')) {
+$prioritySlugs = @('daraxonrasib', 'dordaviprone', 'vorasidenib', 'orforglipron') + @($drugs | Where-Object { $_.reviewed -eq '2026-12-30' } | ForEach-Object { [string]$_.slug })
+foreach ($slug in $prioritySlugs) {
   $s = Seo-For $slug
+  $d = @($drugs | Where-Object { $_.slug -eq $slug })[0]
+  $dReviewed = if ($d -and $d.reviewed) { [string]$d.reviewed } else { $reviewDate }
   if ($null -ne $s) {
-    $llmsLines += ('- [' + [string]$s.title + '](' + $siteUrl + '/drugs/' + $slug + '/): public regulatory documentation; reviewed ' + $reviewDate + '.')
+    $llmsLines += ('- [' + [string]$s.title + '](' + $siteUrl + '/drugs/' + $slug + '/): public regulatory documentation; reviewed ' + $dReviewed + '.')
   }
 }
 foreach ($c in $conditions) {
@@ -1657,8 +1672,18 @@ foreach ($f in $htmlFiles) {
     try { $null = $m.Groups[1].Value | ConvertFrom-Json } catch { $badLd++ }
   }
 }
+$badStats = 0
+$expectedProfiles = '<div class="panel-stat"><strong>' + $drugs.Count + '</strong>'
+$expectedAreas = '<div class="panel-stat"><strong>' + $categories.Count + '</strong>'
+foreach ($l in $langs) {
+  $idxPath = OutPath $l 'index.html'
+  if (Test-Path -LiteralPath $idxPath) {
+    $idxContent = [System.IO.File]::ReadAllText($idxPath, [System.Text.Encoding]::UTF8)
+    if (-not ($idxContent.Contains($expectedProfiles) -and $idxContent.Contains($expectedAreas))) { $badStats++ }
+  } else { $badStats++ }
+}
 $tierACount = @($drugs | Where-Object { $_.tier -eq 'A' -and $_.sourceUrl }).Count
-Write-Host ('Self-check: html=' + $htmlFiles.Count + ' placeholders=' + $placeholders + ' emptyHreflang=' + $emptyHreflang + ' badLD=' + $badLd + ' sitemap=' + $sitemapEntries.Count + ' tierA=' + $tierACount)
-if ($placeholders -gt 0 -or $emptyHreflang -gt 0 -or $badLd -gt 0) { throw 'Build self-check failed: unresolved placeholders, empty hreflang or invalid JSON-LD.' }
+Write-Host ('Self-check: html=' + $htmlFiles.Count + ' placeholders=' + $placeholders + ' emptyHreflang=' + $emptyHreflang + ' badLD=' + $badLd + ' badStats=' + $badStats + ' sitemap=' + $sitemapEntries.Count + ' tierA=' + $tierACount)
+if ($placeholders -gt 0 -or $emptyHreflang -gt 0 -or $badLd -gt 0 -or $badStats -gt 0) { throw 'Build self-check failed: unresolved placeholders, empty hreflang, invalid JSON-LD or stale homepage stats.' }
 Write-Host ('Build complete: ' + $drugs.Count + ' profiles, ' + $news.Count + ' news items x ' + $langs.Count + ' languages, ' + $categories.Count + ' categories, ' + $sitemapEntries.Count + ' sitemap URLs.')
 Write-Host ('Output: ' + $distDir)

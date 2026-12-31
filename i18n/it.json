@@ -2,6 +2,12 @@
     "name":  "Italiano",
     "code":  "it",
     "ui":  {
+               "drug_title_tpl":  "{name} - scheda di medicinale INN ({category}) | World Generic Drug Alliance",
+               "drug_desc_tpl":  "{intro} Scheda INN con fonte attribuita: forma farmaceutica, dosaggi, data di revisione e tipo di fonte.",
+               "cat_title_tpl":  "Schede di medicinali INN in {category} | World Generic Drug Alliance",
+               "cat_desc_tpl":  "{desc} Indice di {count} schede INN con tipi di fonte e date di revisione editoriale.",
+               "cond_title_tpl":  "{h1} | World Generic Drug Alliance",
+               "cond_desc_tpl":  "Sintesi con fonte attribuita su {area}: {count} schede INN, tipo di fonte e data di revisione.",
                "legal_strip":  "Solo informazioni · Non è un parere medico professionale · Per qualsiasi domanda sui farmaci generici, contattaci",
                "brand_sub":  "Risorsa informativa indipendente",
                "nav_medicines":  "Farmaci",

@@ -12,6 +12,18 @@
 - [Dordaviprone for H3 K27M glioma - mechanism and public-source overview](https://genericdrug.world/drugs/dordaviprone/): public regulatory documentation; reviewed 2026-12-11.
 - [Vorasidenib for IDH-mutant glioma - mechanism and public-source overview](https://genericdrug.world/drugs/vorasidenib/): public regulatory documentation; reviewed 2026-12-11.
 - [Orforglipron Tablets: Uses, Side Effects & FDA Status](https://genericdrug.world/drugs/orforglipron/): public regulatory documentation; reviewed 2026-12-11.
+- [Ziftomenib: NPM1-mutated AML, Safety Warnings & FDA Status](https://genericdrug.world/drugs/ziftomenib/): public regulatory documentation; reviewed 2026-12-30.
+- [Ripretinib: Advanced GIST, Safety Warnings & FDA Status](https://genericdrug.world/drugs/ripretinib/): public regulatory documentation; reviewed 2026-12-30.
+- [Asciminib: Philadelphia-Positive CML, Safety & FDA Status](https://genericdrug.world/drugs/asciminib/): public regulatory documentation; reviewed 2026-12-30.
+- [Larotrectinib: NTRK Fusion Solid Tumours, Safety & FDA Status](https://genericdrug.world/drugs/larotrectinib/): public regulatory documentation; reviewed 2026-12-30.
+- [Quizartinib: FLT3-ITD AML, Boxed Warning & FDA Status](https://genericdrug.world/drugs/quizartinib/): public regulatory documentation; reviewed 2026-12-30.
+- [Selinexor: XPO1 Inhibitor in Multiple Myeloma, Safety & FDA Status](https://genericdrug.world/drugs/selinexor/): public regulatory documentation; reviewed 2026-12-30.
+- [Ivosidenib: IDH1-Mutated AML and Cholangiocarcinoma, Safety & FDA Status](https://genericdrug.world/drugs/ivosidenib/): public regulatory documentation; reviewed 2026-12-30.
+- [Zongertinib: HER2 TKD-Mutant NSCLC, Safety & FDA Status](https://genericdrug.world/drugs/zongertinib/): public regulatory documentation; reviewed 2026-12-30.
+- [Repotrectinib: ROS1-Positive NSCLC and NTRK Tumours, Safety & FDA Status](https://genericdrug.world/drugs/repotrectinib/): public regulatory documentation; reviewed 2026-12-30.
+- [Tivozanib: Advanced Renal Cell Carcinoma, Safety & FDA Status](https://genericdrug.world/drugs/tivozanib/): public regulatory documentation; reviewed 2026-12-30.
+- [Gilteritinib: FLT3-Mutated AML, Differentiation Syndrome & FDA Status](https://genericdrug.world/drugs/gilteritinib/): public regulatory documentation; reviewed 2026-12-30.
+- [Tucatinib: HER2-Positive Breast Cancer, Hepatotoxicity & FDA Status](https://genericdrug.world/drugs/tucatinib/): public regulatory documentation; reviewed 2026-12-30.
 - [Datopotamab deruxtecan FDA approval 2025 - breast cancer and NSCLC overview](https://genericdrug.world/conditions/datopotamab-deruxtecan/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Pancreatic cancer treatment - targeted therapy and public-source overview](https://genericdrug.world/conditions/pancreatic-cancer/): US Food and Drug Administration; reviewed 2026-12-11.
 - [Diffuse midline glioma treatment - H3 K27M and public-source overview](https://genericdrug.world/conditions/diffuse-midline-glioma/): US Food and Drug Administration; reviewed 2026-12-11.

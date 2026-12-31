@@ -163,4 +163,19 @@
     "everolimus": {"intro": "Um inibidor oral da mTOR utilizado em vários tumores e em medicina de transplante.", "use": "O catálogo de origem apresenta a everolimus para determinados tumores neuroendócrinos, carcinoma de células renais e contextos de cancro da mama."},
     "avapritinib": {"intro": "Um inibidor oral seletivo da KIT e da PDGFRA utilizado nos tumores estromais gastrointestinais.", "use": "O fabricante de origem descreve a avapritinib para os tumores estromais gastrointestinais com mutação do exão 18 da PDGFRA e a mastocitose sistémica avançada."}
   }
+  ,"categories": {
+    "Rare disease": "Doenças raras",
+    "Nephrology": "Nefrologia",
+    "Gastroenterology": "Gastroenterologia",
+    "Oncology": "Oncologia",
+    "Cardiology": "Cardiologia",
+    "Metabolism": "Metabolismo",
+    "Supportive care": "Cuidados de suporte",
+    "Hepatology": "Hepatologia",
+    "Neurology": "Neurologia",
+    "Urology": "Urologia",
+    "Immunology": "Imunologia",
+    "Gynecology": "Ginecologia",
+    "Infectious disease": "Doenças infecciosas"
+  }
 }

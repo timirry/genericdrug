@@ -643,4 +643,19 @@
       "use": "Il produttore di riferimento descrive avapritinib per i tumori stromali gastrointestinali con mutazione di PDGFRA dell'esone 18 e per la mastocitosi sistemica avanzata."
     }
   }
+  ,"categories": {
+    "Rare disease": "Malattie rare",
+    "Nephrology": "Nefrologia",
+    "Gastroenterology": "Gastroenterologia",
+    "Oncology": "Oncologia",
+    "Cardiology": "Cardiologia",
+    "Metabolism": "Metabolismo",
+    "Supportive care": "Terapie di supporto",
+    "Hepatology": "Epatologia",
+    "Neurology": "Neurologia",
+    "Urology": "Urologia",
+    "Immunology": "Immunologia",
+    "Gynecology": "Ginecologia",
+    "Infectious disease": "Malattie infettive"
+  }
 }

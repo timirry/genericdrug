@@ -643,4 +643,19 @@
       "use": "出典元の製造元では、avapritinibはPDGFRAエクソン18変異型消化管間質腫瘍および進行性全身性肥満細胞症について記載されている。"
     }
   }
+  ,"categories": {
+    "Rare disease": "希少疾患",
+    "Nephrology": "腎臓",
+    "Gastroenterology": "消化器",
+    "Oncology": "腫瘍",
+    "Cardiology": "循環器",
+    "Metabolism": "代謝",
+    "Supportive care": "支持療法",
+    "Hepatology": "肝臓病",
+    "Neurology": "神経",
+    "Urology": "泌尿器",
+    "Immunology": "免疫",
+    "Gynecology": "婦人科",
+    "Infectious disease": "感染症"
+  }
 }

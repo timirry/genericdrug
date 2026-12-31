@@ -2,6 +2,12 @@
     "name":  "Português",
     "code":  "pt",
     "ui":  {
+               "drug_title_tpl":  "{name} - perfil de medicamento INN ({category}) | World Generic Drug Alliance",
+               "drug_desc_tpl":  "{intro} Perfil INN com fonte atribuída: forma farmacêutica, concentrações, data de revisão e tipo de fonte.",
+               "cat_title_tpl":  "Perfis de medicamentos INN em {category} | World Generic Drug Alliance",
+               "cat_desc_tpl":  "{desc} Índice de {count} perfis INN com tipos de fonte e datas de revisão editorial.",
+               "cond_title_tpl":  "{h1} | World Generic Drug Alliance",
+               "cond_desc_tpl":  "Resumo com fonte atribuída sobre {area}: {count} perfis INN, tipo de fonte e data de revisão.",
                "legal_strip":  "Apenas informação · Não constitui aconselhamento médico profissional · Para todas as questões sobre medicamentos genéricos, contacte-nos",
                "brand_sub":  "Recurso de informação independente",
                "nav_medicines":  "Medicamentos",
