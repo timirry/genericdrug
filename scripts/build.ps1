@@ -758,6 +758,14 @@ foreach ($lang in $langs) {
       }
       $newsCtxHtml += ($ctxLinks -join ', ') + '.</p>'
     }
+    $linkedConditions = @($langConditions | Where-Object { $_.PSObject.Properties['news'] -and (@($_.news) -contains $item.slug) })
+    if ($linkedConditions.Count -gt 0) {
+      $condAnchors = @()
+      foreach ($rc in ($linkedConditions | Select-Object -First 3)) {
+        $condAnchors += '<a href="' + (Esc (PageUrl $lang ('/conditions/' + [string]$rc.slug + '/'))) + '">' + (Esc (Cond-Text $rc $lang 'h1')) + '</a>'
+      }
+      $newsCtxHtml += '<p>' + (Esc (T $lang 'context_condition_link')) + ': ' + ($condAnchors -join ', ') + '.</p>'
+    }
     $newsCtxHtml += '</section>'
     $newsFaq = Faq-Items $lang @(
       [ordered]@{ q = (T $lang 'fq3_q'); a = (Fmt (T $lang 'news_fq_a') $newsCtxMap) },

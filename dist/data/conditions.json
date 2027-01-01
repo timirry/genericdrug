@@ -3,10 +3,10 @@
         "slug":  "datopotamab-deruxtecan",
         "area":  "Oncology",
         "pageKind":  "inn-overview",
-        "title":  "Datopotamab deruxtecan FDA approval 2025 - breast cancer and NSCLC overview",
-        "description":  "Public regulatory overview of datopotamab deruxtecan (dato-dxd): FDA approvals in 2025 for hormone receptor-positive breast cancer and EGFR-mutated NSCLC, mechanism, warnings and sourced updates.",
-        "h1":  "Datopotamab deruxtecan: FDA approvals in 2025 and indications",
-        "answer":  "Datopotamab deruxtecan-dlnk, also referred to as dato-dxd, is a Trop-2 directed antibody and topoisomerase inhibitor conjugate given by intravenous infusion. According to the US Food and Drug Administration (FDA), it was approved in January 2025 for hormone receptor-positive, HER2-negative breast cancer and received accelerated approval in June 2025 for EGFR-mutated non-small cell lung cancer. Approval and clinical appropriateness differ by country.",
+        "title":  "Datopotamab deruxtecan (dato-dxd): FDA approvals in 2025 and warnings",
+        "description":  "Datopotamab deruxtecan (dato-dxd) is a Trop-2 antibody-drug conjugate. Records the January 2025 breast cancer approval, the June 2025 accelerated NSCLC approval, mechanism, warnings and source links.",
+        "h1":  "Datopotamab deruxtecan (dato-dxd): FDA approvals in 2025, mechanism and warnings",
+        "answer":  "Datopotamab deruxtecan (dato-dxd) is a Trop-2 directed antibody and topoisomerase inhibitor conjugate given by intravenous infusion. According to the US Food and Drug Administration (FDA), it was approved in January 2025 for hormone receptor-positive, HER2-negative breast cancer and received accelerated approval in June 2025 for EGFR-mutated non-small cell lung cancer. Approval and clinical appropriateness differ by country.",
         "answer_i18n":  {
                             "es":  "Datopotamab deruxtecan-dlnk, también denominado dato-dxd, es un conjugado de anticuerpo dirigido a Trop-2 e inhibidor de la topoisomerasa, administrado por infusión intravenosa. Según la Administración de Alimentos y Medicamentos de EE. UU. (FDA), fue aprobado en enero de 2025 para cáncer de mama con receptores hormonales positivos y HER2 negativo, y recibió aprobación acelerada en junio de 2025 para cáncer de pulmón no microcítico con mutación de EGFR. La aprobación y la idoneidad clínica varían según el país.",
                             "fr":  "Le datopotamab deruxtecan-dlnk, également appelé dato-dxd, est un conjugué anticorps-inhibiteur de la topoisomérase ciblant Trop-2, administré par perfusion intraveineuse. Selon la Food and Drug Administration des États-Unis (FDA), il a été approuvé en janvier 2025 pour le cancer du sein à récepteurs hormonaux positifs et HER2 négatif, puis a reçu une approbation accélérée en juin 2025 pour le cancer du poumon non à petites cellules avec mutation EGFR. L\u0027homologation et la pertinence clinique varient selon le pays.",
@@ -949,7 +949,7 @@
         "description":  "A public-source overview of datopotamab deruxtecan (dato-dxd) covering Trop-2 mechanism, 2025 FDA approvals and recorded safety warnings.",
         "h1":  "Datopotamab deruxtecan in NSCLC and breast cancer: public-source overview",
         "intro":  "This page indexes public-source information on datopotamab deruxtecan-dlnk (dato-dxd), including its Trop-2 directed mechanism, 2025 FDA approvals and matched regulatory news.",
-        "answer":  "Datopotamab deruxtecan-dlnk, also referred to as dato-dxd, is a Trop-2 directed antibody and topoisomerase inhibitor conjugate given by intravenous infusion. According to the US Food and Drug Administration (FDA), it was approved in January 2025 for hormone receptor-positive, HER2-negative breast cancer and received accelerated approval in June 2025 for EGFR-mutated non-small cell lung cancer. Approval and clinical appropriateness differ by country.",
+        "answer":  "Datopotamab deruxtecan (dato-dxd) is a Trop-2 directed antibody and topoisomerase inhibitor conjugate given by intravenous infusion. According to the US Food and Drug Administration (FDA), it was approved in January 2025 for hormone receptor-positive, HER2-negative breast cancer and received accelerated approval in June 2025 for EGFR-mutated non-small cell lung cancer. Approval and clinical appropriateness differ by country.",
         "sections":  [
                          {
                              "h":  "What is dato-dxd and how is it described?",
